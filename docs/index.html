@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>알파노트 US — 미국 주도주</title>
+<meta name="description" content="S&P 500 · 나스닥 100 종목을 미너비니 추세 템플릿으로 매일 선별하는 미국 주도주 스크리너">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<style>
+  :root { --bg:#f6f7f9; --panel:#ffffff; --ink:#1a1d21; --muted:#6b7280;
+    --line:#e6e8eb; --accent:#3b5bdb; --up:#e03131; --down:#1971c2;
+    --vz1:#2a78d6; --vz2:#008300; --vz3:#e87ba4; --vz4:#eda100;
+    --vz5:#1baf7a; --vz6:#eb6834; --vz7:#4a3aa7; --vz8:#e34948; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1216; --panel:#171b21; --ink:#e8eaed; --muted:#9aa2ad;
+      --line:#252b33; --accent:#748ffc; --up:#ff6b6b; --down:#4dabf7;
+      --vz1:#3987e5; --vz2:#008300; --vz3:#d55181; --vz4:#c98500;
+      --vz5:#199e70; --vz6:#d95926; --vz7:#9085e9; --vz8:#e66767; }
+  }
+  :root[data-theme="dark"] { --bg:#0f1216; --panel:#171b21; --ink:#e8eaed; --muted:#9aa2ad;
+    --line:#252b33; --accent:#748ffc; --up:#ff6b6b; --down:#4dabf7;
+    --vz1:#3987e5; --vz2:#008300; --vz3:#d55181; --vz4:#c98500;
+    --vz5:#199e70; --vz6:#d95926; --vz7:#9085e9; --vz8:#e66767; }
+  :root[data-theme="light"] { --bg:#f6f7f9; --panel:#ffffff; --ink:#1a1d21; --muted:#6b7280;
+    --line:#e6e8eb; --accent:#3b5bdb; --up:#e03131; --down:#1971c2;
+    --vz1:#2a78d6; --vz2:#008300; --vz3:#e87ba4; --vz4:#eda100;
+    --vz5:#1baf7a; --vz6:#eb6834; --vz7:#4a3aa7; --vz8:#e34948; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif; line-height:1.5; }
+  a { color:inherit; }
+  .topbar { position:sticky; top:0; z-index:40; border-bottom:1px solid var(--line);
+    background:color-mix(in srgb,var(--panel) 92%,transparent); backdrop-filter:blur(10px); }
+  .topbar .in { max-width:960px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:12px; }
+  .brand { font-weight:800; font-size:17px; letter-spacing:-.01em; text-decoration:none; }
+  .brand b { color:var(--accent); }
+  .topbar .sp { flex:1 1 auto; }
+  .pill { text-decoration:none; font-size:12.5px; font-weight:600; color:var(--muted);
+    border:1px solid var(--line); border-radius:999px; padding:6px 12px; background:var(--panel); white-space:nowrap; }
+  .pill:hover { color:var(--accent); border-color:var(--accent); }
+  #theme-toggle { width:34px; height:34px; border-radius:50%; border:1px solid var(--line); background:var(--panel);
+    font-size:15px; line-height:1; cursor:pointer; padding:0; }
+  #theme-toggle:hover { border-color:var(--accent); }
+  .wrap { max-width:960px; margin:0 auto; padding:24px 20px 60px; }
+  header.hd { border-bottom:1px solid var(--line); padding-bottom:18px; margin-bottom:18px; }
+  .eyebrow { color:var(--accent); font-weight:600; font-size:13px; letter-spacing:.02em; }
+  h1 { margin:6px 0 4px; font-size:28px; letter-spacing:-.01em; }
+  .date { color:var(--muted); font-size:15px; font-weight:500; }
+  .gen { font-size:12px; }
+  .datepick { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
+  .dp-date { border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:10px;
+    padding:7px 10px; font:inherit; font-size:13.5px; font-variant-numeric:tabular-nums; color-scheme:light dark; }
+  .dp-btn { border:1px solid var(--line); background:var(--panel); color:var(--muted); border-radius:10px;
+    min-width:36px; height:34px; padding:0 12px; font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; }
+  .dp-btn:hover:not(:disabled) { color:var(--accent); border-color:var(--accent); }
+  .dp-btn:disabled { opacity:.3; cursor:default; }
+  .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:20px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card .k { color:var(--muted); font-size:13px; margin-bottom:6px; }
+  .card .v { font-size:26px; font-weight:700; }
+  .card .v span { font-size:14px; font-weight:500; color:var(--muted); margin-left:2px; }
+  h2 { font-size:17px; margin:26px 0 12px; }
+  .h2sub { color:var(--muted); font-weight:500; font-size:13px; }
+  .tablewrap { overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+  table { width:100%; border-collapse:collapse; font-size:14px; min-width:760px; }
+  thead th { text-align:left; color:var(--muted); font-weight:600; font-size:12px;
+    padding:8px 8px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  thead th.sortable { cursor:pointer; user-select:none; }
+  thead th.sortable:hover { color:var(--accent); }
+  thead th.sorted { color:var(--ink); }
+  tbody td { padding:5px 8px; border-bottom:1px solid var(--line); vertical-align:middle; }
+  tbody tr:last-child td { border-bottom:none; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .rank { color:var(--muted); width:28px; }
+  .empty { text-align:center; color:var(--muted); padding:28px 12px; font-size:14px; }
+  .name { white-space:nowrap; max-width:200px; overflow:hidden; text-overflow:ellipsis; }
+  .name .tk { font-weight:700; text-decoration:none; }
+  .name .tk:hover { color:var(--accent); text-decoration:underline; }
+  .name .co { color:var(--muted); font-size:12px; margin-left:6px; }
+  .strong { font-weight:700; }
+  .up { color:var(--up); font-weight:600; }
+  .down { color:var(--down); font-weight:600; }
+  .ind { color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:190px; }
+  .ind b { color:var(--ink); font-weight:600; }
+  .badge { display:inline-block; font-size:11px; font-weight:700; padding:3px 8px; border-radius:20px; white-space:nowrap; }
+  .badge.new { background:color-mix(in srgb,var(--accent) 18%,transparent); color:var(--accent); }
+  .badge.streak { background:color-mix(in srgb,var(--up) 16%,transparent); color:var(--up); }
+  .chart-card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  .pie-box { display:flex; align-items:center; gap:26px; flex-wrap:wrap; }
+  .pie-box svg { width:220px; height:220px; flex:0 0 auto; }
+  .pie-pct { font-size:13px; font-weight:700; fill:#fff; text-anchor:middle; dominant-baseline:middle;
+    paint-order:stroke; stroke:rgba(0,0,0,.45); stroke-width:2px; }
+  .pie-legend { flex:1 1 220px; min-width:220px; }
+  .lg-row { display:flex; align-items:center; gap:10px; padding:5px 0; font-size:13.5px; }
+  .lg-swatch { width:12px; height:12px; border-radius:3px; flex:0 0 auto; }
+  .lg-name { color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1 1 auto; }
+  .lg-val { color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .bar-row { display:grid; grid-template-columns:150px 1fr 44px; align-items:center; gap:12px; padding:7px 0; }
+  .bar-label { font-size:13.5px; color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .bar-label small { color:var(--muted); margin-left:6px; }
+  .bar-track { background:color-mix(in srgb,var(--line) 60%,transparent); border-radius:6px; height:12px; }
+  .bar-fill { background:var(--vz1); height:12px; border-radius:0 4px 4px 0; }
+  .bar-val { text-align:right; font-variant-numeric:tabular-nums; color:var(--muted); font-size:13px; }
+  details.rules { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:8px; font-size:13.5px; }
+  details.rules summary { cursor:pointer; font-weight:600; color:var(--muted); }
+  details.rules ul { margin:10px 0 2px; padding-left:20px; }
+  details.rules li { margin:3px 0; }
+  footer { margin-top:30px; }
+  .muted { color:var(--muted); font-size:12px; }
+  #view { animation:fadein .18s ease; }
+  @keyframes fadein { from { opacity:0; } to { opacity:1; } }
+  @media (max-width:640px) { .cards { grid-template-columns:repeat(2,1fr); } .bar-row { grid-template-columns:110px 1fr 34px; }
+    .pill .long { display:none; } h1 { font-size:24px; } }
+</style>
+</head><body>
+<div class="topbar"><div class="in">
+  <a class="brand" href="index.html">알파노트 <b>US</b></a>
+  <span class="sp"></span>
+  <a class="pill" href="https://pdhman.github.io/report-summary/index.html"><span class="long">한국판 </span>알파노트 →</a>
+  <button id="theme-toggle" aria-label="테마 전환">🌓</button>
+</div></div>
+
+<div class="wrap">
+  <header class="hd">
+    <div class="eyebrow">미너비니 추세 템플릿 · 자동 스크리너 · S&amp;P 500 + 나스닥 100</div>
+    <h1>미국 주도주</h1>
+    <div class="date" id="dateline">-</div>
+  </header>
+
+  <div class="datepick">
+    <input type="date" class="dp-date" aria-label="날짜 선택">
+    <button class="dp-btn dp-prev" aria-label="이전 날짜">&#9664;</button>
+    <button class="dp-btn dp-next" aria-label="다음 날짜">&#9654;</button>
+    <button class="dp-btn dp-latest">최신으로</button>
+  </div>
+
+  <div id="view"><p class="muted">불러오는 중…</p></div>
+
+  <footer>
+    <p class="muted">본 자료는 자동 생성된 참고 자료이며 투자 권유가 아닙니다. · RS: 대상 종목 안에서 1년 수익률의 백분위(0~100)
+      · 거래대금 단위: 백만 달러 · 시세: 야후 파이낸스(미국 장 마감 기준, 액면분할 반영) · 날짜는 미국 현지 거래일</p>
+  </footer>
+</div>
+
+<script>window.US_DATES=["20261223", "20261222", "20261221", "20261218", "20261217", "20261216", "20261215", "20261214", "20261211", "20261210", "20261209", "20261208", "20261207", "20261204", "20261203", "20261202", "20261201", "20261130", "20261127", "20261125"];</script>
+<script>window.US_DAY=window.US_DAY||{};window.US_DAY["20261223"]={"date":"2026-12-23","generated":"2026-12-24 21:08","high_52w_ratio":0.75,"universe_n":518,"rs_n":513,"rs_pass_n":257,"passed_n":2,"items":[{"ticker":"GWW","name":"W. W. Grainger","sector":"산업재","industry":"Industrial Machinery & Supplies & Components","rs_score":88.3,"return_252d":39.31,"close":1426.35,"volume":398500,"amount":568.4,"change_ratio":1.06,"vol_ratio":125.3,"from_high":-6.2,"ma10_cross":true,"streak":1},{"ticker":"BAX","name":"Baxter International","sector":"헬스케어","industry":"Health Care Equipment","rs_score":88.5,"return_252d":39.46,"close":26.4,"volume":5389400,"amount":142.3,"change_ratio":0.46,"vol_ratio":103.0,"from_high":-12.0,"ma10_cross":false,"streak":1}],"watch":[{"ticker":"MRNA","name":"Moderna","sector":"헬스케어","industry":"Biotechnology","rs_score":100.0,"return_252d":680.8,"close":252.12,"volume":5576600,"amount":1406.0,"change_ratio":1.13,"vol_ratio":33.2,"from_high":-10.8,"ma10_cross":false},{"ticker":"PANW","name":"Palo Alto Networks","sector":"정보기술","industry":"Systems Software","rs_score":99.2,"return_252d":163.98,"close":496.6,"volume":4206400,"amount":2088.9,"change_ratio":0.75,"vol_ratio":53.9,"from_high":-1.4,"ma10_cross":false},{"ticker":"OKTA","name":"Okta, Inc.","sector":"정보기술","industry":"Application Software","rs_score":99.0,"return_252d":159.45,"close":231.07,"volume":1943300,"amount":449.0,"change_ratio":2.27,"vol_ratio":64.0,"from_high":-5.7,"ma10_cross":false},{"ticker":"SN","name":"SharkNinja","sector":"경기소비재","industry":"Household Appliances","rs_score":97.9,"return_252d":115.43,"close":244.66,"volume":1883400,"amount":460.8,"change_ratio":3.78,"vol_ratio":91.3,"from_high":-9.2,"ma10_cross":false},{"ticker":"CRWD","name":"CrowdStrike","sector":"정보기술","industry":"Systems Software","rs_score":97.7,"return_252d":114.74,"close":257.07,"volume":5526700,"amount":1420.7,"change_ratio":1.42,"vol_ratio":48.0,"from_high":-10.4,"ma10_cross":false},{"ticker":"P","name":"Everpure","sector":"정보기술","industry":"Technology Hardware, Storage & Peripherals","rs_score":97.3,"return_252d":106.91,"close":139.19,"volume":1890100,"amount":263.1,"change_ratio":1.92,"vol_ratio":60.1,"from_high":-11.7,"ma10_cross":false},{"ticker":"ROIV","name":"Roivant Sciences","sector":"헬스케어","industry":"Biotechnology","rs_score":96.5,"return_252d":92.61,"close":43.24,"volume":5402800,"amount":233.6,"change_ratio":2.25,"vol_ratio":16.3,"from_high":-9.2,"ma10_cross":true},{"ticker":"NTAP","name":"NetApp","sector":"정보기술","industry":"Technology Hardware, Storage & Peripherals","rs_score":96.1,"return_252d":84.66,"close":202.83,"volume":1281200,"amount":259.9,"change_ratio":1.28,"vol_ratio":56.3,"from_high":-15.8,"ma10_cross":false},{"ticker":"ANET","name":"Arista Networks","sector":"정보기술","industry":"Communications Equipment","rs_score":95.9,"return_252d":76.54,"close":231.83,"volume":4756200,"amount":1102.6,"change_ratio":2.44,"vol_ratio":54.1,"from_high":-0.2,"ma10_cross":false},{"ticker":"CRL","name":"Charles River Laboratories","sector":"헬스케어","industry":"Life Sciences Tools & Services","rs_score":95.7,"return_252d":73.87,"close":352.73,"volume":518600,"amount":182.9,"change_ratio":1.25,"vol_ratio":73.6,"from_high":-7.1,"ma10_cross":false},{"ticker":"BIIB","name":"Biogen","sector":"헬스케어","industry":"Biotechnology","rs_score":95.3,"return_252d":71.97,"close":300.63,"volume":851900,"amount":256.1,"change_ratio":0.82,"vol_ratio":52.9,"from_high":-3.3,"ma10_cross":true},{"ticker":"HUM","name":"Humana","sector":"헬스케어","industry":"Managed Health Care","rs_score":94.5,"return_252d":69.09,"close":434.76,"volume":971700,"amount":422.5,"change_ratio":2.8,"vol_ratio":86.1,"from_high":-6.1,"ma10_cross":true},{"ticker":"TRGP","name":"Targa Resources","sector":"에너지","industry":"Oil & Gas Storage & Transportation","rs_score":94.3,"return_252d":68.39,"close":311.17,"volume":885300,"amount":275.5,"change_ratio":-0.37,"vol_ratio":70.4,"from_high":-1.7,"ma10_cross":false},{"ticker":"NUE","name":"Nucor","sector":"소재","industry":"Steel","rs_score":93.8,"return_252d":67.44,"close":274.08,"volume":950200,"amount":260.4,"change_ratio":1.73,"vol_ratio":45.0,"from_high":-4.7,"ma10_cross":false},{"ticker":"TXN","name":"Texas Instruments","sector":"정보기술","industry":"Semiconductors","rs_score":93.4,"return_252d":65.86,"close":293.7,"volume":4035300,"amount":1185.2,"change_ratio":0.63,"vol_ratio":39.1,"from_high":-12.1,"ma10_cross":false},{"ticker":"VTRS","name":"Viatris","sector":"헬스케어","industry":"Pharmaceuticals","rs_score":93.2,"return_252d":62.4,"close":19.52,"volume":6858300,"amount":133.9,"change_ratio":-0.81,"vol_ratio":65.4,"from_high":-7.9,"ma10_cross":false},{"ticker":"RVTY","name":"Revvity","sector":"헬스케어","industry":"Health Care Equipment","rs_score":93.0,"return_252d":61.74,"close":157.83,"volume":499300,"amount":78.8,"change_ratio":0.51,"vol_ratio":39.5,"from_high":-8.1,"ma10_cross":false},{"ticker":"LNG","name":"Cheniere Energy","sector":"에너지","industry":"Oil & Gas Storage & Transportation","rs_score":92.8,"return_252d":61.44,"close":309.48,"volume":3003200,"amount":929.4,"change_ratio":-0.63,"vol_ratio":24.3,"from_high":-6.4,"ma10_cross":false},{"ticker":"DGX","name":"Quest Diagnostics","sector":"헬스케어","industry":"Health Care Services","rs_score":92.0,"return_252d":54.5,"close":270.49,"volume":411100,"amount":111.2,"change_ratio":0.38,"vol_ratio":50.4,"from_high":-1.6,"ma10_cross":false},{"ticker":"CPAY","name":"Corpay","sector":"금융","industry":"Transaction & Payment Processing Services","rs_score":91.2,"return_252d":50.4,"close":465.88,"volume":367500,"amount":171.2,"change_ratio":0.38,"vol_ratio":40.1,"from_high":-2.8,"ma10_cross":false},{"ticker":"LH","name":"Labcorp","sector":"헬스케어","industry":"Health Care Services","rs_score":91.0,"return_252d":49.99,"close":379.71,"volume":513500,"amount":195.0,"change_ratio":0.2,"vol_ratio":78.9,"from_high":-2.3,"ma10_cross":true},{"ticker":"MSI","name":"Motorola Solutions","sector":"정보기술","industry":"Communications Equipment","rs_score":90.8,"return_252d":49.21,"close":564.58,"volume":732400,"amount":413.5,"change_ratio":-0.31,"vol_ratio":64.7,"from_high":-1.7,"ma10_cross":false},{"ticker":"AMGN","name":"Amgen","sector":"헬스케어","industry":"Biotechnology","rs_score":90.3,"return_252d":42.95,"close":473.88,"volume":1881500,"amount":891.6,"change_ratio":1.48,"vol_ratio":54.0,"from_high":-3.0,"ma10_cross":true},{"ticker":"WELL","name":"Welltower","sector":"부동산","industry":"Health Care REITs","rs_score":89.5,"return_252d":40.65,"close":262.81,"volume":2347000,"amount":616.8,"change_ratio":1.61,"vol_ratio":55.8,"from_high":-0.1,"ma10_cross":false},{"ticker":"HPQ","name":"HP Inc.","sector":"정보기술","industry":"Technology Hardware, Storage & Peripherals","rs_score":88.7,"return_252d":39.64,"close":32.02,"volume":10411200,"amount":333.4,"change_ratio":0.76,"vol_ratio":76.4,"from_high":-11.6,"ma10_cross":false},{"ticker":"URI","name":"United Rentals","sector":"산업재","industry":"Trading Companies & Distributors","rs_score":87.7,"return_252d":38.34,"close":1131.42,"volume":236800,"amount":267.9,"change_ratio":2.46,"vol_ratio":60.3,"from_high":-5.9,"ma10_cross":false},{"ticker":"VRSN","name":"Verisign","sector":"정보기술","industry":"Internet Services & Infrastructure","rs_score":87.3,"return_252d":37.93,"close":338.05,"volume":519200,"amount":175.5,"change_ratio":0.04,"vol_ratio":52.4,"from_high":-1.7,"ma10_cross":false},{"ticker":"BDX","name":"Becton Dickinson","sector":"헬스케어","industry":"Health Care Equipment","rs_score":87.1,"return_252d":36.93,"close":210.63,"volume":1442000,"amount":303.7,"change_ratio":1.01,"vol_ratio":81.4,"from_high":-5.5,"ma10_cross":false},{"ticker":"LYV","name":"Live Nation Entertainment","sector":"커뮤니케이션","industry":"Movies & Entertainment","rs_score":86.4,"return_252d":35.94,"close":195.89,"volume":1725100,"amount":337.9,"change_ratio":0.77,"vol_ratio":57.5,"from_high":-0.8,"ma10_cross":false},{"ticker":"ABNB","name":"Airbnb","sector":"경기소비재","industry":"Hotels, Resorts & Cruise Lines","rs_score":86.0,"return_252d":34.52,"close":183.6,"volume":2353100,"amount":432.0,"change_ratio":-0.55,"vol_ratio":50.9,"from_high":-7.2,"ma10_cross":false},{"ticker":"CAH","name":"Cardinal Health","sector":"헬스케어","industry":"Health Care Distributors","rs_score":85.4,"return_252d":34.11,"close":278.11,"volume":1243100,"amount":345.7,"change_ratio":0.98,"vol_ratio":50.4,"from_high":-2.9,"ma10_cross":false},{"ticker":"CDW","name":"CDW Corporation","sector":"정보기술","industry":"Technology Distributors","rs_score":85.0,"return_252d":33.83,"close":184.87,"volume":622400,"amount":115.1,"change_ratio":0.92,"vol_ratio":44.8,"from_high":-3.4,"ma10_cross":false},{"ticker":"REGN","name":"Regeneron Pharmaceuticals","sector":"헬스케어","industry":"Biotechnology","rs_score":84.2,"return_252d":32.88,"close":1043.34,"volume":360600,"amount":376.2,"change_ratio":1.08,"vol_ratio":45.5,"from_high":-2.3,"ma10_cross":false},{"ticker":"A","name":"Agilent Technologies","sector":"헬스케어","industry":"Life Sciences Tools & Services","rs_score":84.0,"return_252d":32.86,"close":183.83,"volume":1079800,"amount":198.5,"change_ratio":-0.24,"vol_ratio":59.1,"from_high":-2.7,"ma10_cross":false},{"ticker":"EXPD","name":"Expeditors International","sector":"산업재","industry":"Air Freight & Logistics","rs_score":83.8,"return_252d":32.77,"close":201.35,"volume":549600,"amount":110.7,"change_ratio":0.37,"vol_ratio":46.8,"from_high":-3.8,"ma10_cross":false},{"ticker":"WAB","name":"Wabtec","sector":"산업재","industry":"Construction Machinery & Heavy Transportation Equipment","rs_score":83.4,"return_252d":31.87,"close":289.51,"volume":717100,"amount":207.6,"change_ratio":1.55,"vol_ratio":77.0,"from_high":-6.0,"ma10_cross":false},{"ticker":"MCK","name":"McKesson","sector":"헬스케어","industry":"Health Care Distributors","rs_score":82.8,"return_252d":31.58,"close":1086.48,"volume":352200,"amount":382.7,"change_ratio":0.58,"vol_ratio":45.1,"from_high":-3.1,"ma10_cross":false},{"ticker":"MO","name":"Altria","sector":"필수소비재","industry":"Tobacco","rs_score":81.5,"return_252d":30.77,"close":76.83,"volume":5926400,"amount":455.3,"change_ratio":0.56,"vol_ratio":64.0,"from_high":-4.3,"ma10_cross":false},{"ticker":"DRI","name":"Darden Restaurants","sector":"경기소비재","industry":"Restaurants","rs_score":81.1,"return_252d":30.13,"close":243.34,"volume":826600,"amount":201.1,"change_ratio":-0.06,"vol_ratio":48.3,"from_high":-2.9,"ma10_cross":false},{"ticker":"CHD","name":"Church & Dwight","sector":"필수소비재","industry":"Household Products","rs_score":80.3,"return_252d":29.26,"close":110.19,"volume":1672800,"amount":184.3,"change_ratio":0.49,"vol_ratio":77.2,"from_high":-4.6,"ma10_cross":false},{"ticker":"ABBV","name":"AbbVie","sector":"헬스케어","industry":"Biotechnology","rs_score":78.8,"return_252d":27.08,"close":290.74,"volume":3645500,"amount":1059.9,"change_ratio":0.89,"vol_ratio":63.4,"from_high":-4.0,"ma10_cross":false},{"ticker":"WAT","name":"Waters Corporation","sector":"헬스케어","industry":"Life Sciences Tools & Services","rs_score":77.8,"return_252d":25.77,"close":481.98,"volume":452600,"amount":218.1,"change_ratio":0.08,"vol_ratio":68.5,"from_high":-2.1,"ma10_cross":false},{"ticker":"V","name":"Visa Inc.","sector":"금융","industry":"Transaction & Payment Processing Services","rs_score":76.2,"return_252d":24.73,"close":440.76,"volume":3797000,"amount":1673.6,"change_ratio":0.46,"vol_ratio":58.1,"from_high":-0.3,"ma10_cross":false},{"ticker":"ALL","name":"Allstate","sector":"금융","industry":"Property & Casualty Insurance","rs_score":75.8,"return_252d":24.5,"close":260.9,"volume":716700,"amount":187.0,"change_ratio":0.57,"vol_ratio":31.0,"from_high":-7.2,"ma10_cross":false},{"ticker":"TMO","name":"Thermo Fisher Scientific","sector":"헬스케어","industry":"Life Sciences Tools & Services","rs_score":75.2,"return_252d":24.11,"close":719.78,"volume":1016800,"amount":731.9,"change_ratio":0.24,"vol_ratio":55.9,"from_high":-1.1,"ma10_cross":false},{"ticker":"DLTR","name":"Dollar Tree","sector":"필수소비재","industry":"Consumer Staples Merchandise Retail","rs_score":74.9,"return_252d":23.87,"close":148.06,"volume":1165600,"amount":172.6,"change_ratio":0.71,"vol_ratio":53.0,"from_high":-5.7,"ma10_cross":false},{"ticker":"EW","name":"Edwards Lifesciences","sector":"헬스케어","industry":"Health Care Equipment","rs_score":73.3,"return_252d":22.66,"close":105.77,"volume":2152800,"amount":227.7,"change_ratio":-0.02,"vol_ratio":55.5,"from_high":-2.9,"ma10_cross":false},{"ticker":"ADP","name":"Automatic Data Processing","sector":"산업재","industry":"Human Resource & Employment Services","rs_score":72.1,"return_252d":21.59,"close":312.5,"volume":1908700,"amount":596.5,"change_ratio":0.04,"vol_ratio":66.3,"from_high":-4.5,"ma10_cross":false},{"ticker":"EMR","name":"Emerson Electric","sector":"산업재","industry":"Electrical Components & Equipment","rs_score":71.5,"return_252d":21.34,"close":164.4,"volume":2047800,"amount":336.7,"change_ratio":1.55,"vol_ratio":66.1,"from_high":-4.6,"ma10_cross":false},{"ticker":"IQV","name":"IQVIA","sector":"헬스케어","industry":"Life Sciences Tools & Services","rs_score":71.2,"return_252d":20.95,"close":272.32,"volume":525600,"amount":143.1,"change_ratio":0.18,"vol_ratio":48.7,"from_high":-4.3,"ma10_cross":false},{"ticker":"DIS","name":"Walt Disney Company (The)","sector":"커뮤니케이션","industry":"Movies & Entertainment","rs_score":69.4,"return_252d":19.18,"close":134.94,"volume":11005800,"amount":1485.1,"change_ratio":2.11,"vol_ratio":83.8,"from_high":-0.4,"ma10_cross":false},{"ticker":"ZBH","name":"Zimmer Biomet","sector":"헬스케어","industry":"Health Care Equipment","rs_score":68.6,"return_252d":18.56,"close":106.03,"volume":1376500,"amount":146.0,"change_ratio":2.24,"vol_ratio":61.6,"from_high":-5.8,"ma10_cross":true},{"ticker":"CTAS","name":"Cintas","sector":"산업재","industry":"Diversified Support Services","rs_score":67.6,"return_252d":18.07,"close":225.12,"volume":1148700,"amount":258.6,"change_ratio":0.37,"vol_ratio":43.4,"from_high":-3.6,"ma10_cross":false},{"ticker":"AMZN","name":"Amazon","sector":"경기소비재","industry":"Broadline Retail","rs_score":66.7,"return_252d":17.7,"close":273.24,"volume":22809800,"amount":6232.5,"change_ratio":0.15,"vol_ratio":47.1,"from_high":-4.9,"ma10_cross":false},{"ticker":"GEN","name":"Gen Digital","sector":"정보기술","industry":"Systems Software","rs_score":66.5,"return_252d":17.41,"close":32.23,"volume":3146400,"amount":101.4,"change_ratio":-0.8,"vol_ratio":37.0,"from_high":-2.5,"ma10_cross":false},{"ticker":"MA","name":"Mastercard","sector":"금융","industry":"Transaction & Payment Processing Services","rs_score":65.7,"return_252d":16.83,"close":673.37,"volume":1441200,"amount":970.5,"change_ratio":0.52,"vol_ratio":39.2,"from_high":-1.3,"ma10_cross":false},{"ticker":"NDAQ","name":"Nasdaq, Inc.","sector":"금융","industry":"Financial Exchanges & Data","rs_score":65.5,"return_252d":16.56,"close":114.24,"volume":2176900,"amount":248.7,"change_ratio":0.4,"vol_ratio":52.1,"from_high":-3.1,"ma10_cross":false},{"ticker":"MMM","name":"3M","sector":"산업재","industry":"Industrial Conglomerates","rs_score":64.1,"return_252d":15.82,"close":185.48,"volume":1673300,"amount":310.4,"change_ratio":0.34,"vol_ratio":61.7,"from_high":-5.8,"ma10_cross":false},{"ticker":"MRSH","name":"Marsh McLennan","sector":"금융","industry":"Insurance Brokers","rs_score":61.2,"return_252d":13.89,"close":211.73,"volume":1608100,"amount":340.5,"change_ratio":1.26,"vol_ratio":67.8,"from_high":-3.7,"ma10_cross":false},{"ticker":"OMC","name":"Omnicom Group","sector":"커뮤니케이션","industry":"Advertising","rs_score":60.6,"return_252d":13.75,"close":89.52,"volume":1832500,"amount":164.0,"change_ratio":0.52,"vol_ratio":47.5,"from_high":-7.3,"ma10_cross":false},{"ticker":"VLTO","name":"Veralto","sector":"산업재","industry":"Environmental & Facilities Services","rs_score":60.0,"return_252d":13.33,"close":116.32,"volume":1145000,"amount":133.2,"change_ratio":0.34,"vol_ratio":49.6,"from_high":-4.7,"ma10_cross":false},{"ticker":"PTC","name":"PTC Inc.","sector":"정보기술","industry":"Application Software","rs_score":57.1,"return_252d":11.6,"close":196.43,"volume":393000,"amount":77.2,"change_ratio":0.09,"vol_ratio":22.6,"from_high":-0.4,"ma10_cross":true},{"ticker":"SOLV","name":"Solventum","sector":"헬스케어","industry":"Health Care Technology","rs_score":54.8,"return_252d":10.2,"close":88.77,"volume":924800,"amount":82.1,"change_ratio":0.51,"vol_ratio":69.5,"from_high":-5.7,"ma10_cross":false},{"ticker":"AJG","name":"Arthur J. Gallagher & Co.","sector":"금융","industry":"Insurance Brokers","rs_score":53.4,"return_252d":9.27,"close":282.68,"volume":708400,"amount":200.3,"change_ratio":0.7,"vol_ratio":49.7,"from_high":-4.9,"ma10_cross":false}]};</script>
+<script>
+(function(){
+  var DS = window.US_DATES || [];           // YYYYMMDD, 최신 먼저
+  var DAY = window.US_DAY = window.US_DAY || {};
+  var cur = 0, sortKey = 'amount', sortDir = -1, shown = null;
+  var WD = ['일','월','화','수','목','금','토'];
+
+  function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function isNum(x){ return typeof x === 'number' && isFinite(x); }
+  function fInt(x){ return isNum(x) ? Math.round(x).toLocaleString('en-US') : '-'; }
+  function f2(x){ return isNum(x) ? x.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}) : '-'; }
+  function f1(x){ return isNum(x) ? x.toFixed(1) : '-'; }
+  function chg(x){ if(!isNum(x)) return '<td class="num">-</td>';
+    var c = x > 0 ? 'up' : (x < 0 ? 'down' : 'flat'); return '<td class="num ' + c + '">' + (x > 0 ? '+' : '') + x.toFixed(2) + '%</td>'; }
+  function iso(y){ return y.slice(0,4) + '-' + y.slice(4,6) + '-' + y.slice(6); }
+  function tkLink(t){ return '<a class="tk" target="_blank" rel="noopener" href="https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }
+
+  function load(ymd, cb){
+    if(DAY[ymd]) return cb(DAY[ymd]);
+    var s = document.createElement('script');
+    s.src = 'data/days/' + ymd + '.js';
+    s.onload = function(){ cb(DAY[ymd] || null); };
+    s.onerror = function(){ cb(null); };
+    document.head.appendChild(s);
+  }
+
+  function pie(items){
+    var cnt = {}, total = items.length;
+    items.forEach(function(it){ cnt[it.sector] = (cnt[it.sector] || 0) + 1; });
+    var arr = Object.keys(cnt).map(function(k){ return [k, cnt[k]]; }).sort(function(a, b){ return b[1] - a[1]; });
+    if(arr.length > 7){ var rest = arr.slice(7).reduce(function(s, a){ return s + a[1]; }, 0); arr = arr.slice(0, 7).concat([['기타', rest]]); }
+    var cx = 110, cy = 110, R = 100, r = 55, ang = -90, parts = '', legend = '';
+    arr.forEach(function(a, i){
+      var frac = a[1] / total, a0 = ang * Math.PI / 180, a1 = (ang + frac * 360) * Math.PI / 180;
+      ang += frac * 360;
+      var pct = frac * 100, tip = esc(a[0] + ' · ' + a[1] + '개 (' + pct.toFixed(1) + '%)'), col = 'var(--vz' + (i + 1) + ')';
+      if(frac >= 0.999){
+        parts += '<circle cx="' + cx + '" cy="' + cy + '" r="' + (R + r) / 2 + '" fill="none" stroke="' + col + '" stroke-width="' + (R - r) + '"><title>' + tip + '</title></circle>';
+      } else {
+        var p = function(rad, an){ return (cx + rad * Math.cos(an)).toFixed(2) + ' ' + (cy + rad * Math.sin(an)).toFixed(2); };
+        var large = frac > 0.5 ? 1 : 0;
+        parts += '<path d="M' + p(R, a0) + ' A' + R + ' ' + R + ' 0 ' + large + ' 1 ' + p(R, a1) + ' L' + p(r, a1) + ' A' + r + ' ' + r + ' 0 ' + large + ' 0 ' + p(r, a0) + ' Z" fill="' + col + '" stroke="var(--panel)" stroke-width="2"><title>' + tip + '</title></path>';
+      }
+      if(pct >= 8){ var am = (a0 + a1) / 2, mid = (R + r) / 2;
+        parts += '<text x="' + (cx + mid * Math.cos(am)).toFixed(1) + '" y="' + (cy + mid * Math.sin(am)).toFixed(1) + '" class="pie-pct">' + pct.toFixed(0) + '%</text>'; }
+      legend += '<div class="lg-row"><span class="lg-swatch" style="background:' + col + '"></span><span class="lg-name">' + esc(a[0]) + '</span><span class="lg-val">' + a[1] + '개 · ' + pct.toFixed(1) + '%</span></div>';
+    });
+    return { html: '<div class="pie-box"><svg viewBox="0 0 220 220" role="img" aria-label="섹터 분포 도넛 차트">' + parts + '</svg><div class="pie-legend">' + legend + '</div></div>', n: Object.keys(cnt).length };
+  }
+
+  function streakBars(items){
+    var d = items.filter(function(it){ return (it.streak || 1) >= 2; })
+      .sort(function(a, b){ return (b.streak - a.streak) || (b.amount - a.amount); }).slice(0, 10);
+    if(!d.length) return '<p class="muted">2일 이상 연속 등장한 종목이 없습니다.</p>';
+    var mx = d[0].streak;
+    return d.map(function(it){
+      return '<div class="bar-row" title="' + esc(it.name) + ' · ' + it.streak + '일 연속"><div class="bar-label">' + esc(it.ticker) + '<small>' + esc(it.name) + '</small></div>'
+        + '<div class="bar-track"><div class="bar-fill" style="width:' + (it.streak / mx * 100).toFixed(0) + '%"></div></div><div class="bar-val">' + it.streak + '일</div></div>';
+    }).join('');
+  }
+
+  var COLS = [['amount','거래대금(백만$)'],['change_ratio','등락률'],['rs_score','RS'],['return_252d','1년 수익률'],['close','종가($)']];
+
+  function mainTable(items){
+    var rows = items.slice().sort(function(a, b){
+      var x = a[sortKey], y = b[sortKey];
+      if(typeof x === 'string') return sortDir * x.localeCompare(y);
+      return sortDir * ((x || 0) - (y || 0));
+    });
+    var th = '<th>#</th><th class="sortable' + (sortKey === 'ticker' ? ' sorted' : '') + '" data-k="ticker">종목' + arrow('ticker') + '</th>';
+    COLS.forEach(function(c){ th += '<th class="num sortable' + (sortKey === c[0] ? ' sorted' : '') + '" data-k="' + c[0] + '">' + c[1] + arrow(c[0]) + '</th>'; });
+    th += '<th class="sortable' + (sortKey === 'sector' ? ' sorted' : '') + '" data-k="sector">섹터 · 산업' + arrow('sector') + '</th>'
+        + '<th class="sortable' + (sortKey === 'streak' ? ' sorted' : '') + '" data-k="streak">등장' + arrow('streak') + '</th>';
+    var body = rows.map(function(it, i){
+      var st = it.streak || 1;
+      var badge = st <= 1 ? '<span class="badge new">NEW</span>' : '<span class="badge streak">' + st + '일 연속</span>';
+      return '<tr><td class="rank">' + (i + 1) + '</td>'
+        + '<td class="name" title="' + esc(it.name) + '">' + tkLink(it.ticker) + '<span class="co">' + esc(it.name) + '</span></td>'
+        + '<td class="num strong">' + fInt(it.amount) + '</td>' + chg(it.change_ratio)
+        + '<td class="num">' + f1(it.rs_score) + '</td>'
+        + '<td class="num">' + (isNum(it.return_252d) ? it.return_252d.toFixed(1) + '%' : '-') + '</td>'
+        + '<td class="num">' + f2(it.close) + '</td>'
+        + '<td class="ind" title="' + esc(it.industry) + '"><b>' + esc(it.sector) + '</b>' + (it.industry ? ' · ' + esc(it.industry) : '') + '</td>'
+        + '<td class="st">' + badge + '</td></tr>';
+    }).join('');
+    if(!body) body = '<tr><td colspan="9" class="empty">이 날은 조건을 통과한 종목이 없습니다.</td></tr>';
+    return '<div class="tablewrap"><table id="main"><thead><tr>' + th + '</tr></thead><tbody>' + body + '</tbody></table></div>';
+  }
+  function arrow(k){ return sortKey === k ? (sortDir < 0 ? ' ▼' : ' ▲') : ''; }
+
+  function watchTable(d){
+    var w = d.watch || [];
+    var note = d.high_52w_ratio ? ' · 52주 고가 대비 -' + Math.round((1 - d.high_52w_ratio) * 100) + '% 이내 기준' : '';
+    var body;
+    if(!w.length){ body = '<p class="muted">추세 조건을 통과하고 거래량만 미달인 종목이 없습니다.</p>'; }
+    else {
+      body = '<div class="tablewrap"><table><thead><tr><th>종목</th><th class="num">종가($)</th><th class="num">등락률</th><th class="num">RS</th>'
+        + '<th class="num">거래량/5일평균</th><th class="num">52주 고가 대비</th><th>섹터</th></tr></thead><tbody>'
+        + w.map(function(it){
+            return '<tr><td class="name" title="' + esc(it.name) + '">' + tkLink(it.ticker) + '<span class="co">' + esc(it.name) + '</span></td>'
+              + '<td class="num">' + f2(it.close) + '</td>' + chg(it.change_ratio) + '<td class="num">' + f1(it.rs_score) + '</td>'
+              + '<td class="num">' + (isNum(it.vol_ratio) ? it.vol_ratio.toFixed(0) + '%' : '-') + '</td>'
+              + '<td class="num">' + (isNum(it.from_high) ? (it.from_high > 0 ? '+' : '') + it.from_high.toFixed(1) + '%' : '-') + '</td>'
+              + '<td class="ind">' + esc(it.sector) + '</td></tr>';
+          }).join('') + '</tbody></table></div>';
+    }
+    return '<section><h2>거래량 대기 종목 <span class="h2sub">(' + w.length + '개 · 추세 조건 통과 · 거래량만 미달' + note + ')</span></h2>' + body
+      + '<p class="muted">참고 목록입니다. 거래량이 5일 평균을 넘는 날 선정 종목으로 올라옵니다. RS 높은 순.</p></section>';
+  }
+
+  function render(d){
+    var v = document.getElementById('view');
+    if(!d){ v.innerHTML = '<p class="muted">이 날짜의 자료를 불러오지 못했습니다.</p>'; return; }
+    shown = d;
+    var items = d.items || [], n = items.length;
+    var nNew = items.filter(function(it){ return (it.streak || 1) <= 1; }).length;
+    var avg = n ? items.reduce(function(s, it){ return s + it.rs_score; }, 0) / n : NaN;
+    var p = n ? pie(items) : null;
+    var dt = new Date(+d.date.slice(0,4), +d.date.slice(5,7) - 1, +d.date.slice(8,10));
+    document.getElementById('dateline').innerHTML = esc(d.date) + ' (' + WD[dt.getDay()] + ') 미국 장 마감 기준 <span class="gen">(생성 ' + esc(d.generated) + ' 한국 시간)</span>';
+    var pct = d.high_52w_ratio ? Math.round((1 - d.high_52w_ratio) * 100) : 25;
+    var more = (d.passed_n > n) ? ' <span class="h2sub">· 조건 통과 ' + d.passed_n + '개 중 거래대금 상위 ' + n + '개</span>' : '';
+    v.innerHTML =
+      '<section class="cards">'
+      + '<div class="card"><div class="k">선정 종목</div><div class="v">' + n + '<span>개</span></div></div>'
+      + '<div class="card"><div class="k">신규 진입</div><div class="v">' + nNew + '<span>개</span></div></div>'
+      + '<div class="card"><div class="k">평균 RS 점수</div><div class="v">' + (isNum(avg) ? avg.toFixed(1) : '-') + '</div></div>'
+      + '<div class="card"><div class="k">섹터 수</div><div class="v">' + (p ? p.n : 0) + '<span>개</span></div></div>'
+      + '</section>'
+      + '<details class="rules"><summary>선정 조건 보기 (대상 ' + fInt(d.universe_n) + '종목 → RS 50 이상 ' + fInt(d.rs_pass_n) + ' → 조건 통과 ' + fInt(d.passed_n) + ')</summary><ul>'
+      + '<li><b>대상</b>: S&amp;P 500 + 나스닥 100 편입 종목</li>'
+      + '<li><b>RS 50 이상</b>: 대상 종목 안에서 1년(252거래일) 수익률이 상위 절반</li>'
+      + '<li><b>정배열</b>: 종가 &gt; 50일선 &gt; 150일선 &gt; 200일선</li>'
+      + '<li><b>200일선 상승</b>: 1개월 전보다 높고, 그 기간 중 70% 이상의 날에 올랐을 것</li>'
+      + '<li><b>52주 저가 대비 +30% 이상</b>, <b>52주 고가 대비 -' + pct + '% 이내</b></li>'
+      + '<li><b>거래량</b>: 당일 거래량 &gt; 5일 평균 (이것만 모자라면 아래 \'거래량 대기\')</li>'
+      + '<li>통과 종목을 거래대금 순으로 최대 50개까지 싣습니다. 한국판 알파노트 주도주와 같은 조건식입니다.</li>'
+      + '</ul></details>'
+      + '<section><h2>선정 종목 <span class="h2sub">(머리글을 누르면 정렬)</span>' + more + '</h2><div id="tbl">' + mainTable(items) + '</div></section>'
+      + '<section><h2>섹터 분포</h2><div class="chart-card">' + (p ? p.html : '<p class="muted">데이터 없음</p>') + '</div></section>'
+      + '<section><h2>연속 등장 종목 <span class="h2sub">(2일 이상)</span></h2><div class="chart-card">' + streakBars(items) + '</div></section>'
+      + watchTable(d);
+  }
+
+  document.addEventListener('click', function(e){
+    var th = e.target.closest ? e.target.closest('#main th.sortable') : null;
+    if(!th || !shown) return;
+    var k = th.getAttribute('data-k');
+    if(k === sortKey){ sortDir = -sortDir; } else { sortKey = k; sortDir = (k === 'ticker' || k === 'sector') ? 1 : -1; }
+    document.getElementById('tbl').innerHTML = mainTable(shown.items || []);
+  });
+
+  function q(s){ return document.querySelector(s); }
+  function show(i){
+    cur = Math.max(0, Math.min(DS.length - 1, i));
+    var ymd = DS[cur];
+    q('.dp-date').value = iso(ymd);
+    q('.dp-prev').disabled = (cur === DS.length - 1);
+    q('.dp-next').disabled = (cur === 0);
+    q('.dp-latest').disabled = (cur === 0);
+    try { history.replaceState(null, '', '#' + ymd); } catch(e) {}
+    load(ymd, function(d){ if(DS[cur] === ymd) render(d); });
+  }
+
+  function themeCur(){ var t = document.documentElement.dataset.theme; if(t) return t;
+    return (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light'; }
+  function themeSync(){ q('#theme-toggle').textContent = themeCur() === 'dark' ? '\u2600\uFE0F' : '\uD83C\uDF19'; }
+  q('#theme-toggle').addEventListener('click', function(){
+    var next = themeCur() === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e) {}
+    themeSync();
+  });
+  themeSync();
+
+  if(!DS.length){ document.getElementById('view').innerHTML = '<p class="muted">아직 자료가 없습니다.</p>'; return; }
+  var inp = q('.dp-date');
+  inp.min = iso(DS[DS.length - 1]); inp.max = iso(DS[0]);
+  inp.addEventListener('change', function(){
+    if(!inp.value) return;
+    var ymd = inp.value.replace(/-/g, ''), i = DS.indexOf(ymd);
+    if(i === -1){ for(var k = 0; k < DS.length; k++){ if(DS[k] <= ymd){ i = k; break; } } if(i === -1) i = DS.length - 1; }
+    show(i);
+  });
+  q('.dp-prev').addEventListener('click', function(){ show(cur + 1); });
+  q('.dp-next').addEventListener('click', function(){ show(cur - 1); });
+  q('.dp-latest').addEventListener('click', function(){ show(0); });
+  var h = location.hash.slice(1);
+  show(h && DS.indexOf(h) !== -1 ? DS.indexOf(h) : 0);
+})();
+</script>
+</body></html>

@@ -1,0 +1,4667 @@
+{
+ "fetched": "2026-12-24",
+ "items": [
+  {
+   "ticker": "A",
+   "name": "Agilent Technologies",
+   "sector_en": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "ABNB",
+   "name": "Airbnb",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Hotels, Resorts & Cruise Lines",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "ABT",
+   "name": "Abbott Laboratories",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "ACGL",
+   "name": "Arch Capital Group",
+   "sector_en": "Financials",
+   "industry": "Property & Casualty Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "ACN",
+   "name": "Accenture",
+   "sector_en": "Information Technology",
+   "industry": "IT Consulting & Other Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ADI",
+   "name": "Analog Devices",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ADM",
+   "name": "Archer Daniels Midland",
+   "sector_en": "Consumer Staples",
+   "industry": "Agricultural Products & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "ADP",
+   "name": "Automatic Data Processing",
+   "sector_en": "Industrials",
+   "industry": "Human Resource & Employment Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "ADSK",
+   "name": "Autodesk",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "AEE",
+   "name": "Ameren",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "AEP",
+   "name": "American Electric Power",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": true,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "AFL",
+   "name": "Aflac",
+   "sector_en": "Financials",
+   "industry": "Life & Health Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "AIG",
+   "name": "American International Group",
+   "sector_en": "Financials",
+   "industry": "Multi-line Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "AIZ",
+   "name": "Assurant",
+   "sector_en": "Financials",
+   "industry": "Multi-line Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "sector_en": "Financials",
+   "industry": "Insurance Brokers",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "AKAM",
+   "name": "Akamai Technologies",
+   "sector_en": "Information Technology",
+   "industry": "Internet Services & Infrastructure",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ALAB",
+   "name": "Astera Labs",
+   "sector_en": "Technology",
+   "industry": "Semiconductors",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ALB",
+   "name": "Albemarle Corporation",
+   "sector_en": "Materials",
+   "industry": "Specialty Chemicals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "ALGN",
+   "name": "Align Technology",
+   "sector_en": "Health Care",
+   "industry": "Health Care Supplies",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "ALL",
+   "name": "Allstate",
+   "sector_en": "Financials",
+   "industry": "Property & Casualty Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "ALLE",
+   "name": "Allegion",
+   "sector_en": "Industrials",
+   "industry": "Building Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductor Materials & Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "AMCR",
+   "name": "Amcor",
+   "sector_en": "Materials",
+   "industry": "Paper & Plastic Packaging Products & Materials",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "AME",
+   "name": "Ametek",
+   "sector_en": "Industrials",
+   "industry": "Electrical Components & Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "AMGN",
+   "name": "Amgen",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "AMP",
+   "name": "Ameriprise Financial",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "AMT",
+   "name": "American Tower",
+   "sector_en": "Real Estate",
+   "industry": "Telecom Tower REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Broadline Retail",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "sector_en": "Information Technology",
+   "industry": "Communications Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "sector_en": "Technology",
+   "industry": "Software",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "AON",
+   "name": "Aon plc",
+   "sector_en": "Financials",
+   "industry": "Insurance Brokers",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "AOS",
+   "name": "A. O. Smith",
+   "sector_en": "Industrials",
+   "industry": "Building Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "APD",
+   "name": "Air Products",
+   "sector_en": "Materials",
+   "industry": "Industrial Gases",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "APH",
+   "name": "Amphenol",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "sector_en": "Communication Services",
+   "industry": "Advertising",
+   "sp500": true,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "APTV",
+   "name": "Aptiv",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Automotive Parts & Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "ARES",
+   "name": "Ares Management",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "ARM",
+   "name": "Arm Holdings",
+   "sector_en": "Technology",
+   "industry": "Semiconductors",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML Holding",
+   "sector_en": "Technology",
+   "industry": "Industrial Machinery",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ATO",
+   "name": "Atmos Energy",
+   "sector_en": "Utilities",
+   "industry": "Gas Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "AVY",
+   "name": "Avery Dennison",
+   "sector_en": "Materials",
+   "industry": "Paper & Plastic Packaging Products & Materials",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "sector_en": "Utilities",
+   "industry": "Water Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "AXP",
+   "name": "American Express",
+   "sector_en": "Financials",
+   "industry": "Consumer Finance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Automotive Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "BA",
+   "name": "Boeing",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "BAC",
+   "name": "Bank of America",
+   "sector_en": "Financials",
+   "industry": "Diversified Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "BALL",
+   "name": "Ball Corporation",
+   "sector_en": "Materials",
+   "industry": "Metal, Glass & Plastic Containers",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "BAX",
+   "name": "Baxter International",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "BBY",
+   "name": "Best Buy",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Computer & Electronics Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "BDX",
+   "name": "Becton Dickinson",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "sector_en": "Industrials",
+   "industry": "Electrical Components & Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "BEN",
+   "name": "Franklin Resources",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "BF.B",
+   "name": "Brown–Forman",
+   "sector_en": "Consumer Staples",
+   "industry": "Distillers & Vintners",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "BG",
+   "name": "Bunge Global",
+   "sector_en": "Consumer Staples",
+   "industry": "Agricultural Products & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "BKNG",
+   "name": "Booking Holdings",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Hotels, Resorts & Cruise Lines",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "BKR",
+   "name": "Baker Hughes",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Equipment & Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "BLK",
+   "name": "BlackRock",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "BMY",
+   "name": "Bristol Myers Squibb",
+   "sector_en": "Health Care",
+   "industry": "Pharmaceuticals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "BNY",
+   "name": "BNY Mellon",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "BR",
+   "name": "Broadridge Financial Solutions",
+   "sector_en": "Industrials",
+   "industry": "Data Processing & Outsourced Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "sector_en": "Financials",
+   "industry": "Multi-Sector Holdings",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "BRO",
+   "name": "Brown & Brown",
+   "sector_en": "Financials",
+   "industry": "Insurance Brokers",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "BSX",
+   "name": "Boston Scientific",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "BX",
+   "name": "Blackstone Inc.",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "BXP",
+   "name": "BXP, Inc.",
+   "sector_en": "Real Estate",
+   "industry": "Office REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "C",
+   "name": "Citigroup",
+   "sector_en": "Financials",
+   "industry": "Diversified Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "CAH",
+   "name": "Cardinal Health",
+   "sector_en": "Health Care",
+   "industry": "Health Care Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "CARR",
+   "name": "Carrier Global",
+   "sector_en": "Industrials",
+   "industry": "Building Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "CASY",
+   "name": "Casey's",
+   "sector_en": "Consumer Staples",
+   "industry": "Food Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "CAT",
+   "name": "Caterpillar Inc.",
+   "sector_en": "Industrials",
+   "industry": "Construction Machinery & Heavy Transportation Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "CB",
+   "name": "Chubb Limited",
+   "sector_en": "Financials",
+   "industry": "Property & Casualty Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "CBOE",
+   "name": "Cboe Global Markets",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "CBRE",
+   "name": "CBRE Group",
+   "sector_en": "Real Estate",
+   "industry": "Real Estate Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "CCEP",
+   "name": "Coca-Cola Europacific Partners",
+   "sector_en": "Consumer Staples",
+   "industry": "Soft Drinks",
+   "sp500": false,
+   "ndx": true,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "CCI",
+   "name": "Crown Castle",
+   "sector_en": "Real Estate",
+   "industry": "Telecom Tower REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "CCL",
+   "name": "Carnival Corporation",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Hotels, Resorts & Cruise Lines",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "CDNS",
+   "name": "Cadence Design Systems",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "CDW",
+   "name": "CDW Corporation",
+   "sector_en": "Information Technology",
+   "industry": "Technology Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "CEG",
+   "name": "Constellation Energy",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": true,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "CF",
+   "name": "CF Industries",
+   "sector_en": "Materials",
+   "industry": "Fertilizers & Agricultural Chemicals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "CFG",
+   "name": "Citizens Financial Group",
+   "sector_en": "Financials",
+   "industry": "Regional Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "CHD",
+   "name": "Church & Dwight",
+   "sector_en": "Consumer Staples",
+   "industry": "Household Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "CHRW",
+   "name": "C.H. Robinson",
+   "sector_en": "Industrials",
+   "industry": "Air Freight & Logistics",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "sector_en": "Communication Services",
+   "industry": "Cable & Satellite",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "CI",
+   "name": "Cigna",
+   "sector_en": "Health Care",
+   "industry": "Health Care Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "sector_en": "Information Technology",
+   "industry": "Communications Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "CINF",
+   "name": "Cincinnati Financial",
+   "sector_en": "Financials",
+   "industry": "Property & Casualty Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "CL",
+   "name": "Colgate-Palmolive",
+   "sector_en": "Consumer Staples",
+   "industry": "Household Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "CLX",
+   "name": "Clorox",
+   "sector_en": "Consumer Staples",
+   "industry": "Household Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "CMCSA",
+   "name": "Comcast",
+   "sector_en": "Communication Services",
+   "industry": "Cable & Satellite",
+   "sp500": true,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "CME",
+   "name": "CME Group",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Restaurants",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "CMI",
+   "name": "Cummins",
+   "sector_en": "Industrials",
+   "industry": "Construction Machinery & Heavy Transportation Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "CMS",
+   "name": "CMS Energy",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "CNC",
+   "name": "Centene Corporation",
+   "sector_en": "Health Care",
+   "industry": "Managed Health Care",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "CNP",
+   "name": "CenterPoint Energy",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "COF",
+   "name": "Capital One",
+   "sector_en": "Financials",
+   "industry": "Consumer Finance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "COO",
+   "name": "Cooper Companies (The)",
+   "sector_en": "Health Care",
+   "industry": "Health Care Supplies",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "COP",
+   "name": "ConocoPhillips",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "COR",
+   "name": "Cencora",
+   "sector_en": "Health Care",
+   "industry": "Health Care Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "COST",
+   "name": "Costco",
+   "sector_en": "Consumer Staples",
+   "industry": "Consumer Staples Merchandise Retail",
+   "sp500": true,
+   "ndx": true,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "CPAY",
+   "name": "Corpay",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "sector_en": "Industrials",
+   "industry": "Diversified Support Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "CPT",
+   "name": "Camden Property Trust",
+   "sector_en": "Real Estate",
+   "industry": "Multi-Family Residential REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "CRH",
+   "name": "CRH plc",
+   "sector_en": "Materials",
+   "industry": "Construction Materials",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "sector_en": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "sector_en": "Information Technology",
+   "industry": "Systems Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco",
+   "sector_en": "Information Technology",
+   "industry": "Communications Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "CSGP",
+   "name": "CoStar Group",
+   "sector_en": "Real Estate",
+   "industry": "Real Estate Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "CSX",
+   "name": "CSX Corporation",
+   "sector_en": "Industrials",
+   "industry": "Rail Transportation",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "CTAS",
+   "name": "Cintas",
+   "sector_en": "Industrials",
+   "industry": "Diversified Support Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "CTSH",
+   "name": "Cognizant",
+   "sector_en": "Information Technology",
+   "industry": "IT Consulting & Other Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "CVNA",
+   "name": "Carvana",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Automotive Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "CVS",
+   "name": "CVS Health",
+   "sector_en": "Health Care",
+   "industry": "Health Care Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron Corporation",
+   "sector_en": "Energy",
+   "industry": "Integrated Oil & Gas",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "D",
+   "name": "Dominion Energy",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "DAL",
+   "name": "Delta Air Lines",
+   "sector_en": "Industrials",
+   "industry": "Passenger Airlines",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "DASH",
+   "name": "DoorDash",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Specialized Consumer Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "DD",
+   "name": "DuPont",
+   "sector_en": "Industrials",
+   "industry": "Industrial Conglomerates",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "DE",
+   "name": "Deere & Company",
+   "sector_en": "Industrials",
+   "industry": "Agricultural & Farm Machinery",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "DECK",
+   "name": "Deckers Brands",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Footwear",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "DG",
+   "name": "Dollar General",
+   "sector_en": "Consumer Staples",
+   "industry": "Consumer Staples Merchandise Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "DGX",
+   "name": "Quest Diagnostics",
+   "sector_en": "Health Care",
+   "industry": "Health Care Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "DHI",
+   "name": "D. R. Horton",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Homebuilding",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "DHR",
+   "name": "Danaher Corporation",
+   "sector_en": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "DIS",
+   "name": "Walt Disney Company (The)",
+   "sector_en": "Communication Services",
+   "industry": "Movies & Entertainment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "DLR",
+   "name": "Digital Realty",
+   "sector_en": "Real Estate",
+   "industry": "Data Center REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "DLTR",
+   "name": "Dollar Tree",
+   "sector_en": "Consumer Staples",
+   "industry": "Consumer Staples Merchandise Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "DOC",
+   "name": "Healthpeak Properties",
+   "sector_en": "Real Estate",
+   "industry": "Health Care REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "DOV",
+   "name": "Dover Corporation",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "DOW",
+   "name": "Dow Inc.",
+   "sector_en": "Materials",
+   "industry": "Commodity Chemicals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "DPZ",
+   "name": "Domino's",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Restaurants",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "DRI",
+   "name": "Darden Restaurants",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Restaurants",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "DUK",
+   "name": "Duke Energy",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "DVA",
+   "name": "DaVita",
+   "sector_en": "Health Care",
+   "industry": "Health Care Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "DVN",
+   "name": "Devon Energy",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "DXCM",
+   "name": "Dexcom",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "EBAY",
+   "name": "eBay Inc.",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Broadline Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "ECHO",
+   "name": "EchoStar",
+   "sector_en": "Communication Services",
+   "industry": "Wireless Telecommunication Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "sector_en": "Materials",
+   "industry": "Specialty Chemicals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "ED",
+   "name": "Consolidated Edison",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "EFX",
+   "name": "Equifax",
+   "sector_en": "Industrials",
+   "industry": "Research & Consulting Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "EG",
+   "name": "Everest Group",
+   "sector_en": "Financials",
+   "industry": "Reinsurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "EIX",
+   "name": "Edison International",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "EL",
+   "name": "Estée Lauder Companies (The)",
+   "sector_en": "Consumer Staples",
+   "industry": "Personal Care Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "ELV",
+   "name": "Elevance Health",
+   "sector_en": "Health Care",
+   "industry": "Managed Health Care",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "EME",
+   "name": "Emcor",
+   "sector_en": "Industrials",
+   "industry": "Construction & Engineering",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "EMR",
+   "name": "Emerson Electric",
+   "sector_en": "Industrials",
+   "industry": "Electrical Components & Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "EOG",
+   "name": "EOG Resources",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "EQIX",
+   "name": "Equinix",
+   "sector_en": "Real Estate",
+   "industry": "Data Center REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "EQT",
+   "name": "EQT Corporation",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "ERIE",
+   "name": "Erie Indemnity",
+   "sector_en": "Financials",
+   "industry": "Insurance Brokers",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "ES",
+   "name": "Eversource Energy",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "ESS",
+   "name": "Essex Property Trust",
+   "sector_en": "Real Estate",
+   "industry": "Multi-Family Residential REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "ETN",
+   "name": "Eaton Corporation",
+   "sector_en": "Industrials",
+   "industry": "Electrical Components & Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "ETR",
+   "name": "Entergy",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "EVRG",
+   "name": "Evergy",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "EW",
+   "name": "Edwards Lifesciences",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "EXC",
+   "name": "Exelon",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": true,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "EXE",
+   "name": "Expand Energy",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "EXPD",
+   "name": "Expeditors International",
+   "sector_en": "Industrials",
+   "industry": "Air Freight & Logistics",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "EXPE",
+   "name": "Expedia Group",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Hotels, Resorts & Cruise Lines",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "EXR",
+   "name": "Extra Space Storage",
+   "sector_en": "Real Estate",
+   "industry": "Self-Storage REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor Company",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Automobile Manufacturers",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "FANG",
+   "name": "Diamondback Energy",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": true,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "FAST",
+   "name": "Fastenal",
+   "sector_en": "Industrials",
+   "industry": "Trading Companies & Distributors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan",
+   "sector_en": "Materials",
+   "industry": "Copper",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "FDS",
+   "name": "FactSet",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "FDX",
+   "name": "FedEx",
+   "sector_en": "Industrials",
+   "industry": "Air Freight & Logistics",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "FDXF",
+   "name": "FedEx Freight",
+   "sector_en": "Industrials",
+   "industry": "Cargo Ground Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "FE",
+   "name": "FirstEnergy",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "FER",
+   "name": "Ferrovial",
+   "sector_en": "Industrials",
+   "industry": "Military, Government, Technical",
+   "sp500": false,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "FERG",
+   "name": "Ferguson Enterprises",
+   "sector_en": "Industrials",
+   "industry": "Trading Companies & Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Communications Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "FICO",
+   "name": "Fair Isaac",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "FIS",
+   "name": "Fidelity National Information Services",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "FISV",
+   "name": "Fiserv",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "FITB",
+   "name": "Fifth Third Bancorp",
+   "sector_en": "Financials",
+   "industry": "Regional Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "FIX",
+   "name": "Comfort Systems USA",
+   "sector_en": "Industrials",
+   "industry": "Construction & Engineering",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "FLEX",
+   "name": "Flex Ltd.",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Manufacturing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "FOX",
+   "name": "Fox Corporation (Class B)",
+   "sector_en": "Communication Services",
+   "industry": "Broadcasting",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "FOXA",
+   "name": "Fox Corporation (Class A)",
+   "sector_en": "Communication Services",
+   "industry": "Broadcasting",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "FRT",
+   "name": "Federal Realty Investment Trust",
+   "sector_en": "Real Estate",
+   "industry": "Retail REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "FSLR",
+   "name": "First Solar",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "sector_en": "Information Technology",
+   "industry": "Systems Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "FTV",
+   "name": "Fortive",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "GD",
+   "name": "General Dynamics",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "GDDY",
+   "name": "GoDaddy",
+   "sector_en": "Information Technology",
+   "industry": "Internet Services & Infrastructure",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "GE",
+   "name": "GE Aerospace",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "GEHC",
+   "name": "GE HealthCare",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "GEN",
+   "name": "Gen Digital",
+   "sector_en": "Information Technology",
+   "industry": "Systems Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "sector_en": "Industrials",
+   "industry": "Heavy Electrical Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "GILD",
+   "name": "Gilead Sciences",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "GIS",
+   "name": "General Mills",
+   "sector_en": "Consumer Staples",
+   "industry": "Packaged Foods & Meats",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "GL",
+   "name": "Globe Life",
+   "sector_en": "Financials",
+   "industry": "Life & Health Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "GLW",
+   "name": "Corning Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "GM",
+   "name": "General Motors",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Automobile Manufacturers",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "GNRC",
+   "name": "Generac",
+   "sector_en": "Industrials",
+   "industry": "Heavy Electrical Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc. (Class C)",
+   "sector_en": "Communication Services",
+   "industry": "Interactive Media & Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector_en": "Communication Services",
+   "industry": "Interactive Media & Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "GPC",
+   "name": "Genuine Parts Company",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "GPN",
+   "name": "Global Payments",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "GRMN",
+   "name": "Garmin",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Consumer Electronics",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "sector_en": "Financials",
+   "industry": "Investment Banking & Brokerage",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "GWW",
+   "name": "W. W. Grainger",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "HAL",
+   "name": "Halliburton",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Equipment & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "HAS",
+   "name": "Hasbro",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Leisure Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "HBAN",
+   "name": "Huntington Bancshares",
+   "sector_en": "Financials",
+   "industry": "Regional Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "HCA",
+   "name": "HCA Healthcare",
+   "sector_en": "Health Care",
+   "industry": "Health Care Facilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "HD",
+   "name": "Home Depot (The)",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Home Improvement Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "HIG",
+   "name": "Hartford (The)",
+   "sector_en": "Financials",
+   "industry": "Property & Casualty Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "HII",
+   "name": "Huntington Ingalls Industries",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "HLT",
+   "name": "Hilton Worldwide",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Hotels, Resorts & Cruise Lines",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "HON",
+   "name": "Honeywell Technologies",
+   "sector_en": "Industrials",
+   "industry": "Industrial Conglomerates",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "HONA",
+   "name": "Honeywell Aerospace",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "HOOD",
+   "name": "Robinhood Markets",
+   "sector_en": "Financials",
+   "industry": "Investment Banking & Brokerage",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "HPQ",
+   "name": "HP Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "HRL",
+   "name": "Hormel Foods",
+   "sector_en": "Consumer Staples",
+   "industry": "Packaged Foods & Meats",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "HSIC",
+   "name": "Henry Schein",
+   "sector_en": "Health Care",
+   "industry": "Health Care Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "HST",
+   "name": "Host Hotels & Resorts",
+   "sector_en": "Real Estate",
+   "industry": "Hotel & Resort REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "HSY",
+   "name": "Hershey Company (The)",
+   "sector_en": "Consumer Staples",
+   "industry": "Packaged Foods & Meats",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "HUBB",
+   "name": "Hubbell Incorporated",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "HUM",
+   "name": "Humana",
+   "sector_en": "Health Care",
+   "industry": "Managed Health Care",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "HWM",
+   "name": "Howmet Aerospace",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "IBKR",
+   "name": "Interactive Brokers",
+   "sector_en": "Financials",
+   "industry": "Investment Banking & Brokerage",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "sector_en": "Information Technology",
+   "industry": "IT Consulting & Other Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ICE",
+   "name": "Intercontinental Exchange",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "IDXX",
+   "name": "Idexx Laboratories",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "IEX",
+   "name": "IDEX Corporation",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "IFF",
+   "name": "International Flavors & Fragrances",
+   "sector_en": "Materials",
+   "industry": "Specialty Chemicals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "ILMN",
+   "name": "Illumina, Inc.",
+   "sector_en": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "INCY",
+   "name": "Incyte",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "INTU",
+   "name": "Intuit",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "INVH",
+   "name": "Invitation Homes",
+   "sector_en": "Real Estate",
+   "industry": "Single-Family Residential REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "IP",
+   "name": "International Paper",
+   "sector_en": "Materials",
+   "industry": "Paper & Plastic Packaging Products & Materials",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "IQV",
+   "name": "IQVIA",
+   "sector_en": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "IR",
+   "name": "Ingersoll Rand",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "IRM",
+   "name": "Iron Mountain",
+   "sector_en": "Real Estate",
+   "industry": "Other Specialized REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "IT",
+   "name": "Gartner",
+   "sector_en": "Information Technology",
+   "industry": "IT Consulting & Other Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ITW",
+   "name": "Illinois Tool Works",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "IVZ",
+   "name": "Invesco",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "J",
+   "name": "Jacobs Solutions",
+   "sector_en": "Industrials",
+   "industry": "Construction & Engineering",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "JBHT",
+   "name": "J.B. Hunt",
+   "sector_en": "Industrials",
+   "industry": "Cargo Ground Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "JBL",
+   "name": "Jabil",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Manufacturing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "JCI",
+   "name": "Johnson Controls",
+   "sector_en": "Industrials",
+   "industry": "Building Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "JKHY",
+   "name": "Jack Henry & Associates",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector_en": "Health Care",
+   "industry": "Pharmaceuticals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "sector_en": "Financials",
+   "industry": "Diversified Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "KDP",
+   "name": "Keurig Dr Pepper",
+   "sector_en": "Consumer Staples",
+   "industry": "Soft Drinks & Non-alcoholic Beverages",
+   "sp500": true,
+   "ndx": true,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "KEY",
+   "name": "KeyCorp",
+   "sector_en": "Financials",
+   "industry": "Regional Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "KEYS",
+   "name": "Keysight Technologies",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Equipment & Instruments",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "KHC",
+   "name": "Kraft Heinz",
+   "sector_en": "Consumer Staples",
+   "industry": "Packaged Foods & Meats",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "KIM",
+   "name": "Kimco Realty",
+   "sector_en": "Real Estate",
+   "industry": "Retail REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "KKR",
+   "name": "KKR & Co.",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA Corporation",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductor Materials & Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "KMB",
+   "name": "Kimberly-Clark",
+   "sector_en": "Consumer Staples",
+   "industry": "Household Products",
+   "sp500": true,
+   "ndx": true,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "KMI",
+   "name": "Kinder Morgan",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Storage & Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola Company (The)",
+   "sector_en": "Consumer Staples",
+   "industry": "Soft Drinks & Non-alcoholic Beverages",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "KR",
+   "name": "Kroger",
+   "sector_en": "Consumer Staples",
+   "industry": "Food Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "L",
+   "name": "Loews Corporation",
+   "sector_en": "Financials",
+   "industry": "Multi-line Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "LDOS",
+   "name": "Leidos",
+   "sector_en": "Industrials",
+   "industry": "Diversified Support Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "LEN",
+   "name": "Lennar",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Homebuilding",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "LH",
+   "name": "Labcorp",
+   "sector_en": "Health Care",
+   "industry": "Health Care Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "LHX",
+   "name": "L3Harris",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "LII",
+   "name": "Lennox International",
+   "sector_en": "Industrials",
+   "industry": "Building Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "LIN",
+   "name": "Linde plc",
+   "sector_en": "Materials",
+   "industry": "Industrial Gases",
+   "sp500": true,
+   "ndx": true,
+   "sector": "소재"
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum",
+   "sector_en": "Information Technology",
+   "industry": "Communications Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "LLY",
+   "name": "Lilly (Eli)",
+   "sector_en": "Health Care",
+   "industry": "Pharmaceuticals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "LMT",
+   "name": "Lockheed Martin",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Storage & Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "LNT",
+   "name": "Alliant Energy",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "LOW",
+   "name": "Lowe's",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Home Improvement Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "LRCX",
+   "name": "Lam Research",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductor Materials & Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "LULU",
+   "name": "Lululemon Athletica",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Apparel, Accessories & Luxury Goods",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "LUV",
+   "name": "Southwest Airlines",
+   "sector_en": "Industrials",
+   "industry": "Passenger Airlines",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "LVS",
+   "name": "Las Vegas Sands",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Casinos & Gaming",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "LYB",
+   "name": "LyondellBasell",
+   "sector_en": "Materials",
+   "industry": "Specialty Chemicals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "LYV",
+   "name": "Live Nation Entertainment",
+   "sector_en": "Communication Services",
+   "industry": "Movies & Entertainment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "MAA",
+   "name": "Mid-America Apartment Communities",
+   "sector_en": "Real Estate",
+   "industry": "Multi-Family Residential REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "MAR",
+   "name": "Marriott International",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Hotels, Resorts & Cruise Lines",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "MAS",
+   "name": "Masco",
+   "sector_en": "Industrials",
+   "industry": "Building Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "MCD",
+   "name": "McDonald's",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Restaurants",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "MCHP",
+   "name": "Microchip Technology",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "MCK",
+   "name": "McKesson",
+   "sector_en": "Health Care",
+   "industry": "Health Care Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "MCO",
+   "name": "Moody's Corporation",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "MDLN",
+   "name": "Medline Inc.",
+   "sector_en": "Health Care",
+   "industry": "Medical Equipment",
+   "sp500": false,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "MDLZ",
+   "name": "Mondelez International",
+   "sector_en": "Consumer Staples",
+   "industry": "Packaged Foods & Meats",
+   "sp500": true,
+   "ndx": true,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "MDT",
+   "name": "Medtronic",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "MELI",
+   "name": "Mercado Libre",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Catalog/Specialty Distribution",
+   "sp500": false,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "MET",
+   "name": "MetLife",
+   "sector_en": "Financials",
+   "industry": "Life & Health Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "sector_en": "Communication Services",
+   "industry": "Interactive Media & Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "MGM",
+   "name": "MGM Resorts",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Casinos & Gaming",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "MKC",
+   "name": "McCormick & Company",
+   "sector_en": "Consumer Staples",
+   "industry": "Packaged Foods & Meats",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "MLM",
+   "name": "Martin Marietta Materials",
+   "sector_en": "Materials",
+   "industry": "Construction Materials",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "MMM",
+   "name": "3M",
+   "sector_en": "Industrials",
+   "industry": "Industrial Conglomerates",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "MNST",
+   "name": "Monster Beverage",
+   "sector_en": "Consumer Staples",
+   "industry": "Soft Drinks & Non-alcoholic Beverages",
+   "sp500": true,
+   "ndx": true,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "MO",
+   "name": "Altria",
+   "sector_en": "Consumer Staples",
+   "industry": "Tobacco",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "MPC",
+   "name": "Marathon Petroleum",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Refining & Marketing",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power Systems",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "MRK",
+   "name": "Merck & Co.",
+   "sector_en": "Health Care",
+   "industry": "Pharmaceuticals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh McLennan",
+   "sector_en": "Financials",
+   "industry": "Insurance Brokers",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "sector_en": "Financials",
+   "industry": "Investment Banking & Brokerage",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "MSCI",
+   "name": "MSCI",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "sector_en": "Information Technology",
+   "industry": "Systems Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "MSI",
+   "name": "Motorola Solutions",
+   "sector_en": "Information Technology",
+   "industry": "Communications Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "MSTR",
+   "name": "MicroStrategy",
+   "sector_en": "Technology",
+   "industry": "Software",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "MTB",
+   "name": "M&T Bank",
+   "sector_en": "Financials",
+   "industry": "Regional Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "MTD",
+   "name": "Mettler Toledo",
+   "sector_en": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "NBIS",
+   "name": "Nebius Group",
+   "sector_en": "Technology",
+   "industry": "Computer Services",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "NCLH",
+   "name": "Norwegian Cruise Line Holdings",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Hotels, Resorts & Cruise Lines",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "NDSN",
+   "name": "Nordson Corporation",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "NEE",
+   "name": "NextEra Energy",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "NEM",
+   "name": "Newmont",
+   "sector_en": "Materials",
+   "industry": "Gold",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "sector_en": "Communication Services",
+   "industry": "Movies & Entertainment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "NI",
+   "name": "NiSource",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "NKE",
+   "name": "Nike, Inc.",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Apparel, Accessories & Luxury Goods",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "NOC",
+   "name": "Northrop Grumman",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "sector_en": "Information Technology",
+   "industry": "Systems Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "NRG",
+   "name": "NRG Energy",
+   "sector_en": "Utilities",
+   "industry": "Independent Power Producers & Energy Traders",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "NSC",
+   "name": "Norfolk Southern",
+   "sector_en": "Industrials",
+   "industry": "Rail Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "NTRS",
+   "name": "Northern Trust",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "NUE",
+   "name": "Nucor",
+   "sector_en": "Materials",
+   "industry": "Steel",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "NVR",
+   "name": "NVR, Inc.",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Homebuilding",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "NWS",
+   "name": "News Corp (Class B)",
+   "sector_en": "Communication Services",
+   "industry": "Publishing",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "NWSA",
+   "name": "News Corp (Class A)",
+   "sector_en": "Communication Services",
+   "industry": "Publishing",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "O",
+   "name": "Realty Income",
+   "sector_en": "Real Estate",
+   "industry": "Retail REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "ODFL",
+   "name": "Old Dominion",
+   "sector_en": "Industrials",
+   "industry": "Cargo Ground Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "OKE",
+   "name": "Oneok",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Storage & Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "OMC",
+   "name": "Omnicom Group",
+   "sector_en": "Communication Services",
+   "industry": "Advertising",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "ON",
+   "name": "ON Semiconductor",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ORLY",
+   "name": "O'Reilly Automotive",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Automotive Retail",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "OXY",
+   "name": "Occidental Petroleum",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "sector_en": "Information Technology",
+   "industry": "Systems Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "PAYX",
+   "name": "Paychex",
+   "sector_en": "Industrials",
+   "industry": "Human Resource & Employment Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "PCAR",
+   "name": "Paccar",
+   "sector_en": "Industrials",
+   "industry": "Construction Machinery & Heavy Transportation Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "PCG",
+   "name": "PG&E Corporation",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "PDD",
+   "name": "PDD Holdings",
+   "sector_en": "Technology",
+   "industry": "EDP Services",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "PEG",
+   "name": "Public Service Enterprise Group",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "sector_en": "Consumer Staples",
+   "industry": "Soft Drinks & Non-alcoholic Beverages",
+   "sp500": true,
+   "ndx": true,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "sector_en": "Health Care",
+   "industry": "Pharmaceuticals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "sector_en": "Financials",
+   "industry": "Life & Health Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "sector_en": "Consumer Staples",
+   "industry": "Personal Care Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "PGR",
+   "name": "Progressive Corporation",
+   "sector_en": "Financials",
+   "industry": "Property & Casualty Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "PH",
+   "name": "Parker Hannifin",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "PHM",
+   "name": "PulteGroup",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Homebuilding",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "PKG",
+   "name": "Packaging Corporation of America",
+   "sector_en": "Materials",
+   "industry": "Paper & Plastic Packaging Products & Materials",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "PLD",
+   "name": "Prologis",
+   "sector_en": "Real Estate",
+   "industry": "Industrial REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "PM",
+   "name": "Philip Morris International",
+   "sector_en": "Consumer Staples",
+   "industry": "Tobacco",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "PNC",
+   "name": "PNC Financial Services",
+   "sector_en": "Financials",
+   "industry": "Diversified Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "PNW",
+   "name": "Pinnacle West Capital",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "PPG",
+   "name": "PPG Industries",
+   "sector_en": "Materials",
+   "industry": "Specialty Chemicals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "PPL",
+   "name": "PPL Corporation",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "PRU",
+   "name": "Prudential Financial",
+   "sector_en": "Financials",
+   "industry": "Life & Health Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "PSA",
+   "name": "Public Storage",
+   "sector_en": "Real Estate",
+   "industry": "Self-Storage REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Refining & Marketing",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "PTC",
+   "name": "PTC Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "PWR",
+   "name": "Quanta Services",
+   "sector_en": "Industrials",
+   "industry": "Construction & Engineering",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "PYPL",
+   "name": "PayPal",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "금융"
+  },
+  {
+   "ticker": "Q",
+   "name": "Qnity Electronics",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductor Materials & Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "RCL",
+   "name": "Royal Caribbean Group",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Hotels, Resorts & Cruise Lines",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "RDDT",
+   "name": "Reddit",
+   "sector_en": "Communication Services",
+   "industry": "Interactive Media & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "REG",
+   "name": "Regency Centers",
+   "sector_en": "Real Estate",
+   "industry": "Retail REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "RF",
+   "name": "Regions Financial Corporation",
+   "sector_en": "Financials",
+   "industry": "Regional Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "RJF",
+   "name": "Raymond James Financial",
+   "sector_en": "Financials",
+   "industry": "Investment Banking & Brokerage",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "sector_en": "Industrials",
+   "industry": "Aerospace",
+   "sp500": false,
+   "ndx": true,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "sector_en": "Financials",
+   "industry": "Commercial & Residential Mortgage Finance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "RL",
+   "name": "Ralph Lauren Corporation",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Apparel, Accessories & Luxury Goods",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "RMD",
+   "name": "ResMed",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "ROIV",
+   "name": "Roivant Sciences",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "ROK",
+   "name": "Rockwell Automation",
+   "sector_en": "Industrials",
+   "industry": "Electrical Components & Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "ROL",
+   "name": "Rollins, Inc.",
+   "sector_en": "Industrials",
+   "industry": "Environmental & Facilities Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "ROP",
+   "name": "Roper Technologies",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Equipment & Instruments",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ROST",
+   "name": "Ross Stores",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Apparel Retail",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "RSG",
+   "name": "Republic Services",
+   "sector_en": "Industrials",
+   "industry": "Environmental & Facilities Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "RTX",
+   "name": "RTX Corporation",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "RVTY",
+   "name": "Revvity",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "SBAC",
+   "name": "SBA Communications",
+   "sector_en": "Real Estate",
+   "industry": "Telecom Tower REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "SBUX",
+   "name": "Starbucks",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Restaurants",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "SCHW",
+   "name": "Charles Schwab Corporation",
+   "sector_en": "Financials",
+   "industry": "Investment Banking & Brokerage",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "sector_en": "Technology",
+   "industry": "Software",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "SHW",
+   "name": "Sherwin-Williams",
+   "sector_en": "Materials",
+   "industry": "Specialty Chemicals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "SJM",
+   "name": "J.M. Smucker Company (The)",
+   "sector_en": "Consumer Staples",
+   "industry": "Packaged Foods & Meats",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "sector_en": "Communication Services",
+   "industry": "Movies & Entertainment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "SLB",
+   "name": "Schlumberger",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Equipment & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Supermicro",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Household Appliances",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "SNA",
+   "name": "Snap-on",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "SO",
+   "name": "Southern Company",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "SOLV",
+   "name": "Solventum",
+   "sector_en": "Health Care",
+   "industry": "Health Care Technology",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "sector_en": "Telecommunications",
+   "industry": "Telecommunications Services",
+   "sp500": false,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "SPG",
+   "name": "Simon Property Group",
+   "sector_en": "Real Estate",
+   "industry": "Retail REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "SPGI",
+   "name": "S&P Global",
+   "sector_en": "Financials",
+   "industry": "Financial Exchanges & Data",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "SRE",
+   "name": "Sempra",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "STE",
+   "name": "Steris",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "STLD",
+   "name": "Steel Dynamics",
+   "sector_en": "Materials",
+   "industry": "Steel",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "STT",
+   "name": "State Street Corporation",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "STX",
+   "name": "Seagate Technology",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "STZ",
+   "name": "Constellation Brands",
+   "sector_en": "Consumer Staples",
+   "industry": "Distillers & Vintners",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "SW",
+   "name": "Smurfit Westrock",
+   "sector_en": "Materials",
+   "industry": "Paper & Plastic Packaging Products & Materials",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "SWK",
+   "name": "Stanley Black & Decker",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "SWKS",
+   "name": "Skyworks Solutions",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "SYF",
+   "name": "Synchrony Financial",
+   "sector_en": "Financials",
+   "industry": "Consumer Finance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "SYK",
+   "name": "Stryker Corporation",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "SYY",
+   "name": "Sysco",
+   "sector_en": "Consumer Staples",
+   "industry": "Food Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "T",
+   "name": "AT&T",
+   "sector_en": "Communication Services",
+   "industry": "Integrated Telecommunication Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "TDG",
+   "name": "TransDigm Group",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "TDY",
+   "name": "Teledyne Technologies",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Equipment & Instruments",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "TEL",
+   "name": "TE Connectivity",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Manufacturing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "TER",
+   "name": "Teradyne",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductor Materials & Equipment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "TFC",
+   "name": "Truist Financial",
+   "sector_en": "Financials",
+   "industry": "Diversified Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "TGT",
+   "name": "Target Corporation",
+   "sector_en": "Consumer Staples",
+   "industry": "Consumer Staples Merchandise Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "TJX",
+   "name": "TJX Companies",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Apparel Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "TKO",
+   "name": "TKO Group Holdings",
+   "sector_en": "Communication Services",
+   "industry": "Movies & Entertainment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "TMO",
+   "name": "Thermo Fisher Scientific",
+   "sector_en": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "TMUS",
+   "name": "T-Mobile US",
+   "sector_en": "Communication Services",
+   "industry": "Wireless Telecommunication Services",
+   "sp500": true,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Exploration & Production",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "TPR",
+   "name": "Tapestry, Inc.",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Apparel, Accessories & Luxury Goods",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "TRGP",
+   "name": "Targa Resources",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Storage & Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "TRI",
+   "name": "Thomson Reuters",
+   "sector_en": "Technology",
+   "industry": "Software",
+   "sp500": false,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "TRMB",
+   "name": "Trimble Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "TROW",
+   "name": "T. Rowe Price",
+   "sector_en": "Financials",
+   "industry": "Asset Management & Custody Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "TRV",
+   "name": "Travelers Companies (The)",
+   "sector_en": "Financials",
+   "industry": "Property & Casualty Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "TSCO",
+   "name": "Tractor Supply",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Other Specialty Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Automobile Manufacturers",
+   "sp500": true,
+   "ndx": true,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "TSN",
+   "name": "Tyson Foods",
+   "sector_en": "Consumer Staples",
+   "industry": "Packaged Foods & Meats",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "TT",
+   "name": "Trane Technologies",
+   "sector_en": "Industrials",
+   "industry": "Building Products",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "TTWO",
+   "name": "Take-Two Interactive",
+   "sector_en": "Communication Services",
+   "industry": "Interactive Home Entertainment",
+   "sp500": true,
+   "ndx": true,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "TWLO",
+   "name": "Twilio",
+   "sector_en": "Information Technology",
+   "industry": "Systems Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "TXN",
+   "name": "Texas Instruments",
+   "sector_en": "Information Technology",
+   "industry": "Semiconductors",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "TXT",
+   "name": "Textron",
+   "sector_en": "Industrials",
+   "industry": "Aerospace & Defense",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "TYL",
+   "name": "Tyler Technologies",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "UAL",
+   "name": "United Airlines Holdings",
+   "sector_en": "Industrials",
+   "industry": "Passenger Airlines",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "UBER",
+   "name": "Uber",
+   "sector_en": "Industrials",
+   "industry": "Passenger Ground Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "UDR",
+   "name": "UDR, Inc.",
+   "sector_en": "Real Estate",
+   "industry": "Multi-Family Residential REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "UHS",
+   "name": "Universal Health Services",
+   "sector_en": "Health Care",
+   "industry": "Health Care Facilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Other Specialty Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "UNH",
+   "name": "UnitedHealth Group",
+   "sector_en": "Health Care",
+   "industry": "Managed Health Care",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "UNP",
+   "name": "Union Pacific Corporation",
+   "sector_en": "Industrials",
+   "industry": "Rail Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "UPS",
+   "name": "United Parcel Service",
+   "sector_en": "Industrials",
+   "industry": "Air Freight & Logistics",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "URI",
+   "name": "United Rentals",
+   "sector_en": "Industrials",
+   "industry": "Trading Companies & Distributors",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "USB",
+   "name": "U.S. Bancorp",
+   "sector_en": "Financials",
+   "industry": "Diversified Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "V",
+   "name": "Visa Inc.",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "VEEV",
+   "name": "Veeva Systems",
+   "sector_en": "Health Care",
+   "industry": "Health Care Technology",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "VICI",
+   "name": "Vici Properties",
+   "sector_en": "Real Estate",
+   "industry": "Hotel & Resort REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Refining & Marketing",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "sector_en": "Industrials",
+   "industry": "Environmental & Facilities Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "VMC",
+   "name": "Vulcan Materials Company",
+   "sector_en": "Materials",
+   "industry": "Construction Materials",
+   "sp500": true,
+   "ndx": false,
+   "sector": "소재"
+  },
+  {
+   "ticker": "VMRK",
+   "name": "Vivmark Residential",
+   "sector_en": "Real Estate",
+   "industry": "Multi-Family Residential REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "VRSK",
+   "name": "Verisk Analytics",
+   "sector_en": "Industrials",
+   "industry": "Research & Consulting Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "VRSN",
+   "name": "Verisign",
+   "sector_en": "Information Technology",
+   "industry": "Internet Services & Infrastructure",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "VRT",
+   "name": "Vertiv",
+   "sector_en": "Industrials",
+   "industry": "Electrical Components & Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "sector_en": "Health Care",
+   "industry": "Biotechnology",
+   "sp500": true,
+   "ndx": true,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra Corp.",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "VTR",
+   "name": "Ventas",
+   "sector_en": "Real Estate",
+   "industry": "Health Care REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "VTRS",
+   "name": "Viatris",
+   "sector_en": "Health Care",
+   "industry": "Pharmaceuticals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "VYLR",
+   "name": "Vylor",
+   "sector_en": "Consumer Staples",
+   "industry": "Agricultural Products & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "VZ",
+   "name": "Verizon",
+   "sector_en": "Communication Services",
+   "industry": "Integrated Telecommunication Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "커뮤니케이션"
+  },
+  {
+   "ticker": "WAB",
+   "name": "Wabtec",
+   "sector_en": "Industrials",
+   "industry": "Construction Machinery & Heavy Transportation Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "sector_en": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "WDAY",
+   "name": "Workday, Inc.",
+   "sector_en": "Information Technology",
+   "industry": "Application Software",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "WDC",
+   "name": "Western Digital",
+   "sector_en": "Information Technology",
+   "industry": "Technology Hardware, Storage & Peripherals",
+   "sp500": true,
+   "ndx": true,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "WEC",
+   "name": "WEC Energy Group",
+   "sector_en": "Utilities",
+   "industry": "Electric Utilities",
+   "sp500": true,
+   "ndx": false,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "WELL",
+   "name": "Welltower",
+   "sector_en": "Real Estate",
+   "industry": "Health Care REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "WFC",
+   "name": "Wells Fargo",
+   "sector_en": "Financials",
+   "industry": "Diversified Banks",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "WM",
+   "name": "Waste Management",
+   "sector_en": "Industrials",
+   "industry": "Environmental & Facilities Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "WMB",
+   "name": "Williams Companies",
+   "sector_en": "Energy",
+   "industry": "Oil & Gas Storage & Transportation",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "sector_en": "Consumer Staples",
+   "industry": "Consumer Staples Merchandise Retail",
+   "sp500": true,
+   "ndx": true,
+   "sector": "필수소비재"
+  },
+  {
+   "ticker": "WRB",
+   "name": "W. R. Berkley Corporation",
+   "sector_en": "Financials",
+   "industry": "Property & Casualty Insurance",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "WSM",
+   "name": "Williams-Sonoma, Inc.",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Homefurnishing Retail",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "WST",
+   "name": "West Pharmaceutical Services",
+   "sector_en": "Health Care",
+   "industry": "Health Care Supplies",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "WTW",
+   "name": "Willis Towers Watson",
+   "sector_en": "Financials",
+   "industry": "Insurance Brokers",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "WY",
+   "name": "Weyerhaeuser",
+   "sector_en": "Real Estate",
+   "industry": "Timber REITs",
+   "sp500": true,
+   "ndx": false,
+   "sector": "부동산"
+  },
+  {
+   "ticker": "WYNN",
+   "name": "Wynn Resorts",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Casinos & Gaming",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "XEL",
+   "name": "Xcel Energy",
+   "sector_en": "Utilities",
+   "industry": "Multi-Utilities",
+   "sp500": true,
+   "ndx": true,
+   "sector": "유틸리티"
+  },
+  {
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "sector_en": "Energy",
+   "industry": "Integrated Oil & Gas",
+   "sp500": true,
+   "ndx": false,
+   "sector": "에너지"
+  },
+  {
+   "ticker": "XYL",
+   "name": "Xylem Inc.",
+   "sector_en": "Industrials",
+   "industry": "Industrial Machinery & Supplies & Components",
+   "sp500": true,
+   "ndx": false,
+   "sector": "산업재"
+  },
+  {
+   "ticker": "XYZ",
+   "name": "Block, Inc.",
+   "sector_en": "Financials",
+   "industry": "Transaction & Payment Processing Services",
+   "sp500": true,
+   "ndx": false,
+   "sector": "금융"
+  },
+  {
+   "ticker": "YUM",
+   "name": "Yum! Brands",
+   "sector_en": "Consumer Discretionary",
+   "industry": "Restaurants",
+   "sp500": true,
+   "ndx": false,
+   "sector": "경기소비재"
+  },
+  {
+   "ticker": "ZBH",
+   "name": "Zimmer Biomet",
+   "sector_en": "Health Care",
+   "industry": "Health Care Equipment",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  },
+  {
+   "ticker": "ZBRA",
+   "name": "Zebra Technologies",
+   "sector_en": "Information Technology",
+   "industry": "Electronic Equipment & Instruments",
+   "sp500": true,
+   "ndx": false,
+   "sector": "정보기술"
+  },
+  {
+   "ticker": "ZTS",
+   "name": "Zoetis",
+   "sector_en": "Health Care",
+   "industry": "Pharmaceuticals",
+   "sp500": true,
+   "ndx": false,
+   "sector": "헬스케어"
+  }
+ ]
+}
