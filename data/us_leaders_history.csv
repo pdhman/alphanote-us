@@ -1,584 +1,435 @@
 ﻿Date,ticker,name,sector,industry,amount,change_ratio,rs_score,return_252d,close,volume
-2026-11-25,MA,Mastercard,금융,Transaction & Payment Processing Services,2338.9,1.94,66.0,20.77,659.97,3544000
-2026-11-25,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,2054.2,2.52,67.4,21.58,125.6,16355200
-2026-11-25,HPQ,HP Inc.,정보기술,"Technology Hardware, Storage & Peripherals",1218.1,11.49,76.0,28.08,31.15,39105300
-2026-11-25,VRTX,Vertex Pharmaceuticals,헬스케어,Biotechnology,912.4,0.04,80.3,31.25,564.12,1617400
-2026-11-25,MMM,3M,산업재,Industrial Conglomerates,851.0,1.44,50.0,10.66,189.83,4482900
-2026-11-25,CB,Chubb Limited,금융,Property & Casualty Insurance,753.5,1.37,75.6,27.79,380.51,1980200
-2026-11-25,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,716.5,1.91,70.3,23.57,316.72,2262300
-2026-11-25,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",705.1,-0.11,86.1,36.71,415.77,1696000
-2026-11-25,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,694.3,1.94,60.4,16.84,292.39,2374500
-2026-11-25,CSX,CSX Corporation,산업재,Rail Transportation,630.2,2.16,92.4,46.59,51.16,12317400
-2026-11-25,MRSH,Marsh McLennan,금융,Insurance Brokers,587.4,1.64,63.3,19.03,216.66,2711300
-2026-11-25,PTC,PTC Inc.,정보기술,Application Software,427.5,0.0,53.9,13.01,196.0,2181300
-2026-11-25,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,425.7,-2.96,86.3,36.72,351.8,1210100
-2026-11-25,SN,SharkNinja,경기소비재,Household Appliances,372.2,1.56,99.4,149.17,232.5,1600700
-2026-11-25,MET,MetLife,금융,Life & Health Insurance,339.3,0.57,81.1,31.74,99.78,3400900
-2026-11-25,WAB,Wabtec,산업재,Construction Machinery & Heavy Transportation Equipment,322.4,2.6,88.9,39.55,287.59,1121000
-2026-11-25,LH,Labcorp,헬스케어,Health Care Services,322.1,-1.9,86.5,36.73,368.95,873100
-2026-11-25,DRI,Darden Restaurants,경기소비재,Restaurants,276.9,0.4,84.8,34.52,241.16,1148000
-2026-11-25,BAX,Baxter International,헬스케어,Health Care Equipment,273.6,1.04,92.0,46.09,27.26,10037100
-2026-11-25,CDW,CDW Corporation,정보기술,Technology Distributors,269.9,6.59,68.4,22.16,174.97,1542300
-2026-11-25,SJM,J.M. Smucker Company (The),필수소비재,Packaged Foods & Meats,257.7,-0.6,78.3,29.57,130.06,1981400
-2026-11-25,CHD,Church & Dwight,필수소비재,Household Products,250.2,0.88,85.0,34.64,113.31,2207900
-2026-11-25,EG,Everest Group,금융,Reinsurance,222.9,1.35,87.9,38.08,433.64,514100
-2026-11-25,MAS,Masco,산업재,Building Products,185.6,2.15,86.9,37.24,86.93,2134800
-2026-11-25,PPG,PPG Industries,소재,Specialty Chemicals,184.2,2.63,72.5,25.11,124.61,1478000
-2026-11-25,ALLE,Allegion,산업재,Building Products,141.8,1.18,58.8,15.72,192.2,737900
-2026-11-25,AIZ,Assurant,금융,Multi-line Insurance,113.7,0.96,90.6,42.76,325.73,349100
-2026-11-27,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1074.2,4.07,93.2,53.47,179.16,5995700
-2026-11-27,VRSN,Verisign,정보기술,Internet Services & Infrastructure,474.3,0.23,73.6,26.73,320.2,1481400
-2026-11-30,AAPL,Apple Inc.,정보기술,"Technology Hardware, Storage & Peripherals",22024.1,-1.27,73.8,26.95,354.0,62214900
-2026-11-30,AMZN,Amazon,경기소비재,Broadline Retail,11842.1,1.82,50.0,10.94,258.74,45768400
+2026-11-25,MA,Mastercard,금융,Transaction & Payment Processing Services,2338.9,1.94,63.6,20.77,659.97,3544000
+2026-11-25,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,2054.2,2.52,64.9,21.58,125.6,16355200
+2026-11-25,HPQ,HP Inc.,정보기술,"Technology Hardware, Storage & Peripherals",1218.1,11.49,74.4,28.08,31.15,39105300
+2026-11-25,VRTX,Vertex Pharmaceuticals,헬스케어,Biotechnology,912.4,0.04,78.8,31.25,564.12,1617400
+2026-11-25,CB,Chubb Limited,금융,Property & Casualty Insurance,753.5,1.37,74.1,27.79,380.51,1980200
+2026-11-25,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,716.5,1.91,68.0,23.57,316.72,2262300
+2026-11-25,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",705.1,-0.11,84.8,36.71,415.77,1696000
+2026-11-25,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,694.3,1.94,56.6,16.84,292.39,2374500
+2026-11-25,CSX,CSX Corporation,산업재,Rail Transportation,630.2,2.16,90.5,46.59,51.16,12317400
+2026-11-25,MRSH,Marsh McLennan,금융,Insurance Brokers,587.4,1.64,60.1,19.03,216.66,2711300
+2026-11-25,PTC,PTC Inc.,정보기술,Application Software,427.5,0.0,51.6,13.01,196.0,2181300
+2026-11-25,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,425.7,-2.96,85.1,36.72,351.8,1210100
+2026-11-25,SN,SharkNinja,경기소비재,Household Appliances,372.2,1.56,99.1,149.17,232.5,1600700
+2026-11-25,MET,MetLife,금융,Life & Health Insurance,339.3,0.57,80.1,31.74,99.78,3400900
+2026-11-25,WAB,Wabtec,산업재,Construction Machinery & Heavy Transportation Equipment,322.4,2.6,87.3,39.55,287.59,1121000
+2026-11-25,LH,Labcorp,헬스케어,Health Care Services,322.1,-1.9,85.4,36.73,368.95,873100
+2026-11-27,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1074.2,4.07,87.9,53.47,179.16,5995700
+2026-11-27,VRSN,Verisign,정보기술,Internet Services & Infrastructure,474.3,0.23,67.5,26.73,320.2,1481400
+2026-11-30,AAPL,Apple Inc.,정보기술,"Technology Hardware, Storage & Peripherals",22024.1,-1.27,73.1,26.95,354.0,62214900
 2026-11-30,MRNA,Moderna,헬스케어,Biotechnology,9075.6,6.63,100.0,838.41,243.8,37225400
 2026-11-30,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,6920.8,0.14,77.9,29.65,1394.32,4963600
-2026-11-30,V,Visa Inc.,금융,Transaction & Payment Processing Services,5875.2,-0.19,75.2,28.2,428.75,13703000
-2026-11-30,PANW,Palo Alto Networks,정보기술,Systems Software,4966.0,10.14,98.6,112.47,403.96,12293200
-2026-11-30,JNJ,Johnson & Johnson,헬스케어,Pharmaceuticals,3773.9,-1.65,80.3,30.95,270.96,13927800
-2026-11-30,ABBV,AbbVie,헬스케어,Biotechnology,3370.8,-0.27,75.0,27.84,291.1,11579500
-2026-11-30,MA,Mastercard,금융,Transaction & Payment Processing Services,3355.0,-0.48,66.2,20.57,663.77,5054400
-2026-11-30,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,3000.6,1.06,69.5,23.09,128.59,23335000
-2026-11-30,AMGN,Amgen,헬스케어,Biotechnology,2487.0,-1.59,84.0,35.04,466.52,5330900
-2026-11-30,KO,Coca-Cola Company (The),필수소비재,Soft Drinks & Non-alcoholic Beverages,2448.9,-1.5,80.5,31.21,95.94,25525700
-2026-11-30,GILD,Gilead Sciences,헬스케어,Biotechnology,2243.2,-1.1,87.5,39.11,175.06,12814100
-2026-11-30,LIN,Linde plc,소재,Industrial Gases,1856.2,-0.43,76.8,29.25,530.34,3500000
-2026-11-30,GEN,Gen Digital,정보기술,Systems Software,1690.2,-1.54,55.1,13.77,30.0,56339700
-2026-11-30,WELL,Welltower,부동산,Health Care REITs,1456.9,-1.74,61.9,17.83,245.35,5938100
-2026-11-30,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1424.5,0.71,59.8,16.43,687.9,2070800
-2026-11-30,BMY,Bristol Myers Squibb,헬스케어,Pharmaceuticals,1365.1,1.69,73.2,26.32,62.15,21964700
-2026-11-30,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,1360.6,-1.34,69.7,23.45,315.16,4317200
-2026-11-30,UNP,Union Pacific Corporation,산업재,Rail Transportation,1296.8,0.39,76.4,29.0,299.06,4336400
-2026-11-30,OKTA,"Okta, Inc.",정보기술,Application Software,1291.7,4.21,99.4,169.14,216.2,5974400
-2026-11-30,COP,ConocoPhillips,에너지,Oil & Gas Exploration & Production,1270.8,1.23,94.1,56.14,138.48,9176900
-2026-11-30,KDP,Keurig Dr Pepper,필수소비재,Soft Drinks & Non-alcoholic Beverages,1231.1,-3.78,68.9,22.26,34.11,36091500
-2026-11-30,MRSH,Marsh McLennan,금융,Insurance Brokers,1176.3,-1.51,60.7,17.06,214.75,5477400
-2026-11-30,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,1055.8,3.31,94.9,65.32,289.83,3642700
-2026-11-30,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,1036.3,-0.57,96.9,88.69,170.99,6060800
-2026-11-30,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1019.5,2.01,92.6,49.27,311.16,3276400
-2026-11-30,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1015.9,-0.59,93.4,52.24,178.11,5703900
-2026-11-30,EOG,EOG Resources,에너지,Oil & Gas Exploration & Production,1015.3,1.9,88.7,40.49,151.52,6700900
-2026-11-30,URI,United Rentals,산업재,Trading Companies & Distributors,855.9,3.59,82.2,32.46,1079.76,792700
-2026-11-30,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,821.8,0.04,93.0,51.0,1432.43,573700
-2026-11-30,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,787.2,2.18,60.2,16.73,470.91,1671700
-2026-11-30,ALL,Allstate,금융,Property & Casualty Insurance,782.8,-2.41,71.5,24.87,265.95,2943400
-2026-11-30,VRSN,Verisign,정보기술,Internet Services & Infrastructure,737.8,0.96,75.6,28.28,323.26,2282400
-2026-11-30,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,724.6,-0.9,86.5,37.83,403.64,1795100
-2026-11-30,SPG,Simon Property Group,부동산,Retail REITs,705.2,-0.86,71.7,25.18,233.24,3023300
-2026-11-30,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,703.1,-0.78,61.1,17.2,290.22,2422800
-2026-11-30,SWKS,Skyworks Solutions,정보기술,Semiconductors,701.1,-1.78,76.6,29.07,85.12,8236400
-2026-11-30,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,681.4,2.14,87.1,38.92,358.65,1900000
-2026-11-30,HUM,Humana,헬스케어,Managed Health Care,673.2,1.88,95.1,68.08,413.08,1629800
-2026-11-30,CTAS,Cintas,산업재,Diversified Support Services,672.0,-1.22,67.4,21.38,225.8,2975900
-2026-11-30,CAH,Cardinal Health,헬스케어,Health Care Distributors,667.9,-0.72,82.0,32.3,280.81,2378400
-2026-11-30,CSX,CSX Corporation,산업재,Rail Transportation,651.7,-0.23,91.2,44.97,51.26,12712700
-2026-11-30,MDLZ,Mondelez International,필수소비재,Packaged Foods & Meats,618.6,-1.2,59.4,16.31,66.96,9238500
-2026-11-30,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",602.4,-0.29,77.0,29.41,368.85,1633200
+2026-11-30,V,Visa Inc.,금융,Transaction & Payment Processing Services,5875.2,-0.19,74.8,28.2,428.75,13703000
+2026-11-30,PANW,Palo Alto Networks,정보기술,Systems Software,4966.0,10.14,98.3,112.47,403.96,12293200
+2026-11-30,JNJ,Johnson & Johnson,헬스케어,Pharmaceuticals,3773.9,-1.65,80.0,30.95,270.96,13927800
+2026-11-30,ABBV,AbbVie,헬스케어,Biotechnology,3370.8,-0.27,74.5,27.84,291.1,11579500
+2026-11-30,MA,Mastercard,금융,Transaction & Payment Processing Services,3355.0,-0.48,64.5,20.57,663.77,5054400
+2026-11-30,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,3000.6,1.06,68.1,23.09,128.59,23335000
+2026-11-30,AMGN,Amgen,헬스케어,Biotechnology,2487.0,-1.59,83.8,35.04,466.52,5330900
+2026-11-30,KO,Coca-Cola Company (The),필수소비재,Soft Drinks & Non-alcoholic Beverages,2448.9,-1.5,80.2,31.21,95.94,25525700
+2026-11-30,GILD,Gilead Sciences,헬스케어,Biotechnology,2243.2,-1.1,87.4,39.11,175.06,12814100
+2026-11-30,LIN,Linde plc,소재,Industrial Gases,1856.2,-0.43,76.4,29.25,530.34,3500000
+2026-11-30,GEN,Gen Digital,정보기술,Systems Software,1690.2,-1.54,52.4,13.77,30.0,56339700
+2026-11-30,WELL,Welltower,부동산,Health Care REITs,1456.9,-1.74,59.5,17.83,245.35,5938100
+2026-11-30,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1424.5,0.71,56.9,16.43,687.9,2070800
+2026-11-30,BMY,Bristol Myers Squibb,헬스케어,Pharmaceuticals,1365.1,1.69,72.4,26.32,62.15,21964700
+2026-11-30,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,1360.6,-1.34,68.3,23.45,315.16,4317200
+2026-11-30,UNP,Union Pacific Corporation,산업재,Rail Transportation,1296.8,0.39,76.0,29.0,299.06,4336400
+2026-11-30,OKTA,"Okta, Inc.",정보기술,Application Software,1291.7,4.21,99.3,169.14,216.2,5974400
+2026-11-30,COP,ConocoPhillips,에너지,Oil & Gas Exploration & Production,1270.8,1.23,93.3,56.14,138.48,9176900
+2026-11-30,KDP,Keurig Dr Pepper,필수소비재,Soft Drinks & Non-alcoholic Beverages,1231.1,-3.78,67.4,22.26,34.11,36091500
+2026-11-30,MRSH,Marsh McLennan,금융,Insurance Brokers,1176.3,-1.51,58.1,17.06,214.75,5477400
+2026-11-30,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,1055.8,3.31,94.3,65.32,289.83,3642700
+2026-11-30,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,1036.3,-0.57,96.4,88.69,170.99,6060800
+2026-11-30,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1019.5,2.01,92.4,49.27,311.16,3276400
+2026-11-30,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1015.9,-0.59,93.1,52.24,178.11,5703900
+2026-11-30,EOG,EOG Resources,에너지,Oil & Gas Exploration & Production,1015.3,1.9,88.8,40.49,151.52,6700900
+2026-11-30,URI,United Rentals,산업재,Trading Companies & Distributors,855.9,3.59,82.4,32.46,1079.76,792700
+2026-11-30,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,821.8,0.04,92.6,51.0,1432.43,573700
+2026-11-30,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,787.2,2.18,57.4,16.73,470.91,1671700
+2026-11-30,ALL,Allstate,금융,Property & Casualty Insurance,782.8,-2.41,70.2,24.87,265.95,2943400
+2026-11-30,VRSN,Verisign,정보기술,Internet Services & Infrastructure,737.8,0.96,75.2,28.28,323.26,2282400
+2026-11-30,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,724.6,-0.9,86.4,37.83,403.64,1795100
+2026-11-30,SPG,Simon Property Group,부동산,Retail REITs,705.2,-0.86,70.5,25.18,233.24,3023300
+2026-11-30,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,703.1,-0.78,58.6,17.2,290.22,2422800
+2026-11-30,SWKS,Skyworks Solutions,정보기술,Semiconductors,701.1,-1.78,76.2,29.07,85.12,8236400
+2026-11-30,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,681.4,2.14,86.9,38.92,358.65,1900000
+2026-11-30,HUM,Humana,헬스케어,Managed Health Care,673.2,1.88,94.5,68.08,413.08,1629800
+2026-11-30,CTAS,Cintas,산업재,Diversified Support Services,672.0,-1.22,65.7,21.38,225.8,2975900
+2026-11-30,CAH,Cardinal Health,헬스케어,Health Care Distributors,667.9,-0.72,82.1,32.3,280.81,2378400
+2026-11-30,CSX,CSX Corporation,산업재,Rail Transportation,651.7,-0.23,91.0,44.97,51.26,12712700
+2026-11-30,MDLZ,Mondelez International,필수소비재,Packaged Foods & Meats,618.6,-1.2,56.4,16.31,66.96,9238500
+2026-11-30,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",602.4,-0.29,76.7,29.41,368.85,1633200
 2026-11-30,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",596.1,-0.01,86.7,38.11,420.95,1416200
-2026-11-30,EMR,Emerson Electric,산업재,Electrical Components & Equipment,594.1,0.26,68.4,22.0,162.72,3651100
-2026-11-30,NUE,Nucor,소재,Steel,584.4,0.83,94.7,62.31,258.87,2257600
-2026-11-30,FAST,Fastenal,산업재,Trading Companies & Distributors,579.5,-1.03,80.1,30.84,52.86,10962300
-2026-11-30,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,558.2,-1.0,66.8,21.08,104.94,5318900
-2026-12-01,AMZN,Amazon,경기소비재,Broadline Retail,14897.4,1.45,50.6,12.23,262.48,56756400
-2026-12-01,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,5628.4,-1.25,76.0,30.16,1376.94,4087600
-2026-12-01,SN,SharkNinja,경기소비재,Household Appliances,4626.7,2.0,99.0,137.12,240.42,19244300
-2026-12-01,PANW,Palo Alto Networks,정보기술,Systems Software,3076.2,-1.58,98.0,111.78,397.57,7737400
-2026-12-01,KO,Coca-Cola Company (The),필수소비재,Soft Drinks & Non-alcoholic Beverages,2147.7,-2.04,76.6,30.62,93.98,22852800
-2026-12-01,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,2091.6,1.86,68.0,22.67,130.98,15969000
-2026-12-01,ANET,Arista Networks,정보기술,Communications Equipment,1606.1,7.46,92.2,52.77,195.71,8206600
-2026-12-01,APH,Amphenol,정보기술,Electronic Components,1564.9,5.71,63.9,20.4,83.81,18672400
-2026-12-01,LIN,Linde plc,소재,Industrial Gases,1474.2,-1.24,74.2,28.64,523.75,2814700
-2026-12-01,OKTA,"Okta, Inc.",정보기술,Application Software,1390.9,-4.59,99.2,155.8,206.28,6743000
-2026-12-01,XYZ,"Block, Inc.",금융,Transaction & Payment Processing Services,1306.2,3.21,69.1,23.56,79.51,16428000
-2026-12-01,CAH,Cardinal Health,헬스케어,Health Care Distributors,1066.4,-5.53,73.0,27.53,265.27,4020200
-2026-12-01,UNP,Union Pacific Corporation,산업재,Rail Transportation,1033.0,1.21,76.8,30.82,302.67,3412900
-2026-12-01,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",996.0,3.61,93.2,55.34,184.54,5397300
-2026-12-01,COP,ConocoPhillips,에너지,Oil & Gas Exploration & Production,889.1,1.1,93.0,55.11,140.0,6350700
-2026-12-01,URI,United Rentals,산업재,Trading Companies & Distributors,869.6,3.86,85.5,39.27,1121.49,775400
-2026-12-01,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,848.4,-0.87,67.2,22.12,312.42,2715500
-2026-12-01,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,729.4,2.88,89.3,44.23,189.09,3857500
-2026-12-01,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,682.1,3.7,95.3,70.12,300.56,2269300
-2026-12-01,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,679.1,-0.89,83.4,37.71,400.06,1697400
-2026-12-01,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,673.2,-0.25,61.3,18.08,469.71,1433200
-2026-12-01,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",662.7,1.06,77.5,31.7,372.75,1778000
-2026-12-01,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,659.6,2.91,91.6,51.99,320.22,2059800
-2026-12-01,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",627.0,1.59,86.9,40.93,427.64,1466100
-2026-12-01,KDP,Keurig Dr Pepper,필수소비재,Soft Drinks & Non-alcoholic Beverages,606.3,0.85,67.4,22.12,34.4,17623800
-2026-12-01,DAL,Delta Air Lines,산업재,Passenger Airlines,537.8,-0.72,75.2,29.74,83.23,6461400
-2026-12-01,CTAS,Cintas,산업재,Diversified Support Services,537.1,-0.73,65.0,20.88,224.15,2396000
-2026-12-01,VRSN,Verisign,정보기술,Internet Services & Infrastructure,526.8,1.43,76.4,30.62,327.87,1606700
-2026-12-01,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,526.0,-0.79,67.0,22.09,104.11,5052500
-2026-12-01,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,502.3,-2.97,54.5,14.43,281.61,1783600
-2026-12-01,EMR,Emerson Electric,산업재,Electrical Components & Equipment,465.0,4.6,74.8,29.0,170.2,2731900
-2026-12-01,FAST,Fastenal,산업재,Trading Companies & Distributors,446.0,1.19,79.3,33.23,53.49,8337600
-2026-12-01,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,439.1,1.75,70.5,24.54,111.29,3945500
-2026-12-01,NUE,Nucor,소재,Steel,414.1,3.85,94.5,67.29,268.83,1540400
-2026-12-01,SWKS,Skyworks Solutions,정보기술,Semiconductors,384.5,-0.9,73.4,28.13,84.35,4558300
-2026-12-01,APD,Air Products,소재,Industrial Gases,369.3,-1.08,64.5,20.67,314.77,1173100
-2026-12-01,ROIV,Roivant Sciences,헬스케어,Biotechnology,364.4,1.39,98.6,123.49,45.19,8063800
-2026-12-01,DXCM,Dexcom,헬스케어,Health Care Equipment,336.0,2.8,79.7,33.53,84.82,3961000
-2026-12-01,HAS,Hasbro,경기소비재,Leisure Products,320.2,-1.21,80.3,33.87,110.7,2892300
-2026-12-01,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,285.9,-0.53,97.5,95.81,344.8,829300
-2026-12-01,GRMN,Garmin,경기소비재,Consumer Electronics,273.6,1.99,90.6,48.68,292.72,934800
-2026-12-01,DGX,Quest Diagnostics,헬스케어,Health Care Services,269.7,0.33,88.5,43.58,263.85,1022100
-2026-12-01,APA,APA Corporation,에너지,Oil & Gas Exploration & Production,255.5,1.77,96.9,88.29,47.6,5366900
-2026-12-01,OMC,Omnicom Group,커뮤니케이션,Advertising,252.6,1.19,72.9,27.18,91.58,2758600
-2026-12-01,CDW,CDW Corporation,정보기술,Technology Distributors,246.8,1.63,64.8,20.85,172.85,1427800
-2026-12-01,CHD,Church & Dwight,필수소비재,Household Products,236.4,-0.44,77.1,31.15,110.93,2131500
-2026-12-01,HST,Host Hotels & Resorts,부동산,Hotel & Resort REITs,215.4,2.21,89.6,45.19,25.48,8454700
-2026-12-01,VTRS,Viatris,헬스케어,Pharmaceuticals,206.7,-4.0,96.1,81.59,19.43,10639800
-2026-12-01,BAX,Baxter International,헬스케어,Health Care Equipment,192.7,-3.11,81.6,35.32,25.82,7464400
-2026-12-01,AIZ,Assurant,금융,Multi-line Insurance,168.7,-1.42,87.3,41.7,319.43,528100
-2026-12-02,KO,Coca-Cola Company (The),필수소비재,Soft Drinks & Non-alcoholic Beverages,2725.0,0.64,80.3,33.83,94.58,28811100
-2026-12-02,ANET,Arista Networks,정보기술,Communications Equipment,1869.7,1.62,93.4,56.33,198.88,9401200
-2026-12-02,OKTA,"Okta, Inc.",정보기술,Application Software,1748.6,1.97,99.2,156.92,210.34,8313300
-2026-12-02,AMGN,Amgen,헬스케어,Biotechnology,1730.3,3.38,87.5,42.57,482.4,3586900
-2026-12-02,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1463.2,3.77,64.8,21.04,702.5,2082900
-2026-12-02,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1369.4,-0.12,93.0,55.54,184.32,7429400
-2026-12-02,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,1020.6,2.91,96.9,94.83,176.26,5790400
-2026-12-02,UNP,Union Pacific Corporation,산업재,Rail Transportation,1000.9,0.29,76.6,30.7,303.54,3297300
-2026-12-02,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,958.8,1.83,93.2,55.82,326.09,2940400
-2026-12-02,CAH,Cardinal Health,헬스케어,Health Care Distributors,919.7,1.35,77.0,31.06,268.85,3420900
-2026-12-02,COP,ConocoPhillips,에너지,Oil & Gas Exploration & Production,864.5,0.49,93.9,57.55,140.68,6145400
-2026-12-02,CTAS,Cintas,산업재,Diversified Support Services,669.1,-0.22,65.4,21.42,223.65,2991800
-2026-12-02,HUM,Humana,헬스케어,Managed Health Care,649.5,5.25,95.5,78.63,432.21,1502800
-2026-12-02,ALL,Allstate,금융,Property & Casualty Insurance,630.3,1.61,72.7,27.29,265.93,2370300
-2026-12-02,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",610.6,-0.11,85.7,40.21,427.16,1429500
-2026-12-02,CSX,CSX Corporation,산업재,Rail Transportation,593.1,1.04,92.2,50.36,52.58,11280300
-2026-12-02,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,591.5,1.99,87.1,41.43,408.04,1449600
-2026-12-02,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,541.8,0.75,90.8,48.21,190.51,2844100
-2026-12-02,APD,Air Products,소재,Industrial Gases,505.0,1.98,70.3,25.01,320.99,1573300
-2026-12-02,ROIV,Roivant Sciences,헬스케어,Biotechnology,488.2,3.28,98.8,132.19,46.67,10460000
-2026-12-02,EMR,Emerson Electric,산업재,Electrical Components & Equipment,483.0,-1.41,72.5,27.28,167.8,2878400
-2026-12-02,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,464.1,1.35,89.5,45.01,368.84,1258300
-2026-12-02,FAST,Fastenal,산업재,Trading Companies & Distributors,422.6,-0.43,77.7,31.6,53.26,7934700
-2026-12-02,MSCI,MSCI,금융,Financial Exchanges & Data,414.5,3.49,65.6,22.04,667.9,620600
-2026-12-02,CPAY,Corpay,금융,Transaction & Payment Processing Services,382.9,3.1,93.6,56.97,462.97,827100
-2026-12-02,MET,MetLife,금융,Life & Health Insurance,357.3,0.0,79.1,32.32,100.92,3540900
-2026-12-02,LH,Labcorp,헬스케어,Health Care Services,352.2,2.47,87.9,43.27,381.01,924300
-2026-12-02,DGX,Quest Diagnostics,헬스케어,Health Care Services,326.5,2.11,90.4,47.59,269.43,1211900
-2026-12-02,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,320.2,5.15,97.7,107.46,362.55,883100
-2026-12-02,EXPD,Expeditors International,산업재,Air Freight & Logistics,295.2,1.94,87.3,41.59,207.4,1423200
-2026-12-02,DXCM,Dexcom,헬스케어,Health Care Equipment,271.7,0.32,78.3,32.02,85.09,3193400
-2026-12-02,CHD,Church & Dwight,필수소비재,Household Products,259.4,1.75,81.6,35.11,112.87,2298300
-2026-12-02,APA,APA Corporation,에너지,Oil & Gas Exploration & Production,234.1,0.88,96.5,88.68,48.02,4875700
-2026-12-02,GPN,Global Payments,금융,Transaction & Payment Processing Services,227.8,1.94,65.0,21.16,95.34,2389700
-2026-12-02,AIZ,Assurant,금융,Multi-line Insurance,194.6,-1.15,87.7,42.64,315.77,616200
-2026-12-02,HST,Host Hotels & Resorts,부동산,Hotel & Resort REITs,178.9,0.43,90.0,45.98,25.59,6992200
-2026-12-02,RVTY,Revvity,헬스케어,Health Care Equipment,169.3,3.07,92.4,52.51,156.67,1080800
-2026-12-02,MAS,Masco,산업재,Building Products,162.2,0.29,80.7,34.39,86.37,1877500
-2026-12-02,ALLE,Allegion,산업재,Building Products,143.7,0.96,56.6,16.83,191.78,749200
-2026-12-02,FDS,FactSet,금융,Financial Exchanges & Data,133.1,2.08,60.5,18.4,329.48,403900
-2026-12-02,NDSN,Nordson Corporation,산업재,Industrial Machinery & Supplies & Components,107.7,-0.39,86.5,41.07,333.67,322900
-2026-12-03,PANW,Palo Alto Networks,정보기술,Systems Software,9264.0,14.17,98.8,138.55,461.91,20055900
-2026-12-03,CRWD,CrowdStrike,정보기술,Systems Software,6261.5,13.53,97.5,107.28,271.62,23052300
-2026-12-03,ANET,Arista Networks,정보기술,Communications Equipment,2055.1,1.14,93.4,57.39,201.15,10217000
-2026-12-03,BIIB,Biogen,헬스케어,Biotechnology,1798.8,18.71,95.3,70.54,308.25,5835400
-2026-12-03,FTNT,Fortinet,정보기술,Systems Software,1738.9,11.32,96.9,98.86,164.58,10565900
-2026-12-03,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1471.3,-1.14,62.9,19.65,694.51,2118500
-2026-12-03,OKTA,"Okta, Inc.",정보기술,Application Software,1395.5,10.38,99.2,168.9,232.17,6010700
-2026-12-03,CTAS,Cintas,산업재,Diversified Support Services,805.4,-2.35,60.4,18.23,218.39,3688100
-2026-12-03,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,752.5,-1.44,87.3,41.48,402.18,1871000
-2026-12-03,KDP,Keurig Dr Pepper,필수소비재,Soft Drinks & Non-alcoholic Beverages,724.1,-0.37,68.0,23.51,34.99,20694000
-2026-12-03,HUM,Humana,헬스케어,Managed Health Care,717.8,-0.11,94.9,68.05,431.75,1662500
-2026-12-03,XYZ,"Block, Inc.",금융,Transaction & Payment Processing Services,685.3,-2.12,74.2,27.84,78.12,8771900
-2026-12-03,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",684.4,-1.25,78.9,31.65,368.93,1855100
-2026-12-03,CSX,CSX Corporation,산업재,Rail Transportation,512.9,0.19,89.5,46.54,52.68,9736100
-2026-12-03,MSCI,MSCI,금융,Financial Exchanges & Data,429.5,-1.75,63.7,20.28,656.21,654500
-2026-12-03,DGX,Quest Diagnostics,헬스케어,Health Care Services,380.6,-1.81,88.7,44.87,264.55,1438500
-2026-12-03,MET,MetLife,금융,Life & Health Insurance,368.1,-1.43,74.8,28.34,99.48,3699900
-2026-12-03,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,344.9,-1.13,72.1,26.34,111.58,3090700
-2026-12-03,CHD,Church & Dwight,필수소비재,Household Products,289.4,0.54,82.0,35.24,113.48,2550100
-2026-12-03,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,280.9,-0.83,96.5,94.69,359.54,781400
-2026-12-03,CDW,CDW Corporation,정보기술,Technology Distributors,268.9,4.56,71.9,26.12,181.21,1483800
-2026-12-03,CPAY,Corpay,금융,Transaction & Payment Processing Services,218.8,0.13,93.0,54.57,463.55,472100
-2026-12-03,HST,Host Hotels & Resorts,부동산,Hotel & Resort REITs,201.9,0.27,89.1,45.3,25.66,7866600
-2026-12-03,SWK,Stanley Black & Decker,산업재,Industrial Machinery & Supplies & Components,201.5,-2.23,91.2,50.78,109.36,1842200
-2026-12-03,ALLE,Allegion,산업재,Building Products,195.1,0.5,59.0,17.5,192.74,1012300
-2026-12-03,EG,Everest Group,금융,Reinsurance,192.7,-2.38,80.3,32.84,417.15,462000
-2026-12-03,BAX,Baxter International,헬스케어,Health Care Equipment,163.7,0.74,83.6,37.59,25.99,6299400
-2026-12-03,MAS,Masco,산업재,Building Products,157.4,0.74,81.6,34.65,87.01,1809300
-2026-12-03,AIZ,Assurant,금융,Multi-line Insurance,141.5,-1.14,86.5,40.41,312.18,453200
-2026-12-03,FDS,FactSet,금융,Financial Exchanges & Data,138.8,-1.61,56.8,16.13,324.19,428000
-2026-12-03,RVTY,Revvity,헬스케어,Health Care Equipment,126.7,-0.52,91.6,50.94,155.86,813200
-2026-12-04,FTNT,Fortinet,정보기술,Systems Software,1745.0,8.31,98.4,109.26,178.25,9789500
-2026-12-04,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,1004.4,1.74,87.3,40.96,1018.84,985800
-2026-12-04,MO,Altria,필수소비재,Tobacco,660.0,2.79,82.2,35.89,79.28,8324600
-2026-12-04,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,589.6,2.58,71.5,25.52,107.67,5476000
-2026-12-04,EMR,Emerson Electric,산업재,Electrical Components & Equipment,542.8,-1.49,67.0,22.2,166.98,3250700
-2026-12-04,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,377.6,-0.3,68.2,23.2,111.24,3394500
-2026-12-04,HAS,Hasbro,경기소비재,Leisure Products,298.5,0.68,83.6,37.59,112.62,2650800
-2026-12-04,CPAY,Corpay,금융,Transaction & Payment Processing Services,257.3,0.45,93.9,56.57,465.63,552600
-2026-12-04,DRI,Darden Restaurants,경기소비재,Restaurants,252.6,-0.35,84.0,37.94,243.13,1039100
-2026-12-04,ALLE,Allegion,산업재,Building Products,199.0,-0.19,63.1,19.6,192.37,1034400
-2026-12-04,FTV,Fortive,산업재,Industrial Machinery & Supplies & Components,189.6,0.63,76.0,28.19,68.43,2771000
-2026-12-04,BEN,Franklin Resources,금융,Asset Management & Custody Banks,172.7,-1.61,91.2,47.54,34.14,5058400
-2026-12-07,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1878.7,-1.25,93.9,55.85,320.56,5860800
-2026-12-07,MA,Mastercard,금융,Transaction & Payment Processing Services,1763.9,0.97,71.3,23.65,674.55,2615000
-2026-12-07,FTNT,Fortinet,정보기술,Systems Software,1332.0,-5.53,97.7,93.73,168.39,7910300
-2026-12-07,GILD,Gilead Sciences,헬스케어,Biotechnology,1258.5,-0.9,88.9,43.0,173.35,7259700
-2026-12-07,AMGN,Amgen,헬스케어,Biotechnology,1252.6,-0.84,90.8,45.88,481.26,2602700
-2026-12-07,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,1211.5,1.61,89.6,44.11,1035.23,1170300
-2026-12-07,URI,United Rentals,산업재,Trading Companies & Distributors,810.4,-0.23,88.7,42.43,1135.06,714000
-2026-12-07,MO,Altria,필수소비재,Tobacco,746.8,-0.08,85.2,36.61,79.22,9427500
-2026-12-07,BMY,Bristol Myers Squibb,헬스케어,Pharmaceuticals,702.7,-0.29,71.9,24.05,64.69,10863300
-2026-12-07,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",675.3,0.66,90.6,45.53,425.82,1585800
-2026-12-07,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,659.4,-5.36,96.9,86.64,344.0,1916900
-2026-12-07,MSI,Motorola Solutions,정보기술,Communications Equipment,659.4,-2.16,91.4,48.17,554.73,1188700
-2026-12-07,MMM,3M,산업재,Industrial Conglomerates,647.4,-0.5,56.1,14.09,191.08,3388000
-2026-12-07,CTAS,Cintas,산업재,Diversified Support Services,613.1,-1.01,62.9,17.88,220.14,2784900
-2026-12-07,BDX,Becton Dickinson,헬스케어,Health Care Equipment,546.0,1.07,89.8,44.22,219.91,2483000
-2026-12-07,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,529.3,-0.86,93.0,50.47,1467.9,360600
-2026-12-07,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,504.1,-0.15,85.9,37.35,191.37,2634100
-2026-12-07,MRSH,Marsh McLennan,금융,Insurance Brokers,458.1,0.33,64.1,18.79,215.99,2120800
-2026-12-07,ALL,Allstate,금융,Property & Casualty Insurance,446.2,0.19,80.5,32.45,267.9,1665700
-2026-12-07,BBY,Best Buy,경기소비재,Computer & Electronics Retail,360.1,-2.77,86.5,38.44,102.68,3507200
-2026-12-07,HAS,Hasbro,경기소비재,Leisure Products,334.9,1.26,87.3,40.62,114.04,2936500
-2026-12-07,DGX,Quest Diagnostics,헬스케어,Health Care Services,313.8,0.1,91.6,48.29,270.64,1159600
-2026-12-07,PTC,PTC Inc.,정보기술,Application Software,302.6,-0.19,53.7,13.02,196.12,1543100
-2026-12-07,OMC,Omnicom Group,커뮤니케이션,Advertising,292.1,1.04,78.7,28.59,94.44,3093400
-2026-12-07,DRI,Darden Restaurants,경기소비재,Restaurants,273.7,-1.97,81.8,34.11,238.34,1148500
-2026-12-07,CDW,CDW Corporation,정보기술,Technology Distributors,260.9,0.03,75.2,25.84,184.04,1417400
-2026-12-07,EG,Everest Group,금융,Reinsurance,225.7,-0.13,82.0,34.13,415.75,542900
-2026-12-07,WTW,Willis Towers Watson,금융,Insurance Brokers,189.9,0.3,51.6,11.22,356.67,532400
-2026-12-07,CCEP,Coca-Cola Europacific Partners,필수소비재,Soft Drinks,184.6,0.99,83.0,34.82,122.21,1510800
-2026-12-07,MAS,Masco,산업재,Building Products,177.7,-2.54,83.6,35.6,85.7,2073600
-2026-12-07,FDS,FactSet,금융,Financial Exchanges & Data,157.8,-1.37,52.7,12.69,327.52,481800
-2026-12-07,NDSN,Nordson Corporation,산업재,Industrial Machinery & Supplies & Components,142.8,-2.45,85.7,37.28,328.0,435300
-2026-12-08,AAPL,Apple Inc.,정보기술,"Technology Hardware, Storage & Peripherals",13482.7,1.31,75.4,27.41,354.05,38081400
-2026-12-08,FTNT,Fortinet,정보기술,Systems Software,1962.2,9.6,98.4,120.95,184.56,10632000
-2026-12-08,GILD,Gilead Sciences,헬스케어,Biotechnology,1913.6,-0.94,87.5,41.69,171.72,11143800
-2026-12-08,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,1716.4,0.1,69.7,23.64,133.07,12898800
-2026-12-08,ABBV,AbbVie,헬스케어,Biotechnology,1615.1,0.53,79.1,30.38,290.91,5552000
-2026-12-08,ANET,Arista Networks,정보기술,Communications Equipment,1563.0,1.27,91.4,49.97,193.62,8072300
-2026-12-08,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,1212.7,2.44,92.0,50.79,1060.48,1143500
-2026-12-08,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,860.8,-0.67,97.1,82.6,341.69,2519100
-2026-12-08,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,813.6,3.26,77.5,29.2,116.02,7012500
-2026-12-08,MSI,Motorola Solutions,정보기술,Communications Equipment,791.0,-0.25,90.8,48.98,553.33,1429600
-2026-12-08,CB,Chubb Limited,금융,Property & Casualty Insurance,748.0,0.12,75.6,27.49,378.93,1973900
-2026-12-08,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,705.3,-2.81,97.3,86.63,173.68,4061100
-2026-12-08,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",651.6,1.47,91.8,50.13,432.09,1508100
-2026-12-08,SN,SharkNinja,경기소비재,Household Appliances,638.4,-3.51,98.8,133.6,254.95,2504000
-2026-12-08,MDLZ,Mondelez International,필수소비재,Packaged Foods & Meats,579.4,0.92,68.8,22.37,67.01,8646300
-2026-12-08,MMM,3M,산업재,Industrial Conglomerates,573.0,0.21,59.8,16.79,191.49,2992200
-2026-12-08,CSX,CSX Corporation,산업재,Rail Transportation,541.0,-1.74,86.3,39.7,50.78,10654500
-2026-12-08,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,506.8,1.36,93.4,53.52,388.74,1303700
-2026-12-08,ALL,Allstate,금융,Property & Casualty Insurance,487.3,-0.44,80.7,32.79,266.73,1826900
-2026-12-08,CL,Colgate-Palmolive,필수소비재,Household Products,473.3,0.36,78.7,30.14,99.05,4778000
-2026-12-08,MRSH,Marsh McLennan,금융,Insurance Brokers,461.3,-0.14,63.7,18.77,215.69,2138600
-2026-12-08,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,452.9,1.7,96.1,75.67,314.63,1439400
-2026-12-08,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,384.6,-0.53,67.2,21.7,289.47,1328600
-2026-12-08,HAS,Hasbro,경기소비재,Leisure Products,359.0,2.67,89.1,44.31,117.08,3066500
-2026-12-08,BDX,Becton Dickinson,헬스케어,Health Care Equipment,354.5,-2.43,88.9,44.02,214.56,1652000
-2026-12-08,VRSN,Verisign,정보기술,Internet Services & Infrastructure,346.0,1.46,80.1,31.97,331.19,1044800
-2026-12-08,IQV,IQVIA,헬스케어,Life Sciences Tools & Services,312.2,0.88,64.5,19.01,266.06,1173300
-2026-12-08,NUE,Nucor,소재,Steel,308.7,-1.05,94.9,65.57,263.76,1170500
-2026-12-08,AWK,American Water Works,유틸리티,Water Utilities,282.7,-0.92,69.3,22.63,157.53,1794600
-2026-12-08,CHD,Church & Dwight,필수소비재,Household Products,280.1,-0.66,85.2,38.27,112.83,2482800
-2026-12-08,WAB,Wabtec,산업재,Construction Machinery & Heavy Transportation Equipment,252.9,0.08,85.5,38.46,293.82,860600
-2026-12-08,ALLE,Allegion,산업재,Building Products,235.6,-1.24,62.3,18.41,188.11,1252500
-2026-12-08,EXPD,Expeditors International,산업재,Air Freight & Logistics,232.9,-0.89,85.7,38.95,205.71,1132200
-2026-12-08,OMC,Omnicom Group,커뮤니케이션,Advertising,231.5,0.51,78.3,29.76,94.92,2439200
-2026-12-08,CCEP,Coca-Cola Europacific Partners,필수소비재,Soft Drinks,229.2,0.15,84.0,36.2,122.39,1872400
-2026-12-08,VLTO,Veralto,산업재,Environmental & Facilities Services,215.9,-0.7,63.9,18.87,118.42,1822800
-2026-12-08,SWK,Stanley Black & Decker,산업재,Industrial Machinery & Supplies & Components,214.4,-2.54,90.4,48.08,107.15,2000600
-2026-12-08,RVTY,Revvity,헬스케어,Health Care Equipment,188.5,-1.4,93.6,55.39,155.06,1215900
-2026-12-08,MAS,Masco,산업재,Building Products,183.0,-0.54,84.2,36.47,85.24,2146800
-2026-12-08,VTRS,Viatris,헬스케어,Pharmaceuticals,155.9,-1.41,96.9,82.24,20.21,7715800
-2026-12-08,FDS,FactSet,금융,Financial Exchanges & Data,149.4,3.2,60.7,17.82,338.01,441900
-2026-12-08,NDSN,Nordson Corporation,산업재,Industrial Machinery & Supplies & Components,146.7,1.23,87.3,41.62,332.03,441800
-2026-12-09,V,Visa Inc.,금융,Transaction & Payment Processing Services,2648.5,0.51,81.2,34.68,439.72,6023200
-2026-12-09,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1195.8,2.06,91.6,51.19,189.58,6307600
-2026-12-09,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",781.1,-1.33,91.0,50.2,426.33,1832200
-2026-12-09,MCK,McKesson,헬스케어,Health Care Distributors,768.5,-1.01,81.6,35.02,1073.41,715900
-2026-12-09,WELL,Welltower,부동산,Health Care REITs,760.5,-0.78,77.1,28.91,252.41,3012900
-2026-12-09,DE,Deere & Company,산업재,Agricultural & Farm Machinery,619.3,1.71,88.7,43.43,663.88,932900
-2026-12-09,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",608.7,-0.85,85.0,38.15,371.97,1636400
-2026-12-09,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,605.6,0.06,72.1,24.65,321.89,1881300
-2026-12-09,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,603.9,-0.57,89.3,45.49,406.16,1486800
-2026-12-09,SN,SharkNinja,경기소비재,Household Appliances,565.6,-2.36,98.8,126.01,248.93,2272300
-2026-12-09,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,544.1,0.62,85.5,39.17,193.55,2811100
-2026-12-09,CL,Colgate-Palmolive,필수소비재,Household Products,535.9,0.42,77.3,29.22,99.47,5388000
-2026-12-09,HUM,Humana,헬스케어,Managed Health Care,498.0,0.7,95.1,69.34,424.0,1174600
-2026-12-09,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,498.0,-0.05,76.6,27.82,115.96,4294200
-2026-12-09,SPG,Simon Property Group,부동산,Retail REITs,479.0,0.37,76.8,28.06,231.85,2065800
-2026-12-09,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,433.8,-1.02,69.7,23.09,475.31,912700
-2026-12-09,DRI,Darden Restaurants,경기소비재,Restaurants,433.0,-2.38,79.5,32.03,233.89,1851400
-2026-12-09,ALL,Allstate,금융,Property & Casualty Insurance,423.8,-0.6,79.3,31.88,265.14,1598500
-2026-12-09,CAH,Cardinal Health,헬스케어,Health Care Distributors,417.5,-0.72,82.0,35.08,267.46,1561000
-2026-12-09,LH,Labcorp,헬스케어,Health Care Services,393.1,0.63,90.6,49.72,386.38,1017500
-2026-12-09,BDX,Becton Dickinson,헬스케어,Health Care Equipment,367.7,-1.42,87.7,42.49,211.51,1738600
-2026-12-09,HAS,Hasbro,경기소비재,Leisure Products,356.5,2.66,91.4,50.51,120.2,2965700
-2026-12-09,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,355.3,-1.98,61.3,18.27,283.75,1252000
-2026-12-09,BBY,Best Buy,경기소비재,Computer & Electronics Retail,354.0,-0.82,84.2,37.93,100.92,3507400
-2026-12-09,NUE,Nucor,소재,Steel,345.3,0.93,94.7,68.34,266.22,1297100
-2026-12-09,MSCI,MSCI,금융,Financial Exchanges & Data,332.6,-0.4,70.3,23.33,662.56,502000
-2026-12-09,AWK,American Water Works,유틸리티,Water Utilities,318.8,-0.23,68.9,22.65,157.17,2028300
-2026-12-09,DGX,Quest Diagnostics,헬스케어,Health Care Services,314.3,-0.63,91.2,50.27,269.91,1164500
-2026-12-09,OMC,Omnicom Group,커뮤니케이션,Advertising,308.6,-0.19,77.7,29.36,94.74,3257300
-2026-12-09,FAST,Fastenal,산업재,Trading Companies & Distributors,304.6,1.04,79.7,32.47,53.44,5700700
-2026-12-09,WAB,Wabtec,산업재,Construction Machinery & Heavy Transportation Equipment,285.0,-0.21,86.5,39.87,293.2,972100
-2026-12-09,CHD,Church & Dwight,필수소비재,Household Products,269.2,-0.71,83.0,35.58,112.03,2403000
-2026-12-09,APD,Air Products,소재,Industrial Gases,253.5,-0.49,81.1,33.91,309.02,820400
-2026-12-09,PTC,PTC Inc.,정보기술,Application Software,247.5,-0.03,53.5,13.67,196.85,1257100
-2026-12-09,VLTO,Veralto,산업재,Environmental & Facilities Services,245.7,-0.09,64.3,20.22,118.31,2076600
-2026-12-09,MAS,Masco,산업재,Building Products,214.6,0.14,85.9,39.68,85.36,2513800
-2026-12-09,GRMN,Garmin,경기소비재,Consumer Electronics,213.1,-0.13,87.1,41.75,286.68,743300
-2026-12-09,EXPD,Expeditors International,산업재,Air Freight & Logistics,210.0,-0.88,84.4,38.04,203.9,1029800
-2026-12-09,CCEP,Coca-Cola Europacific Partners,필수소비재,Soft Drinks,206.5,-0.51,82.4,35.38,121.77,1696200
-2026-12-09,SWK,Stanley Black & Decker,산업재,Industrial Machinery & Supplies & Components,200.7,-0.16,90.4,48.83,106.98,1876300
-2026-12-09,EG,Everest Group,금융,Reinsurance,192.5,-0.3,80.1,32.92,412.79,466300
-2026-12-09,SJM,J.M. Smucker Company (The),필수소비재,Packaged Foods & Meats,190.9,-2.16,80.7,33.24,132.44,1441700
-2026-12-09,INCY,Incyte,헬스케어,Biotechnology,189.5,1.68,72.9,24.84,118.8,1595300
-2026-12-09,GPN,Global Payments,금융,Transaction & Payment Processing Services,170.3,-0.92,62.9,19.26,92.43,1842700
-2026-12-09,FDS,FactSet,금융,Financial Exchanges & Data,149.4,-2.23,55.1,14.92,330.46,452000
-2026-12-09,AIZ,Assurant,금융,Multi-line Insurance,115.0,-0.38,86.7,40.84,313.22,367000
-2026-12-10,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,3970.9,-2.68,88.5,37.87,1369.98,2898500
-2026-12-10,ABBV,AbbVie,헬스케어,Biotechnology,1925.4,0.51,81.6,30.14,293.04,6570500
-2026-12-10,KO,Coca-Cola Company (The),필수소비재,Soft Drinks & Non-alcoholic Beverages,1756.2,-0.94,87.7,35.56,95.18,18450900
-2026-12-10,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,1679.6,-0.57,74.0,21.67,132.41,12684900
-2026-12-10,AMGN,Amgen,헬스케어,Biotechnology,1089.5,-2.13,93.6,49.56,471.67,2309800
-2026-12-10,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",991.4,-2.91,91.6,44.29,184.07,5386200
-2026-12-10,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,903.0,-3.95,97.3,74.37,164.99,5472900
-2026-12-10,HUM,Humana,헬스케어,Managed Health Care,902.5,0.29,95.5,65.69,425.25,2122300
-2026-12-10,MMM,3M,산업재,Industrial Conglomerates,677.7,-4.29,57.4,11.35,184.46,3674000
-2026-12-10,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,611.0,-1.71,74.4,21.99,316.38,1931300
-2026-12-10,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,592.3,-0.09,89.3,39.3,193.38,3063000
-2026-12-10,MRSH,Marsh McLennan,금융,Insurance Brokers,432.5,-2.07,65.4,15.38,208.75,2071900
-2026-12-10,BDX,Becton Dickinson,헬스케어,Health Care Equipment,416.2,-2.94,83.0,31.62,205.3,2027200
-2026-12-10,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,411.2,-2.3,91.2,43.5,1428.65,287800
-2026-12-10,HAS,Hasbro,경기소비재,Leisure Products,408.7,-2.39,90.8,42.81,117.33,3483400
-2026-12-10,CHD,Church & Dwight,필수소비재,Household Products,387.2,-0.33,86.1,34.03,111.66,3468000
-2026-12-10,ROIV,Roivant Sciences,헬스케어,Biotechnology,384.6,-5.57,98.6,113.69,43.25,8892100
-2026-12-10,PTC,PTC Inc.,정보기술,Application Software,383.4,-0.34,58.6,11.68,196.18,1954400
-2026-12-10,AWK,American Water Works,유틸리티,Water Utilities,303.2,0.6,75.6,22.83,158.11,1917900
-2026-12-10,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,299.9,-0.86,67.2,16.38,144.59,2074400
-2026-12-10,A,Agilent Technologies,헬스케어,Life Sciences Tools & Services,294.8,-3.34,76.0,23.11,176.63,1669100
-2026-12-10,OMC,Omnicom Group,커뮤니케이션,Advertising,279.4,-3.11,70.7,18.56,91.79,3043900
-2026-12-10,HST,Host Hotels & Resorts,부동산,Hotel & Resort REITs,273.5,-1.48,90.0,41.78,25.28,10817000
-2026-12-10,WTW,Willis Towers Watson,금융,Insurance Brokers,235.6,-2.55,55.3,10.01,346.54,680000
-2026-12-10,SJM,J.M. Smucker Company (The),필수소비재,Packaged Foods & Meats,232.4,-0.22,84.8,32.57,132.15,1758300
-2026-12-10,CDW,CDW Corporation,정보기술,Technology Distributors,232.2,-6.57,64.3,14.75,171.6,1352900
-2026-12-10,VLTO,Veralto,산업재,Environmental & Facilities Services,232.2,-2.36,70.3,18.18,115.52,2010400
-2026-12-10,ZBH,Zimmer Biomet,헬스케어,Health Care Equipment,190.3,-2.37,60.5,12.33,104.57,1819800
-2026-12-10,DD,DuPont,산업재,Industrial Conglomerates,177.7,-4.6,76.6,23.75,152.06,1168600
-2026-12-10,VTRS,Viatris,헬스케어,Pharmaceuticals,162.8,-4.36,95.9,66.47,19.31,8429400
-2026-12-10,AIZ,Assurant,금융,Multi-line Insurance,129.8,-2.37,88.1,37.15,305.79,424500
-2026-12-11,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,3983.4,0.36,88.7,36.21,1374.86,2897300
-2026-12-11,V,Visa Inc.,금융,Transaction & Payment Processing Services,2555.4,-0.26,78.5,24.24,429.4,5951200
+2026-11-30,EMR,Emerson Electric,산업재,Electrical Components & Equipment,594.1,0.26,66.7,22.0,162.72,3651100
+2026-11-30,NUE,Nucor,소재,Steel,584.4,0.83,94.0,62.31,258.87,2257600
+2026-11-30,FAST,Fastenal,산업재,Trading Companies & Distributors,579.5,-1.03,79.8,30.84,52.86,10962300
+2026-11-30,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,558.2,-1.0,65.2,21.08,104.94,5318900
+2026-11-30,ROIV,Roivant Sciences,헬스케어,Biotechnology,555.0,3.05,98.6,114.18,44.57,12451500
+2026-12-01,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,5628.4,-1.25,73.5,30.16,1376.94,4087600
+2026-12-01,SN,SharkNinja,경기소비재,Household Appliances,4626.7,2.0,98.5,137.12,240.42,19244300
+2026-12-01,PANW,Palo Alto Networks,정보기술,Systems Software,3076.2,-1.58,97.0,111.78,397.57,7737400
+2026-12-01,KO,Coca-Cola Company (The),필수소비재,Soft Drinks & Non-alcoholic Beverages,2147.7,-2.04,74.4,30.62,93.98,22852800
+2026-12-01,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,2091.6,1.86,64.6,22.67,130.98,15969000
+2026-12-01,ANET,Arista Networks,정보기술,Communications Equipment,1606.1,7.46,89.6,52.77,195.71,8206600
+2026-12-01,APH,Amphenol,정보기술,Electronic Components,1564.9,5.71,59.5,20.4,83.81,18672400
+2026-12-01,LIN,Linde plc,소재,Industrial Gases,1474.2,-1.24,71.6,28.64,523.75,2814700
+2026-12-01,OKTA,"Okta, Inc.",정보기술,Application Software,1390.9,-4.59,98.8,155.8,206.28,6743000
+2026-12-01,XYZ,"Block, Inc.",금융,Transaction & Payment Processing Services,1306.2,3.21,65.9,23.56,79.51,16428000
+2026-12-01,CAH,Cardinal Health,헬스케어,Health Care Distributors,1066.4,-5.53,70.1,27.53,265.27,4020200
+2026-12-01,UNP,Union Pacific Corporation,산업재,Rail Transportation,1033.0,1.21,74.7,30.82,302.67,3412900
+2026-12-01,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",996.0,3.61,90.9,55.34,184.54,5397300
+2026-12-01,COP,ConocoPhillips,에너지,Oil & Gas Exploration & Production,889.1,1.1,90.5,55.11,140.0,6350700
+2026-12-01,URI,United Rentals,산업재,Trading Companies & Distributors,869.6,3.86,83.5,39.27,1121.49,775400
+2026-12-01,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,848.4,-0.87,63.4,22.12,312.42,2715500
+2026-12-01,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,729.4,2.88,86.6,44.23,189.09,3857500
+2026-12-01,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,682.1,3.7,93.6,70.12,300.56,2269300
+2026-12-01,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,679.1,-0.89,80.8,37.71,400.06,1697400
+2026-12-01,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,673.2,-0.25,56.4,18.08,469.71,1433200
+2026-12-01,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",662.7,1.06,75.3,31.7,372.75,1778000
+2026-12-01,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,659.6,2.91,88.7,51.99,320.22,2059800
+2026-12-01,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",627.0,1.59,84.8,40.93,427.64,1466100
+2026-12-01,KDP,Keurig Dr Pepper,필수소비재,Soft Drinks & Non-alcoholic Beverages,606.3,0.85,63.7,22.12,34.4,17623800
+2026-12-01,DAL,Delta Air Lines,산업재,Passenger Airlines,537.8,-0.72,72.9,29.74,83.23,6461400
+2026-12-01,CTAS,Cintas,산업재,Diversified Support Services,537.1,-0.73,60.7,20.88,224.15,2396000
+2026-12-01,VRSN,Verisign,정보기술,Internet Services & Infrastructure,526.8,1.43,74.1,30.62,327.87,1606700
+2026-12-01,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,526.0,-0.79,63.1,22.09,104.11,5052500
+2026-12-01,EMR,Emerson Electric,산업재,Electrical Components & Equipment,465.0,4.6,72.3,29.0,170.2,2731900
+2026-12-01,FAST,Fastenal,산업재,Trading Companies & Distributors,446.0,1.19,76.8,33.23,53.49,8337600
+2026-12-01,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,439.1,1.75,67.4,24.54,111.29,3945500
+2026-12-01,NUE,Nucor,소재,Steel,414.1,3.85,92.4,67.29,268.83,1540400
+2026-12-01,SWKS,Skyworks Solutions,정보기술,Semiconductors,384.5,-0.9,70.7,28.13,84.35,4558300
+2026-12-01,APD,Air Products,소재,Industrial Gases,369.3,-1.08,60.4,20.67,314.77,1173100
+2026-12-01,ROIV,Roivant Sciences,헬스케어,Biotechnology,364.4,1.39,97.9,123.49,45.19,8063800
+2026-12-01,DXCM,Dexcom,헬스케어,Health Care Equipment,336.0,2.8,77.1,33.53,84.82,3961000
+2026-12-01,HAS,Hasbro,경기소비재,Leisure Products,320.2,-1.21,78.0,33.87,110.7,2892300
+2026-12-02,KO,Coca-Cola Company (The),필수소비재,Soft Drinks & Non-alcoholic Beverages,2725.0,0.64,76.7,33.83,94.58,28811100
+2026-12-02,ANET,Arista Networks,정보기술,Communications Equipment,1869.7,1.62,90.2,56.33,198.88,9401200
+2026-12-02,OKTA,"Okta, Inc.",정보기술,Application Software,1748.6,1.97,98.7,156.92,210.34,8313300
+2026-12-02,AMGN,Amgen,헬스케어,Biotechnology,1730.3,3.38,84.3,42.57,482.4,3586900
+2026-12-02,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1463.2,3.77,59.3,21.04,702.5,2082900
+2026-12-02,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1369.4,-0.12,89.5,55.54,184.32,7429400
+2026-12-02,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,1020.6,2.91,94.8,94.83,176.26,5790400
+2026-12-02,UNP,Union Pacific Corporation,산업재,Rail Transportation,1000.9,0.29,72.1,30.7,303.54,3297300
+2026-12-02,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,958.8,1.83,89.8,55.82,326.09,2940400
+2026-12-02,CAH,Cardinal Health,헬스케어,Health Care Distributors,919.7,1.35,72.8,31.06,268.85,3420900
+2026-12-02,COP,ConocoPhillips,에너지,Oil & Gas Exploration & Production,864.5,0.49,90.8,57.55,140.68,6145400
+2026-12-02,CTAS,Cintas,산업재,Diversified Support Services,669.1,-0.22,60.0,21.42,223.65,2991800
+2026-12-02,HUM,Humana,헬스케어,Managed Health Care,649.5,5.25,93.1,78.63,432.21,1502800
+2026-12-02,ALL,Allstate,금융,Property & Casualty Insurance,630.3,1.61,69.2,27.29,265.93,2370300
+2026-12-02,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",610.6,-0.11,82.0,40.21,427.16,1429500
+2026-12-02,CSX,CSX Corporation,산업재,Rail Transportation,593.1,1.04,89.2,50.36,52.58,11280300
+2026-12-02,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,591.5,1.99,83.9,41.43,408.04,1449600
+2026-12-02,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,541.8,0.75,87.2,48.21,190.51,2844100
+2026-12-02,APD,Air Products,소재,Industrial Gases,505.0,1.98,65.9,25.01,320.99,1573300
+2026-12-02,ROIV,Roivant Sciences,헬스케어,Biotechnology,488.2,3.28,98.0,132.19,46.67,10460000
+2026-12-02,EMR,Emerson Electric,산업재,Electrical Components & Equipment,483.0,-1.41,68.9,27.28,167.8,2878400
+2026-12-02,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,464.1,1.35,86.2,45.01,368.84,1258300
+2026-12-02,FAST,Fastenal,산업재,Trading Companies & Distributors,422.6,-0.43,74.1,31.6,53.26,7934700
+2026-12-02,MSCI,MSCI,금융,Financial Exchanges & Data,414.5,3.49,60.3,22.04,667.9,620600
+2026-12-02,CPAY,Corpay,금융,Transaction & Payment Processing Services,382.9,3.1,90.5,56.97,462.97,827100
+2026-12-02,MET,MetLife,금융,Life & Health Insurance,357.3,0.0,74.8,32.32,100.92,3540900
+2026-12-02,LH,Labcorp,헬스케어,Health Care Services,352.2,2.47,84.6,43.27,381.01,924300
+2026-12-02,DGX,Quest Diagnostics,헬스케어,Health Care Services,326.5,2.11,86.9,47.59,269.43,1211900
+2026-12-02,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,320.2,5.15,96.1,107.46,362.55,883100
+2026-12-03,PANW,Palo Alto Networks,정보기술,Systems Software,9264.0,14.17,98.0,138.55,461.91,20055900
+2026-12-03,CRWD,CrowdStrike,정보기술,Systems Software,6261.5,13.53,95.6,107.28,271.62,23052300
+2026-12-03,ANET,Arista Networks,정보기술,Communications Equipment,2055.1,1.14,90.1,57.39,201.15,10217000
+2026-12-03,BIIB,Biogen,헬스케어,Biotechnology,1798.8,18.71,92.5,70.54,308.25,5835400
+2026-12-03,FTNT,Fortinet,정보기술,Systems Software,1738.9,11.32,94.6,98.86,164.58,10565900
+2026-12-03,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1471.3,-1.14,58.8,19.65,694.51,2118500
+2026-12-03,OKTA,"Okta, Inc.",정보기술,Application Software,1395.5,10.38,98.6,168.9,232.17,6010700
+2026-12-03,CTAS,Cintas,산업재,Diversified Support Services,805.4,-2.35,56.5,18.23,218.39,3688100
+2026-12-03,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,752.5,-1.44,84.4,41.48,402.18,1871000
+2026-12-03,KDP,Keurig Dr Pepper,필수소비재,Soft Drinks & Non-alcoholic Beverages,724.1,-0.37,64.3,23.51,34.99,20694000
+2026-12-03,HUM,Humana,헬스케어,Managed Health Care,717.8,-0.11,91.8,68.05,431.75,1662500
+2026-12-03,XYZ,"Block, Inc.",금융,Transaction & Payment Processing Services,685.3,-2.12,71.1,27.84,78.12,8771900
+2026-12-03,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",684.4,-1.25,76.5,31.65,368.93,1855100
+2026-12-03,CSX,CSX Corporation,산업재,Rail Transportation,512.9,0.19,86.4,46.54,52.68,9736100
+2026-12-03,MSCI,MSCI,금융,Financial Exchanges & Data,429.5,-1.75,59.9,20.28,656.21,654500
+2026-12-03,DGX,Quest Diagnostics,헬스케어,Health Care Services,380.6,-1.81,86.1,44.87,264.55,1438500
+2026-12-03,MET,MetLife,금융,Life & Health Insurance,368.1,-1.43,71.8,28.34,99.48,3699900
+2026-12-03,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,344.9,-1.13,69.7,26.34,111.58,3090700
+2026-12-04,FTNT,Fortinet,정보기술,Systems Software,1745.0,8.31,97.6,109.26,178.25,9789500
+2026-12-04,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,1004.4,1.74,86.1,40.96,1018.84,985800
+2026-12-04,MO,Altria,필수소비재,Tobacco,660.0,2.79,81.6,35.89,79.28,8324600
+2026-12-04,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,589.6,2.58,70.1,25.52,107.67,5476000
+2026-12-04,EMR,Emerson Electric,산업재,Electrical Components & Equipment,542.8,-1.49,64.6,22.2,166.98,3250700
+2026-12-04,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,377.6,-0.3,66.3,23.2,111.24,3394500
+2026-12-07,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1878.7,-1.25,91.8,55.85,320.56,5860800
+2026-12-07,MA,Mastercard,금융,Transaction & Payment Processing Services,1763.9,0.97,68.5,23.65,674.55,2615000
+2026-12-07,FTNT,Fortinet,정보기술,Systems Software,1332.0,-5.53,96.2,93.73,168.39,7910300
+2026-12-07,GILD,Gilead Sciences,헬스케어,Biotechnology,1258.5,-0.9,86.1,43.0,173.35,7259700
+2026-12-07,AMGN,Amgen,헬스케어,Biotechnology,1252.6,-0.84,88.6,45.88,481.26,2602700
+2026-12-07,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,1211.5,1.61,87.1,44.11,1035.23,1170300
+2026-12-07,URI,United Rentals,산업재,Trading Companies & Distributors,810.4,-0.23,85.8,42.43,1135.06,714000
+2026-12-07,MO,Altria,필수소비재,Tobacco,746.8,-0.08,81.4,36.61,79.22,9427500
+2026-12-07,BMY,Bristol Myers Squibb,헬스케어,Pharmaceuticals,702.7,-0.29,69.1,24.05,64.69,10863300
+2026-12-07,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",675.3,0.66,88.3,45.53,425.82,1585800
+2026-12-07,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,659.4,-5.36,95.3,86.64,344.0,1916900
+2026-12-07,MSI,Motorola Solutions,정보기술,Communications Equipment,659.4,-2.16,89.6,48.17,554.73,1188700
+2026-12-07,MMM,3M,산업재,Industrial Conglomerates,647.4,-0.5,53.0,14.09,191.08,3388000
+2026-12-07,CTAS,Cintas,산업재,Diversified Support Services,613.1,-1.01,59.3,17.88,220.14,2784900
+2026-12-07,BDX,Becton Dickinson,헬스케어,Health Care Equipment,546.0,1.07,87.4,44.22,219.91,2483000
+2026-12-07,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,529.3,-0.86,91.2,50.47,1467.9,360600
+2026-12-07,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,504.1,-0.15,82.0,37.35,191.37,2634100
+2026-12-07,MRSH,Marsh McLennan,금융,Insurance Brokers,458.1,0.33,60.9,18.79,215.99,2120800
+2026-12-07,ALL,Allstate,금융,Property & Casualty Insurance,446.2,0.19,77.3,32.45,267.9,1665700
+2026-12-07,BBY,Best Buy,경기소비재,Computer & Electronics Retail,360.1,-2.77,83.0,38.44,102.68,3507200
+2026-12-07,HAS,Hasbro,경기소비재,Leisure Products,334.9,1.26,84.2,40.62,114.04,2936500
+2026-12-07,DGX,Quest Diagnostics,헬스케어,Health Care Services,313.8,0.1,89.9,48.29,270.64,1159600
+2026-12-07,PTC,PTC Inc.,정보기술,Application Software,302.6,-0.19,50.5,13.02,196.12,1543100
+2026-12-08,AAPL,Apple Inc.,정보기술,"Technology Hardware, Storage & Peripherals",13482.7,1.31,72.5,27.41,354.05,38081400
+2026-12-08,FTNT,Fortinet,정보기술,Systems Software,1962.2,9.6,97.4,120.95,184.56,10632000
+2026-12-08,GILD,Gilead Sciences,헬스케어,Biotechnology,1913.6,-0.94,84.8,41.69,171.72,11143800
+2026-12-08,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,1716.4,0.1,67.5,23.64,133.07,12898800
+2026-12-08,ABBV,AbbVie,헬스케어,Biotechnology,1615.1,0.53,75.8,30.38,290.91,5552000
+2026-12-08,ANET,Arista Networks,정보기술,Communications Equipment,1563.0,1.27,88.7,49.97,193.62,8072300
+2026-12-08,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,1212.7,2.44,89.4,50.79,1060.48,1143500
+2026-12-08,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,860.8,-0.67,95.0,82.6,341.69,2519100
+2026-12-08,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,813.6,3.26,74.8,29.2,116.02,7012500
+2026-12-08,MSI,Motorola Solutions,정보기술,Communications Equipment,791.0,-0.25,88.1,48.98,553.33,1429600
+2026-12-08,CB,Chubb Limited,금융,Property & Casualty Insurance,748.0,0.12,72.8,27.49,378.93,1973900
+2026-12-08,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,705.3,-2.81,95.4,86.63,173.68,4061100
+2026-12-08,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",651.6,1.47,89.1,50.13,432.09,1508100
+2026-12-08,SN,SharkNinja,경기소비재,Household Appliances,638.4,-3.51,98.0,133.6,254.95,2504000
+2026-12-08,MDLZ,Mondelez International,필수소비재,Packaged Foods & Meats,579.4,0.92,66.9,22.37,67.01,8646300
+2026-12-08,MMM,3M,산업재,Industrial Conglomerates,573.0,0.21,56.6,16.79,191.49,2992200
+2026-12-08,CSX,CSX Corporation,산업재,Rail Transportation,541.0,-1.74,83.4,39.7,50.78,10654500
+2026-12-08,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,506.8,1.36,90.7,53.52,388.74,1303700
+2026-12-08,ALL,Allstate,금융,Property & Casualty Insurance,487.3,-0.44,77.8,32.79,266.73,1826900
+2026-12-08,CL,Colgate-Palmolive,필수소비재,Household Products,473.3,0.36,75.5,30.14,99.05,4778000
+2026-12-08,MRSH,Marsh McLennan,금융,Insurance Brokers,461.3,-0.14,60.6,18.77,215.69,2138600
+2026-12-08,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,452.9,1.7,93.7,75.67,314.63,1439400
+2026-12-08,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,384.6,-0.53,65.2,21.7,289.47,1328600
+2026-12-08,HAS,Hasbro,경기소비재,Leisure Products,359.0,2.67,86.4,44.31,117.08,3066500
+2026-12-08,BDX,Becton Dickinson,헬스케어,Health Care Equipment,354.5,-2.43,86.1,44.02,214.56,1652000
+2026-12-08,VRSN,Verisign,정보기술,Internet Services & Infrastructure,346.0,1.46,77.2,31.97,331.19,1044800
+2026-12-08,IQV,IQVIA,헬스케어,Life Sciences Tools & Services,312.2,0.88,61.6,19.01,266.06,1173300
+2026-12-08,NUE,Nucor,소재,Steel,308.7,-1.05,92.4,65.57,263.76,1170500
+2026-12-09,V,Visa Inc.,금융,Transaction & Payment Processing Services,2648.5,0.51,78.1,34.68,439.72,6023200
+2026-12-09,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1195.8,2.06,89.1,51.19,189.58,6307600
+2026-12-09,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",781.1,-1.33,88.1,50.2,426.33,1832200
+2026-12-09,MCK,McKesson,헬스케어,Health Care Distributors,768.5,-1.01,78.4,35.02,1073.41,715900
+2026-12-09,WELL,Welltower,부동산,Health Care REITs,760.5,-0.78,73.8,28.91,252.41,3012900
+2026-12-09,DE,Deere & Company,산업재,Agricultural & Farm Machinery,619.3,1.71,85.3,43.43,663.88,932900
+2026-12-09,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",608.7,-0.85,81.9,38.15,371.97,1636400
+2026-12-09,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,605.6,0.06,69.4,24.65,321.89,1881300
+2026-12-09,TRV,Travelers Companies (The),금융,Property & Casualty Insurance,603.9,-0.57,85.9,45.49,406.16,1486800
+2026-12-09,SN,SharkNinja,경기소비재,Household Appliances,565.6,-2.36,98.1,126.01,248.93,2272300
+2026-12-09,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,544.1,0.62,82.5,39.17,193.55,2811100
+2026-12-09,CL,Colgate-Palmolive,필수소비재,Household Products,535.9,0.42,74.1,29.22,99.47,5388000
+2026-12-09,HUM,Humana,헬스케어,Managed Health Care,498.0,0.7,92.8,69.34,424.0,1174600
+2026-12-09,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,498.0,-0.05,73.1,27.82,115.96,4294200
+2026-12-09,SPG,Simon Property Group,부동산,Retail REITs,479.0,0.37,73.4,28.06,231.85,2065800
+2026-12-09,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,433.8,-1.02,66.9,23.09,475.31,912700
+2026-12-09,DRI,Darden Restaurants,경기소비재,Restaurants,433.0,-2.38,76.2,32.03,233.89,1851400
+2026-12-09,ALL,Allstate,금융,Property & Casualty Insurance,423.8,-0.6,75.9,31.88,265.14,1598500
+2026-12-09,CAH,Cardinal Health,헬스케어,Health Care Distributors,417.5,-0.72,79.1,35.08,267.46,1561000
+2026-12-09,LH,Labcorp,헬스케어,Health Care Services,393.1,0.63,87.5,49.72,386.38,1017500
+2026-12-09,BDX,Becton Dickinson,헬스케어,Health Care Equipment,367.7,-1.42,84.1,42.49,211.51,1738600
+2026-12-09,HAS,Hasbro,경기소비재,Leisure Products,356.5,2.66,88.8,50.51,120.2,2965700
+2026-12-09,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,355.3,-1.98,57.8,18.27,283.75,1252000
+2026-12-09,BBY,Best Buy,경기소비재,Computer & Electronics Retail,354.0,-0.82,81.2,37.93,100.92,3507400
+2026-12-09,NUE,Nucor,소재,Steel,345.3,0.93,92.2,68.34,266.22,1297100
+2026-12-09,MSCI,MSCI,금융,Financial Exchanges & Data,332.6,-0.4,67.8,23.33,662.56,502000
+2026-12-09,AWK,American Water Works,유틸리티,Water Utilities,318.8,-0.23,65.9,22.65,157.17,2028300
+2026-12-09,DGX,Quest Diagnostics,헬스케어,Health Care Services,314.3,-0.63,88.4,50.27,269.91,1164500
+2026-12-09,OMC,Omnicom Group,커뮤니케이션,Advertising,308.6,-0.19,74.4,29.36,94.74,3257300
+2026-12-09,FAST,Fastenal,산업재,Trading Companies & Distributors,304.6,1.04,76.6,32.47,53.44,5700700
+2026-12-10,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,3970.9,-2.68,86.3,37.87,1369.98,2898500
+2026-12-10,ABBV,AbbVie,헬스케어,Biotechnology,1925.4,0.51,80.3,30.14,293.04,6570500
+2026-12-10,KO,Coca-Cola Company (The),필수소비재,Soft Drinks & Non-alcoholic Beverages,1756.2,-0.94,86.0,35.56,95.18,18450900
+2026-12-10,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,1679.6,-0.57,72.1,21.67,132.41,12684900
+2026-12-10,AMGN,Amgen,헬스케어,Biotechnology,1089.5,-2.13,92.1,49.56,471.67,2309800
+2026-12-10,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",991.4,-2.91,90.2,44.29,184.07,5386200
+2026-12-10,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,903.0,-3.95,95.6,74.37,164.99,5472900
+2026-12-10,HUM,Humana,헬스케어,Managed Health Care,902.5,0.29,93.7,65.69,425.25,2122300
+2026-12-10,MMM,3M,산업재,Industrial Conglomerates,677.7,-4.29,55.6,11.35,184.46,3674000
+2026-12-10,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,611.0,-1.71,72.7,21.99,316.38,1931300
+2026-12-10,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,592.3,-0.09,87.3,39.3,193.38,3063000
+2026-12-10,MRSH,Marsh McLennan,금융,Insurance Brokers,432.5,-2.07,63.5,15.38,208.75,2071900
+2026-12-10,BDX,Becton Dickinson,헬스케어,Health Care Equipment,416.2,-2.94,81.6,31.62,205.3,2027200
+2026-12-10,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,411.2,-2.3,89.8,43.5,1428.65,287800
+2026-12-10,HAS,Hasbro,경기소비재,Leisure Products,408.7,-2.39,89.2,42.81,117.33,3483400
+2026-12-10,CHD,Church & Dwight,필수소비재,Household Products,387.2,-0.33,84.1,34.03,111.66,3468000
+2026-12-10,ROIV,Roivant Sciences,헬스케어,Biotechnology,384.6,-5.57,97.8,113.69,43.25,8892100
+2026-12-10,PTC,PTC Inc.,정보기술,Application Software,383.4,-0.34,56.5,11.68,196.18,1954400
+2026-12-10,AWK,American Water Works,유틸리티,Water Utilities,303.2,0.6,74.0,22.83,158.11,1917900
+2026-12-11,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,3983.4,0.36,86.3,36.21,1374.86,2897300
+2026-12-11,V,Visa Inc.,금융,Transaction & Payment Processing Services,2555.4,-0.26,76.3,24.24,429.4,5951200
 2026-12-11,MRNA,Moderna,헬스케어,Biotechnology,2430.5,-1.5,100.0,693.49,235.11,10337900
-2026-12-11,MA,Mastercard,금융,Transaction & Payment Processing Services,2183.4,-0.3,70.9,17.39,661.33,3301500
-2026-12-11,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,984.2,-3.62,95.5,61.38,309.21,3183000
-2026-12-11,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",938.8,3.01,93.0,48.13,189.61,4951100
-2026-12-11,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",913.1,-0.82,91.6,40.94,417.82,2185500
-2026-12-11,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",860.1,-0.13,84.2,31.27,365.18,2355300
-2026-12-11,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,819.3,1.32,89.8,38.11,195.93,4181500
-2026-12-11,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,762.0,-1.61,71.5,17.61,311.3,2447700
-2026-12-11,MSI,Motorola Solutions,정보기술,Communications Equipment,688.0,0.8,93.8,49.17,549.02,1253200
-2026-12-11,MRSH,Marsh McLennan,금융,Insurance Brokers,669.9,0.91,66.4,14.81,210.65,3180300
-2026-12-11,SN,SharkNinja,경기소비재,Household Appliances,652.6,-2.27,98.8,111.23,241.23,2705200
-2026-12-11,MMM,3M,산업재,Industrial Conglomerates,627.5,1.13,60.0,10.65,186.55,3363900
-2026-12-11,MO,Altria,필수소비재,Tobacco,614.7,-2.47,81.8,28.42,75.41,8151000
-2026-12-11,BDX,Becton Dickinson,헬스케어,Health Care Equipment,507.3,2.16,86.5,33.1,209.73,2418800
-2026-12-11,CAH,Cardinal Health,헬스케어,Health Care Distributors,484.3,-0.2,87.5,34.78,267.29,1811900
-2026-12-11,ROIV,Roivant Sciences,헬스케어,Biotechnology,443.8,1.02,98.4,104.73,43.69,10157100
-2026-12-11,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,437.2,-0.23,89.6,38.07,1425.41,306700
-2026-12-11,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,426.5,2.28,64.8,13.78,147.88,2884300
-2026-12-11,BIIB,Biogen,헬스케어,Biotechnology,417.6,0.14,97.5,74.98,301.84,1383500
-2026-12-11,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,408.4,0.73,80.5,25.63,105.83,3859200
-2026-12-11,AWK,American Water Works,유틸리티,Water Utilities,355.1,-0.14,76.2,21.37,157.89,2249000
-2026-12-11,CPAY,Corpay,금융,Transaction & Payment Processing Services,327.0,-2.54,89.5,37.87,436.07,749800
-2026-12-11,LH,Labcorp,헬스케어,Health Care Services,277.7,-0.04,92.4,42.76,377.94,734900
-2026-12-11,WTW,Willis Towers Watson,금융,Insurance Brokers,276.1,1.07,54.5,7.58,350.25,788200
-2026-12-11,VTRS,Viatris,헬스케어,Pharmaceuticals,275.7,-0.57,96.5,65.66,19.2,14360600
-2026-12-11,A,Agilent Technologies,헬스케어,Life Sciences Tools & Services,273.1,-0.28,78.1,23.28,176.13,1550500
-2026-12-11,ZBH,Zimmer Biomet,헬스케어,Health Care Equipment,263.0,2.03,67.2,15.4,106.69,2465100
-2026-12-11,VLTO,Veralto,산업재,Environmental & Facilities Services,250.5,0.08,70.1,17.1,115.61,2167200
-2026-12-11,CDW,CDW Corporation,정보기술,Technology Distributors,227.8,-2.2,62.1,11.98,167.82,1357700
-2026-12-11,GEN,Gen Digital,정보기술,Systems Software,220.6,-1.6,63.5,12.74,31.32,7042800
-2026-12-11,MAS,Masco,산업재,Building Products,205.9,0.59,82.0,28.44,83.09,2478600
-2026-12-11,SJM,J.M. Smucker Company (The),필수소비재,Packaged Foods & Meats,198.8,-1.45,82.6,29.06,130.23,1526500
-2026-12-11,MTD,Mettler Toledo,헬스케어,Life Sciences Tools & Services,196.0,0.25,71.1,17.44,1669.49,117400
-2026-12-11,DD,DuPont,산업재,Industrial Conglomerates,188.3,1.79,78.7,24.35,154.78,1216500
-2026-12-11,NDSN,Nordson Corporation,산업재,Industrial Machinery & Supplies & Components,138.2,2.74,91.0,39.06,325.99,423900
-2026-12-11,J,Jacobs Solutions,산업재,Construction & Engineering,105.0,0.41,58.2,9.52,149.75,701400
-2026-12-14,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,4378.5,-0.84,87.1,32.68,1363.35,3211600
-2026-12-14,V,Visa Inc.,금융,Transaction & Payment Processing Services,3509.8,-0.17,78.1,23.25,428.69,8187300
-2026-12-14,MA,Mastercard,금융,Transaction & Payment Processing Services,1717.4,-0.71,66.6,14.81,656.65,2615400
-2026-12-14,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,1640.4,0.39,72.9,18.47,132.21,12407200
-2026-12-14,AMGN,Amgen,헬스케어,Biotechnology,1323.4,0.53,93.6,49.44,474.83,2787100
-2026-12-14,ANET,Arista Networks,정보기술,Communications Equipment,1225.3,-0.17,94.1,51.68,189.23,6475200
-2026-12-14,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,969.2,1.55,95.5,65.82,314.0,3086700
-2026-12-14,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",867.4,-1.2,83.2,28.74,360.79,2404300
-2026-12-14,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",850.2,-2.01,89.5,37.06,409.43,2076500
-2026-12-14,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,846.9,-1.18,88.3,35.27,193.62,4373900
-2026-12-14,MCK,McKesson,헬스케어,Health Care Distributors,765.5,-1.51,84.0,29.62,1054.81,725700
-2026-12-14,MO,Altria,필수소비재,Tobacco,748.8,0.65,83.6,29.19,75.9,9865900
-2026-12-14,WELL,Welltower,부동산,Health Care REITs,744.9,1.0,88.7,35.93,253.83,2934600
-2026-12-14,MRSH,Marsh McLennan,금융,Insurance Brokers,608.1,-1.22,61.5,11.74,208.08,2922400
-2026-12-14,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,604.9,-0.93,68.6,15.9,308.4,1961300
-2026-12-14,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,551.5,-1.16,54.7,6.91,273.03,2019800
-2026-12-14,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,530.7,-0.31,80.7,26.99,105.5,5030200
-2026-12-14,CAH,Cardinal Health,헬스케어,Health Care Distributors,517.1,-0.85,87.9,33.73,265.02,1951100
-2026-12-14,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,459.0,1.43,95.1,61.02,294.98,1556000
-2026-12-14,CTAS,Cintas,산업재,Diversified Support Services,448.8,-1.13,71.7,17.61,220.56,2034800
-2026-12-14,ROIV,Roivant Sciences,헬스케어,Biotechnology,407.5,0.57,98.4,98.82,43.94,9274300
-2026-12-14,CPAY,Corpay,금융,Transaction & Payment Processing Services,372.5,-0.3,89.8,37.55,434.78,856700
-2026-12-14,AWK,American Water Works,유틸리티,Water Utilities,352.9,0.2,75.4,20.27,158.21,2230600
-2026-12-14,CCEP,Coca-Cola Europacific Partners,필수소비재,Soft Drinks,319.1,-0.55,83.0,28.47,116.65,2735200
-2026-12-14,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,318.3,-1.32,62.3,12.37,145.93,2181100
-2026-12-14,DRI,Darden Restaurants,경기소비재,Restaurants,277.8,0.28,81.6,27.59,232.57,1194500
-2026-12-14,INCY,Incyte,헬스케어,Biotechnology,274.0,5.9,83.8,29.4,123.46,2219700
-2026-12-14,ZBH,Zimmer Biomet,헬스케어,Health Care Equipment,267.4,-0.34,69.3,16.09,106.33,2514500
-2026-12-14,PTC,PTC Inc.,정보기술,Application Software,240.0,0.13,61.1,11.62,196.45,1221800
-2026-12-14,GEN,Gen Digital,정보기술,Systems Software,217.3,-1.02,62.1,12.03,31.0,7009400
-2026-12-14,CDW,CDW Corporation,정보기술,Technology Distributors,203.8,-0.73,67.0,14.95,166.6,1223000
-2026-12-14,VTRS,Viatris,헬스케어,Pharmaceuticals,185.3,2.14,96.1,68.33,19.61,9448700
-2026-12-15,V,Visa Inc.,금융,Transaction & Payment Processing Services,4018.4,-2.71,77.5,20.23,417.06,9635100
-2026-12-15,MA,Mastercard,금융,Transaction & Payment Processing Services,1914.5,-2.55,65.6,12.43,639.88,2992000
-2026-12-15,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,1883.7,-1.88,73.8,17.4,129.72,14520900
-2026-12-15,ANET,Arista Networks,정보기술,Communications Equipment,1677.8,0.66,93.8,51.31,190.48,8808100
-2026-12-15,AMGN,Amgen,헬스케어,Biotechnology,1399.6,-2.26,91.6,42.66,464.08,3015800
-2026-12-15,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1119.4,-3.13,95.3,61.08,304.16,3680400
-2026-12-15,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1047.6,-3.05,90.4,36.65,180.12,5816300
-2026-12-15,WELL,Welltower,부동산,Health Care REITs,889.7,-0.97,87.9,31.98,251.38,3539400
-2026-12-15,MCK,McKesson,헬스케어,Health Care Distributors,728.6,-1.09,82.8,26.77,1043.31,698400
-2026-12-15,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,657.2,0.88,58.2,7.51,275.42,2386300
-2026-12-15,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,635.7,-2.49,67.8,13.5,300.71,2113900
-2026-12-15,MSI,Motorola Solutions,정보기술,Communications Equipment,630.3,-2.25,93.0,48.59,542.11,1162600
-2026-12-15,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,527.4,-0.84,81.4,25.46,104.61,5041800
-2026-12-15,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,464.5,-0.63,73.2,16.95,108.68,4273800
-2026-12-15,CPAY,Corpay,금융,Transaction & Payment Processing Services,387.9,-0.47,90.8,38.62,432.73,896500
-2026-12-15,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,376.0,0.13,77.0,19.51,460.6,816300
-2026-12-15,BIIB,Biogen,헬스케어,Biotechnology,373.1,-1.97,96.3,67.52,294.4,1267400
-2026-12-15,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,305.9,1.74,94.1,51.47,373.74,818500
-2026-12-15,CDW,CDW Corporation,정보기술,Technology Distributors,269.3,2.24,74.0,17.57,170.33,1580900
-2026-12-15,INCY,Incyte,헬스케어,Biotechnology,251.6,-4.83,75.4,19.12,117.5,2141100
-2026-12-15,VLTO,Veralto,산업재,Environmental & Facilities Services,249.4,-2.5,67.4,13.29,113.61,2195300
-2026-12-15,ZBH,Zimmer Biomet,헬스케어,Health Care Equipment,237.2,-1.56,67.0,13.24,104.67,2266200
-2026-12-15,BAX,Baxter International,헬스케어,Health Care Equipment,108.2,0.71,86.9,31.18,25.62,4224400
-2026-12-15,SOLV,Solventum,헬스케어,Health Care Technology,93.2,1.45,54.5,5.64,86.51,1077500
-2026-12-16,PANW,Palo Alto Networks,정보기술,Systems Software,3403.2,3.56,99.4,143.34,455.27,7475100
-2026-12-16,V,Visa Inc.,금융,Transaction & Payment Processing Services,3162.9,0.46,76.4,21.4,418.96,7549300
-2026-12-16,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,2863.1,-2.68,64.1,13.1,126.24,22680000
-2026-12-16,MA,Mastercard,금융,Transaction & Payment Processing Services,2354.0,0.43,64.5,13.54,642.64,3663000
-2026-12-16,AMGN,Amgen,헬스케어,Biotechnology,2037.8,0.61,90.2,42.9,466.91,4364400
-2026-12-16,ANET,Arista Networks,정보기술,Communications Equipment,1674.7,7.16,94.1,61.83,204.11,8204900
-2026-12-16,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1657.3,5.4,77.1,22.5,698.45,2372800
-2026-12-16,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1051.1,-1.05,93.9,59.01,300.97,3492400
-2026-12-16,WELL,Welltower,부동산,Health Care REITs,952.6,0.71,85.7,32.96,253.16,3763000
-2026-12-16,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,852.6,1.19,88.7,37.0,1022.52,833800
-2026-12-16,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,790.5,1.39,68.2,16.29,304.89,2592700
-2026-12-16,MCK,McKesson,헬스케어,Health Care Distributors,710.8,-0.65,81.8,27.98,1036.58,685700
-2026-12-16,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,668.7,2.37,94.9,66.24,162.37,4118500
-2026-12-16,CAH,Cardinal Health,헬스케어,Health Care Distributors,659.6,0.08,86.3,33.45,264.09,2497800
-2026-12-16,BIIB,Biogen,헬스케어,Biotechnology,621.4,1.51,96.1,74.26,298.86,2079200
-2026-12-16,MRSH,Marsh McLennan,금융,Insurance Brokers,606.3,0.45,60.0,10.46,206.74,2932900
-2026-12-16,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,543.7,-0.1,58.2,9.2,275.15,1976000
-2026-12-16,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,469.8,1.99,79.3,25.05,106.69,4403300
-2026-12-16,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,457.5,0.54,70.1,17.58,109.27,4187200
-2026-12-16,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,432.3,-2.73,91.4,46.01,363.55,1189000
-2026-12-16,CHD,Church & Dwight,필수소비재,Household Products,424.8,0.3,83.4,30.07,109.97,3862700
-2026-12-16,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,424.3,4.28,80.5,26.89,480.32,883300
-2026-12-16,BDX,Becton Dickinson,헬스케어,Health Care Equipment,420.9,1.78,86.7,34.45,207.59,2027400
-2026-12-16,IQV,IQVIA,헬스케어,Life Sciences Tools & Services,419.8,4.47,74.4,20.7,267.56,1568900
-2026-12-16,CPAY,Corpay,금융,Transaction & Payment Processing Services,413.5,4.0,91.0,44.04,450.02,918800
-2026-12-16,P,Everpure,정보기술,"Technology Hardware, Storage & Peripherals",377.5,11.88,95.9,73.78,121.16,3116100
-2026-12-16,A,Agilent Technologies,헬스케어,Life Sciences Tools & Services,376.6,4.46,84.6,31.77,183.41,2053100
-2026-12-16,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,347.9,3.04,61.3,11.86,146.71,2371500
-2026-12-16,HAS,Hasbro,경기소비재,Leisure Products,339.5,1.53,91.6,46.62,117.9,2879500
-2026-12-16,CDW,CDW Corporation,정보기술,Technology Distributors,333.5,2.04,73.4,19.85,173.81,1918800
-2026-12-16,DRI,Darden Restaurants,경기소비재,Restaurants,324.4,0.42,77.7,22.93,228.08,1422100
-2026-12-16,DGX,Quest Diagnostics,헬스케어,Health Care Services,320.3,2.18,92.6,50.32,268.56,1192600
-2026-12-16,ZBH,Zimmer Biomet,헬스케어,Health Care Equipment,293.8,-0.5,65.8,14.56,104.15,2820700
-2026-12-16,NDSN,Nordson Corporation,산업재,Industrial Machinery & Supplies & Components,277.4,2.04,88.9,37.75,325.6,851900
-2026-12-16,CRL,Charles River Laboratories,헬스케어,Life Sciences Tools & Services,270.9,5.46,95.7,73.53,338.76,799800
-2026-12-16,VLTO,Veralto,산업재,Environmental & Facilities Services,265.6,0.87,67.4,15.36,114.6,2317900
-2026-12-16,RVTY,Revvity,헬스케어,Health Care Equipment,220.5,6.27,94.3,62.21,156.16,1412200
-2026-12-16,CCEP,Coca-Cola Europacific Partners,필수소비재,Soft Drinks,204.2,0.0,81.6,27.34,117.29,1741100
-2026-12-17,AMZN,Amazon,경기소비재,Broadline Retail,12358.1,3.65,66.1,17.25,259.43,47635400
+2026-12-11,MA,Mastercard,금융,Transaction & Payment Processing Services,2183.4,-0.3,68.4,17.39,661.33,3301500
+2026-12-11,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,984.2,-3.62,93.9,61.38,309.21,3183000
+2026-12-11,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",938.8,3.01,90.6,48.13,189.61,4951100
+2026-12-11,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",913.1,-0.82,89.8,40.94,417.82,2185500
+2026-12-11,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",860.1,-0.13,82.2,31.27,365.18,2355300
+2026-12-11,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,819.3,1.32,87.7,38.11,195.93,4181500
+2026-12-11,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,762.0,-1.61,69.0,17.61,311.3,2447700
+2026-12-11,MSI,Motorola Solutions,정보기술,Communications Equipment,688.0,0.8,91.5,49.17,549.02,1253200
+2026-12-11,MRSH,Marsh McLennan,금융,Insurance Brokers,669.9,0.91,64.0,14.81,210.65,3180300
+2026-12-11,SN,SharkNinja,경기소비재,Household Appliances,652.6,-2.27,98.2,111.23,241.23,2705200
+2026-12-11,MMM,3M,산업재,Industrial Conglomerates,627.5,1.13,57.9,10.65,186.55,3363900
+2026-12-11,MO,Altria,필수소비재,Tobacco,614.7,-2.47,79.8,28.42,75.41,8151000
+2026-12-11,BDX,Becton Dickinson,헬스케어,Health Care Equipment,507.3,2.16,84.2,33.1,209.73,2418800
+2026-12-11,CAH,Cardinal Health,헬스케어,Health Care Distributors,484.3,-0.2,85.1,34.78,267.29,1811900
+2026-12-11,ROIV,Roivant Sciences,헬스케어,Biotechnology,443.8,1.02,97.7,104.73,43.69,10157100
+2026-12-11,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,437.2,-0.23,87.4,38.07,1425.41,306700
+2026-12-11,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,426.5,2.28,61.7,13.78,147.88,2884300
+2026-12-11,BIIB,Biogen,헬스케어,Biotechnology,417.6,0.14,96.2,74.98,301.84,1383500
+2026-12-11,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,408.4,0.73,78.1,25.63,105.83,3859200
+2026-12-11,AWK,American Water Works,유틸리티,Water Utilities,355.1,-0.14,74.0,21.37,157.89,2249000
+2026-12-11,CPAY,Corpay,금융,Transaction & Payment Processing Services,327.0,-2.54,87.1,37.87,436.07,749800
+2026-12-14,LLY,Lilly (Eli),헬스케어,Pharmaceuticals,4378.5,-0.84,85.2,32.68,1363.35,3211600
+2026-12-14,V,Visa Inc.,금융,Transaction & Payment Processing Services,3509.8,-0.17,77.0,23.25,428.69,8187300
+2026-12-14,MA,Mastercard,금융,Transaction & Payment Processing Services,1717.4,-0.71,64.0,14.81,656.65,2615400
+2026-12-14,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,1640.4,0.39,71.3,18.47,132.21,12407200
+2026-12-14,AMGN,Amgen,헬스케어,Biotechnology,1323.4,0.53,90.9,49.44,474.83,2787100
+2026-12-14,ANET,Arista Networks,정보기술,Communications Equipment,1225.3,-0.17,91.5,51.68,189.23,6475200
+2026-12-14,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,969.2,1.55,93.4,65.82,314.0,3086700
+2026-12-14,HLT,Hilton Worldwide,경기소비재,"Hotels, Resorts & Cruise Lines",867.4,-1.2,81.7,28.74,360.79,2404300
+2026-12-14,MAR,Marriott International,경기소비재,"Hotels, Resorts & Cruise Lines",850.2,-2.01,87.4,37.06,409.43,2076500
+2026-12-14,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,846.9,-1.18,86.1,35.27,193.62,4373900
+2026-12-14,MCK,McKesson,헬스케어,Health Care Distributors,765.5,-1.51,82.6,29.62,1054.81,725700
+2026-12-14,MO,Altria,필수소비재,Tobacco,748.8,0.65,82.3,29.19,75.9,9865900
+2026-12-14,WELL,Welltower,부동산,Health Care REITs,744.9,1.0,86.4,35.93,253.83,2934600
+2026-12-14,MRSH,Marsh McLennan,금융,Insurance Brokers,608.1,-1.22,58.7,11.74,208.08,2922400
+2026-12-14,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,604.9,-0.93,65.6,15.9,308.4,1961300
+2026-12-14,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,551.5,-1.16,51.1,6.91,273.03,2019800
+2026-12-14,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,530.7,-0.31,78.5,26.99,105.5,5030200
+2026-12-14,CAH,Cardinal Health,헬스케어,Health Care Distributors,517.1,-0.85,85.5,33.73,265.02,1951100
+2026-12-14,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,459.0,1.43,92.7,61.02,294.98,1556000
+2026-12-14,CTAS,Cintas,산업재,Diversified Support Services,448.8,-1.13,70.0,17.61,220.56,2034800
+2026-12-14,ROIV,Roivant Sciences,헬스케어,Biotechnology,407.5,0.57,97.5,98.82,43.94,9274300
+2026-12-14,CPAY,Corpay,금융,Transaction & Payment Processing Services,372.5,-0.3,88.0,37.55,434.78,856700
+2026-12-14,AWK,American Water Works,유틸리티,Water Utilities,352.9,0.2,73.8,20.27,158.21,2230600
+2026-12-14,CCEP,Coca-Cola Europacific Partners,필수소비재,Soft Drinks,319.1,-0.55,81.4,28.47,116.65,2735200
+2026-12-14,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,318.3,-1.32,59.3,12.37,145.93,2181100
+2026-12-15,V,Visa Inc.,금융,Transaction & Payment Processing Services,4018.4,-2.71,75.8,20.23,417.06,9635100
+2026-12-15,MA,Mastercard,금융,Transaction & Payment Processing Services,1914.5,-2.55,62.2,12.43,639.88,2992000
+2026-12-15,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,1883.7,-1.88,72.2,17.4,129.72,14520900
+2026-12-15,ANET,Arista Networks,정보기술,Communications Equipment,1677.8,0.66,91.2,51.31,190.48,8808100
+2026-12-15,AMGN,Amgen,헬스케어,Biotechnology,1399.6,-2.26,89.1,42.66,464.08,3015800
+2026-12-15,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1119.4,-3.13,93.4,61.08,304.16,3680400
+2026-12-15,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1047.6,-3.05,87.6,36.65,180.12,5816300
+2026-12-15,WELL,Welltower,부동산,Health Care REITs,889.7,-0.97,85.2,31.98,251.38,3539400
+2026-12-15,MCK,McKesson,헬스케어,Health Care Distributors,728.6,-1.09,80.4,26.77,1043.31,698400
+2026-12-15,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,657.2,0.88,55.0,7.51,275.42,2386300
+2026-12-15,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,635.7,-2.49,64.7,13.5,300.71,2113900
+2026-12-15,MSI,Motorola Solutions,정보기술,Communications Equipment,630.3,-2.25,90.6,48.59,542.11,1162600
+2026-12-15,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,527.4,-0.84,78.9,25.46,104.61,5041800
+2026-12-15,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,464.5,-0.63,71.3,16.95,108.68,4273800
+2026-12-15,CPAY,Corpay,금융,Transaction & Payment Processing Services,387.9,-0.47,88.2,38.62,432.73,896500
+2026-12-15,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,376.0,0.13,74.9,19.51,460.6,816300
+2026-12-15,BIIB,Biogen,헬스케어,Biotechnology,373.1,-1.97,94.3,67.52,294.4,1267400
+2026-12-15,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,305.9,1.74,91.8,51.47,373.74,818500
+2026-12-16,PANW,Palo Alto Networks,정보기술,Systems Software,3403.2,3.56,99.2,143.34,455.27,7475100
+2026-12-16,V,Visa Inc.,금융,Transaction & Payment Processing Services,3162.9,0.46,73.7,21.4,418.96,7549300
+2026-12-16,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,2863.1,-2.68,60.3,13.1,126.24,22680000
+2026-12-16,MA,Mastercard,금융,Transaction & Payment Processing Services,2354.0,0.43,60.9,13.54,642.64,3663000
+2026-12-16,AMGN,Amgen,헬스케어,Biotechnology,2037.8,0.61,87.7,42.9,466.91,4364400
+2026-12-16,ANET,Arista Networks,정보기술,Communications Equipment,1674.7,7.16,92.2,61.83,204.11,8204900
+2026-12-16,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1657.3,5.4,74.9,22.5,698.45,2372800
+2026-12-16,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1051.1,-1.05,91.9,59.01,300.97,3492400
+2026-12-16,WELL,Welltower,부동산,Health Care REITs,952.6,0.71,83.2,32.96,253.16,3763000
+2026-12-16,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,852.6,1.19,86.3,37.0,1022.52,833800
+2026-12-16,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,790.5,1.39,65.1,16.29,304.89,2592700
+2026-12-16,MCK,McKesson,헬스케어,Health Care Distributors,710.8,-0.65,79.6,27.98,1036.58,685700
+2026-12-16,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,668.7,2.37,93.0,66.24,162.37,4118500
+2026-12-16,CAH,Cardinal Health,헬스케어,Health Care Distributors,659.6,0.08,84.1,33.45,264.09,2497800
+2026-12-16,BIIB,Biogen,헬스케어,Biotechnology,621.4,1.51,94.4,74.26,298.86,2079200
+2026-12-16,MRSH,Marsh McLennan,금융,Insurance Brokers,606.3,0.45,55.6,10.46,206.74,2932900
+2026-12-16,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,543.7,-0.1,53.4,9.2,275.15,1976000
+2026-12-16,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,469.8,1.99,77.1,25.05,106.69,4403300
+2026-12-16,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,457.5,0.54,67.6,17.58,109.27,4187200
+2026-12-16,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,432.3,-2.73,89.1,46.01,363.55,1189000
+2026-12-16,CHD,Church & Dwight,필수소비재,Household Products,424.8,0.3,81.3,30.07,109.97,3862700
+2026-12-16,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,424.3,4.28,78.8,26.89,480.32,883300
+2026-12-16,BDX,Becton Dickinson,헬스케어,Health Care Equipment,420.9,1.78,84.4,34.45,207.59,2027400
+2026-12-16,IQV,IQVIA,헬스케어,Life Sciences Tools & Services,419.8,4.47,72.3,20.7,267.56,1568900
+2026-12-16,CPAY,Corpay,금융,Transaction & Payment Processing Services,413.5,4.0,88.5,44.04,450.02,918800
+2026-12-16,P,Everpure,정보기술,"Technology Hardware, Storage & Peripherals",377.5,11.88,94.1,73.78,121.16,3116100
+2026-12-16,A,Agilent Technologies,헬스케어,Life Sciences Tools & Services,376.6,4.46,82.4,31.77,183.41,2053100
+2026-12-16,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,347.9,3.04,57.3,11.86,146.71,2371500
+2026-12-16,HAS,Hasbro,경기소비재,Leisure Products,339.5,1.53,89.4,46.62,117.9,2879500
+2026-12-16,CDW,CDW Corporation,정보기술,Technology Distributors,333.5,2.04,70.9,19.85,173.81,1918800
+2026-12-16,DRI,Darden Restaurants,경기소비재,Restaurants,324.4,0.42,75.4,22.93,228.08,1422100
+2026-12-16,DGX,Quest Diagnostics,헬스케어,Health Care Services,320.3,2.18,90.5,50.32,268.56,1192600
+2026-12-17,AMZN,Amazon,경기소비재,Broadline Retail,12358.1,3.65,62.1,17.25,259.43,47635400
 2026-12-17,MRNA,Moderna,헬스케어,Biotechnology,9171.8,9.61,100.0,693.35,242.05,37892200
-2026-12-17,PLTR,Palantir Technologies,정보기술,Application Software,3959.3,6.47,57.3,9.88,194.8,20325200
-2026-12-17,TXN,Texas Instruments,정보기술,Semiconductors,2354.6,6.45,93.8,66.7,290.88,8094800
-2026-12-17,CRWD,CrowdStrike,정보기술,Systems Software,2315.8,2.54,97.1,105.18,241.1,9605200
-2026-12-17,MA,Mastercard,금융,Transaction & Payment Processing Services,2118.2,0.49,63.0,14.2,645.77,3280100
-2026-12-17,ANET,Arista Networks,정보기술,Communications Equipment,2056.9,7.62,95.9,79.53,219.67,9363600
-2026-12-17,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1521.2,1.95,76.6,26.57,712.05,2136300
-2026-12-17,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1083.0,1.56,92.2,60.58,305.67,3543200
-2026-12-17,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,810.8,0.12,86.7,36.53,1023.72,792000
-2026-12-17,WELL,Welltower,부동산,Health Care REITs,803.0,0.51,84.8,34.52,254.45,3156000
-2026-12-17,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,775.1,-2.28,87.9,37.91,188.12,4120200
-2026-12-17,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,743.7,0.53,64.7,15.46,306.51,2426500
-2026-12-17,CAH,Cardinal Health,헬스케어,Health Care Distributors,700.0,0.1,83.6,33.21,264.35,2648000
-2026-12-17,CTAS,Cintas,산업재,Diversified Support Services,690.5,3.58,70.4,20.29,225.39,3063500
-2026-12-17,OKTA,"Okta, Inc.",정보기술,Application Software,621.9,1.54,98.6,140.64,212.77,2923100
-2026-12-17,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,595.4,1.08,67.1,17.86,110.45,5390600
-2026-12-17,CPAY,Corpay,금융,Transaction & Payment Processing Services,560.7,2.78,90.6,49.88,462.51,1212400
-2026-12-17,NTAP,NetApp,정보기술,"Technology Hardware, Storage & Peripherals",522.4,7.39,94.9,71.9,190.74,2739000
-2026-12-17,P,Everpure,정보기술,"Technology Hardware, Storage & Peripherals",411.8,4.84,96.5,91.53,127.02,3241900
-2026-12-17,IQV,IQVIA,헬스케어,Life Sciences Tools & Services,388.8,0.5,73.3,21.43,268.89,1446100
-2026-12-17,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,313.0,0.18,89.5,44.38,364.22,859400
-2026-12-17,GEN,Gen Digital,정보기술,Systems Software,303.2,1.58,58.3,10.57,30.85,9828000
-2026-12-17,DRI,Darden Restaurants,경기소비재,Restaurants,296.5,1.5,73.9,22.15,231.51,1280700
-2026-12-17,DGX,Quest Diagnostics,헬스케어,Health Care Services,292.5,1.03,90.8,51.5,271.33,1078000
-2026-12-17,CDW,CDW Corporation,정보기술,Technology Distributors,286.0,3.73,76.2,25.48,180.3,1586500
-2026-12-17,RVTY,Revvity,헬스케어,Health Care Equipment,259.3,0.92,92.6,62.85,157.59,1645700
-2026-12-17,EXPD,Expeditors International,산업재,Air Freight & Logistics,242.0,1.47,83.4,33.14,199.37,1213700
-2026-12-17,VTRS,Viatris,헬스케어,Pharmaceuticals,240.5,1.61,94.0,67.52,19.6,12269600
-2026-12-17,CCEP,Coca-Cola Europacific Partners,필수소비재,Soft Drinks,217.1,-0.37,77.0,26.79,116.86,1857400
-2026-12-17,SOLV,Solventum,헬스케어,Health Care Technology,102.2,-0.28,55.9,8.34,86.62,1179400
-2026-12-18,AMZN,Amazon,경기소비재,Broadline Retail,23716.9,1.91,64.1,16.59,264.38,89707700
-2026-12-18,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,15105.9,0.31,91.6,61.51,306.63,49264200
-2026-12-18,TXN,Texas Instruments,정보기술,Semiconductors,8690.0,3.1,94.3,70.21,299.9,28976300
-2026-12-18,PLTR,Palantir Technologies,정보기술,Application Software,8625.1,4.86,55.9,10.0,204.26,42226300
-2026-12-18,PANW,Palo Alto Networks,정보기술,Systems Software,7532.5,4.61,99.0,162.24,487.45,15452900
-2026-12-18,CRWD,CrowdStrike,정보기술,Systems Software,6499.2,5.82,97.7,113.84,255.14,25473000
-2026-12-18,V,Visa Inc.,금융,Transaction & Payment Processing Services,5934.9,1.08,73.7,23.76,428.21,13859700
-2026-12-18,ROIV,Roivant Sciences,헬스케어,Biotechnology,5700.5,-1.47,96.3,91.28,41.68,136768000
+2026-12-17,PLTR,Palantir Technologies,정보기술,Application Software,3959.3,6.47,54.1,9.88,194.8,20325200
+2026-12-17,TXN,Texas Instruments,정보기술,Semiconductors,2354.6,6.45,91.1,66.7,290.88,8094800
+2026-12-17,CRWD,CrowdStrike,정보기술,Systems Software,2315.8,2.54,95.6,105.18,241.1,9605200
+2026-12-17,MA,Mastercard,금융,Transaction & Payment Processing Services,2118.2,0.49,58.9,14.2,645.77,3280100
+2026-12-17,ANET,Arista Networks,정보기술,Communications Equipment,2056.9,7.62,93.8,79.53,219.67,9363600
+2026-12-17,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,1521.2,1.95,72.8,26.57,712.05,2136300
+2026-12-17,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,1083.0,1.56,89.3,60.58,305.67,3543200
+2026-12-17,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,810.8,0.12,83.4,36.53,1023.72,792000
+2026-12-17,WELL,Welltower,부동산,Health Care REITs,803.0,0.51,81.4,34.52,254.45,3156000
+2026-12-17,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,775.1,-2.28,84.9,37.91,188.12,4120200
+2026-12-17,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,743.7,0.53,60.1,15.46,306.51,2426500
+2026-12-17,CAH,Cardinal Health,헬스케어,Health Care Distributors,700.0,0.1,80.5,33.21,264.35,2648000
+2026-12-17,CTAS,Cintas,산업재,Diversified Support Services,690.5,3.58,66.9,20.29,225.39,3063500
+2026-12-17,OKTA,"Okta, Inc.",정보기술,Application Software,621.9,1.54,97.9,140.64,212.77,2923100
+2026-12-17,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,595.4,1.08,63.0,17.86,110.45,5390600
+2026-12-17,CPAY,Corpay,금융,Transaction & Payment Processing Services,560.7,2.78,88.2,49.88,462.51,1212400
+2026-12-17,NTAP,NetApp,정보기술,"Technology Hardware, Storage & Peripherals",522.4,7.39,92.6,71.9,190.74,2739000
+2026-12-17,P,Everpure,정보기술,"Technology Hardware, Storage & Peripherals",411.8,4.84,94.7,91.53,127.02,3241900
+2026-12-17,IQV,IQVIA,헬스케어,Life Sciences Tools & Services,388.8,0.5,69.8,21.43,268.89,1446100
+2026-12-17,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,313.0,0.18,86.7,44.38,364.22,859400
+2026-12-17,GEN,Gen Digital,정보기술,Systems Software,303.2,1.58,55.0,10.57,30.85,9828000
+2026-12-18,AMZN,Amazon,경기소비재,Broadline Retail,23716.9,1.91,62.0,16.59,264.38,89707700
+2026-12-18,LNG,Cheniere Energy,에너지,Oil & Gas Storage & Transportation,15105.9,0.31,90.6,61.51,306.63,49264200
+2026-12-18,TXN,Texas Instruments,정보기술,Semiconductors,8690.0,3.1,93.7,70.21,299.9,28976300
+2026-12-18,PLTR,Palantir Technologies,정보기술,Application Software,8625.1,4.86,53.7,10.0,204.26,42226300
+2026-12-18,PANW,Palo Alto Networks,정보기술,Systems Software,7532.5,4.61,98.9,162.24,487.45,15452900
+2026-12-18,CRWD,CrowdStrike,정보기술,Systems Software,6499.2,5.82,97.4,113.84,255.14,25473000
+2026-12-18,V,Visa Inc.,금융,Transaction & Payment Processing Services,5934.9,1.08,72.3,23.76,428.21,13859700
+2026-12-18,ROIV,Roivant Sciences,헬스케어,Biotechnology,5700.5,-1.47,95.9,91.28,41.68,136768000
 2026-12-18,MRNA,Moderna,헬스케어,Biotechnology,5376.1,-0.53,100.0,677.9,240.76,22329900
-2026-12-18,MA,Mastercard,금융,Transaction & Payment Processing Services,5159.2,1.4,63.5,15.65,654.8,7879100
-2026-12-18,AMGN,Amgen,헬스케어,Biotechnology,4200.6,0.76,89.9,46.58,475.54,8833300
-2026-12-18,ANET,Arista Networks,정보기술,Communications Equipment,3465.8,2.97,95.9,81.51,226.2,15321700
-2026-12-18,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,3070.4,2.18,63.0,15.42,129.12,23779700
-2026-12-18,WELL,Welltower,부동산,Health Care REITs,2407.2,-0.39,84.6,35.19,253.47,9497100
-2026-12-18,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,2159.5,0.05,76.8,26.67,712.39,3031300
-2026-12-18,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1967.0,1.05,86.7,37.6,184.37,10669000
-2026-12-18,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,1804.8,1.47,68.0,19.18,311.02,5802800
-2026-12-18,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,1604.1,0.6,86.5,37.56,1029.9,1557500
-2026-12-18,MCK,McKesson,헬스케어,Health Care Distributors,1423.8,2.72,80.9,30.65,1058.97,1344500
-2026-12-18,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,1411.3,2.23,93.4,68.43,166.83,8459600
-2026-12-18,MO,Altria,필수소비재,Tobacco,1409.0,0.83,81.1,30.83,76.39,18445300
-2026-12-18,CTAS,Cintas,산업재,Diversified Support Services,1261.7,-0.4,66.1,18.22,224.49,5620100
-2026-12-18,OKTA,"Okta, Inc.",정보기술,Application Software,1260.8,5.22,98.6,148.12,223.88,5631700
-2026-12-18,MSI,Motorola Solutions,정보기술,Communications Equipment,1248.7,0.98,90.4,49.4,558.38,2236300
-2026-12-18,BIIB,Biogen,헬스케어,Biotechnology,1123.6,0.75,95.1,75.82,298.74,3761000
-2026-12-18,EMR,Emerson Electric,산업재,Electrical Components & Equipment,1050.2,2.02,73.1,23.5,162.52,6461700
-2026-12-18,PTC,PTC Inc.,정보기술,Application Software,1037.4,-0.4,57.7,11.37,195.9,5295600
-2026-12-18,CAH,Cardinal Health,헬스케어,Health Care Distributors,995.0,1.46,83.8,34.71,268.2,3709800
-2026-12-18,NUE,Nucor,소재,Steel,985.8,5.1,93.6,68.95,266.66,3697000
-2026-12-18,MRSH,Marsh McLennan,금융,Insurance Brokers,978.3,0.89,57.9,11.72,207.49,4715000
-2026-12-18,MMM,3M,산업재,Industrial Conglomerates,962.5,2.08,61.6,14.63,185.43,5190600
-2026-12-18,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,913.7,1.3,86.4,37.22,190.57,4794500
-2026-12-18,DRI,Darden Restaurants,경기소비재,Restaurants,900.2,5.99,77.2,27.21,245.37,3668900
-2026-12-18,VRSN,Verisign,정보기술,Internet Services & Infrastructure,800.5,2.08,84.8,35.3,330.67,2420800
-2026-12-18,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,767.5,1.64,66.3,18.53,112.26,6836700
-2026-12-18,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,750.7,1.89,56.9,11.02,280.49,2676300
-2026-12-18,P,Everpure,정보기술,"Technology Hardware, Storage & Peripherals",748.4,5.23,96.5,99.31,133.66,5599500
-2026-12-18,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,723.8,1.85,88.1,39.99,1427.24,507100
-2026-12-18,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,709.8,2.47,67.8,19.1,151.14,4696300
-2026-12-18,URI,United Rentals,산업재,Trading Companies & Distributors,701.8,2.96,87.1,37.87,1103.7,635900
-2026-12-18,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,695.1,2.25,94.5,71.14,305.66,2274100
-2026-12-18,A,Agilent Technologies,헬스케어,Life Sciences Tools & Services,687.2,-0.33,84.0,34.83,184.58,3723100
-2026-12-18,NTAP,NetApp,정보기술,"Technology Hardware, Storage & Peripherals",679.2,3.84,95.7,79.25,198.07,3429300
-2026-12-18,SN,SharkNinja,경기소비재,Household Appliances,665.2,1.84,98.2,121.93,253.02,2629200
-2026-12-18,VLTO,Veralto,산업재,Environmental & Facilities Services,661.8,0.27,61.2,14.57,115.45,5732300
-2026-12-18,GEN,Gen Digital,정보기술,Systems Software,660.3,3.73,63.4,15.57,32.0,20634500
-2026-12-18,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,659.0,-0.38,75.0,24.88,105.9,6223200
-2026-12-18,CPAY,Corpay,금융,Transaction & Payment Processing Services,634.2,1.94,90.8,53.95,471.49,1345200
-2026-12-18,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,626.4,-0.23,78.2,28.43,483.29,1296100
-2026-12-18,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,597.0,1.78,90.3,49.07,370.69,1610600
-2026-12-21,ZBH,Zimmer Biomet,헬스케어,Health Care Equipment,261.7,-0.79,63.5,15.43,102.88,2543500
-2026-12-22,CAH,Cardinal Health,헬스케어,Health Care Distributors,765.9,1.93,86.2,34.21,275.4,2780900
-2026-12-22,SN,SharkNinja,경기소비재,Household Appliances,716.4,-6.95,97.3,101.45,235.76,3038800
-2026-12-22,HPQ,HP Inc.,정보기술,"Technology Hardware, Storage & Peripherals",568.6,2.22,87.9,37.16,31.78,17890600
-2026-12-23,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,568.4,1.06,88.3,39.31,1426.35,398500
-2026-12-23,BAX,Baxter International,헬스케어,Health Care Equipment,142.3,0.46,88.5,39.46,26.4,5389400
+2026-12-18,MA,Mastercard,금융,Transaction & Payment Processing Services,5159.2,1.4,61.4,15.65,654.8,7879100
+2026-12-18,AMGN,Amgen,헬스케어,Biotechnology,4200.6,0.76,88.6,46.58,475.54,8833300
+2026-12-18,ANET,Arista Networks,정보기술,Communications Equipment,3465.8,2.97,95.4,81.51,226.2,15321700
+2026-12-18,DIS,Walt Disney Company (The),커뮤니케이션,Movies & Entertainment,3070.4,2.18,60.7,15.42,129.12,23779700
+2026-12-18,WELL,Welltower,부동산,Health Care REITs,2407.2,-0.39,83.2,35.19,253.47,9497100
+2026-12-18,TMO,Thermo Fisher Scientific,헬스케어,Life Sciences Tools & Services,2159.5,0.05,75.5,26.67,712.39,3031300
+2026-12-18,ABNB,Airbnb,경기소비재,"Hotels, Resorts & Cruise Lines",1967.0,1.05,85.4,37.6,184.37,10669000
+2026-12-18,ADP,Automatic Data Processing,산업재,Human Resource & Employment Services,1804.8,1.47,66.4,19.18,311.02,5802800
+2026-12-18,REGN,Regeneron Pharmaceuticals,헬스케어,Biotechnology,1604.1,0.6,85.2,37.56,1029.9,1557500
+2026-12-18,MCK,McKesson,헬스케어,Health Care Distributors,1423.8,2.72,79.3,30.65,1058.97,1344500
+2026-12-18,TGT,Target Corporation,필수소비재,Consumer Staples Merchandise Retail,1411.3,2.23,92.6,68.43,166.83,8459600
+2026-12-18,MO,Altria,필수소비재,Tobacco,1409.0,0.83,79.5,30.83,76.39,18445300
+2026-12-18,CTAS,Cintas,산업재,Diversified Support Services,1261.7,-0.4,64.2,18.22,224.49,5620100
+2026-12-18,OKTA,"Okta, Inc.",정보기술,Application Software,1260.8,5.22,98.5,148.12,223.88,5631700
+2026-12-18,MSI,Motorola Solutions,정보기술,Communications Equipment,1248.7,0.98,89.3,49.4,558.38,2236300
+2026-12-18,BIIB,Biogen,헬스케어,Biotechnology,1123.6,0.75,94.5,75.82,298.74,3761000
+2026-12-18,EMR,Emerson Electric,산업재,Electrical Components & Equipment,1050.2,2.02,71.8,23.5,162.52,6461700
+2026-12-18,PTC,PTC Inc.,정보기술,Application Software,1037.4,-0.4,55.5,11.37,195.9,5295600
+2026-12-18,CAH,Cardinal Health,헬스케어,Health Care Distributors,995.0,1.46,82.5,34.71,268.2,3709800
+2026-12-18,NUE,Nucor,소재,Steel,985.8,5.1,92.8,68.95,266.66,3697000
+2026-12-18,MRSH,Marsh McLennan,금융,Insurance Brokers,978.3,0.89,55.7,11.72,207.49,4715000
+2026-12-18,MMM,3M,산업재,Industrial Conglomerates,962.5,2.08,59.2,14.63,185.43,5190600
+2026-12-18,LYV,Live Nation Entertainment,커뮤니케이션,Movies & Entertainment,913.7,1.3,84.9,37.22,190.57,4794500
+2026-12-18,DRI,Darden Restaurants,경기소비재,Restaurants,900.2,5.99,76.0,27.21,245.37,3668900
+2026-12-18,VRSN,Verisign,정보기술,Internet Services & Infrastructure,800.5,2.08,83.4,35.3,330.67,2420800
+2026-12-18,NDAQ,"Nasdaq, Inc.",금융,Financial Exchanges & Data,767.5,1.64,64.4,18.53,112.26,6836700
+2026-12-18,AJG,Arthur J. Gallagher & Co.,금융,Insurance Brokers,750.7,1.89,54.6,11.02,280.49,2676300
+2026-12-18,P,Everpure,정보기술,"Technology Hardware, Storage & Peripherals",748.4,5.23,96.1,99.31,133.66,5599500
+2026-12-18,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,723.8,1.85,86.7,39.99,1427.24,507100
+2026-12-18,DLTR,Dollar Tree,필수소비재,Consumer Staples Merchandise Retail,709.8,2.47,66.2,19.1,151.14,4696300
+2026-12-18,URI,United Rentals,산업재,Trading Companies & Distributors,701.8,2.96,85.8,37.87,1103.7,635900
+2026-12-18,TRGP,Targa Resources,에너지,Oil & Gas Storage & Transportation,695.1,2.25,93.9,71.14,305.66,2274100
+2026-12-18,A,Agilent Technologies,헬스케어,Life Sciences Tools & Services,687.2,-0.33,82.8,34.83,184.58,3723100
+2026-12-18,NTAP,NetApp,정보기술,"Technology Hardware, Storage & Peripherals",679.2,3.84,95.2,79.25,198.07,3429300
+2026-12-18,SN,SharkNinja,경기소비재,Household Appliances,665.2,1.84,98.0,121.93,253.02,2629200
+2026-12-18,VLTO,Veralto,산업재,Environmental & Facilities Services,661.8,0.27,58.7,14.57,115.45,5732300
+2026-12-18,GEN,Gen Digital,정보기술,Systems Software,660.3,3.73,61.1,15.57,32.0,20634500
+2026-12-18,EW,Edwards Lifesciences,헬스케어,Health Care Equipment,659.0,-0.38,73.8,24.88,105.9,6223200
+2026-12-18,CPAY,Corpay,금융,Transaction & Payment Processing Services,634.2,1.94,89.7,53.95,471.49,1345200
+2026-12-18,WAT,Waters Corporation,헬스케어,Life Sciences Tools & Services,626.4,-0.23,77.1,28.43,483.29,1296100
+2026-12-18,CBOE,Cboe Global Markets,금융,Financial Exchanges & Data,597.0,1.78,89.1,49.07,370.69,1610600
+2026-12-22,CAH,Cardinal Health,헬스케어,Health Care Distributors,765.9,1.93,81.4,34.21,275.4,2780900
+2026-12-22,SN,SharkNinja,경기소비재,Household Appliances,716.4,-6.95,95.0,101.45,235.76,3038800
+2026-12-22,HPQ,HP Inc.,정보기술,"Technology Hardware, Storage & Peripherals",568.6,2.22,83.5,37.16,31.78,17890600
+2026-12-23,GWW,W. W. Grainger,산업재,Industrial Machinery & Supplies & Components,568.4,1.06,83.8,39.31,1426.35,398500

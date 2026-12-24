@@ -211,7 +211,7 @@ TEMPLATE = r"""<!doctype html>
   <div id="view"><p class="muted">불러오는 중…</p></div>
 
   <footer>
-    <p class="muted">본 자료는 자동 생성된 참고 자료이며 투자 권유가 아닙니다. · RS: 대상 종목 안에서 1년 수익률의 백분위(0~100)
+    <p class="muted">본 자료는 자동 생성된 참고 자료이며 투자 권유가 아닙니다. · RS: 1차 필터(거래대금) 통과 종목 안에서 1년 수익률의 백분위(0~100)
       · 거래대금 단위: 백만 달러 · 시세: 야후 파이낸스(미국 장 마감 기준, 액면분할 반영) · 날짜는 미국 현지 거래일</p>
   </footer>
 </div>
@@ -339,6 +339,7 @@ TEMPLATE = r"""<!doctype html>
     var dt = new Date(+d.date.slice(0,4), +d.date.slice(5,7) - 1, +d.date.slice(8,10));
     document.getElementById('dateline').innerHTML = esc(d.date) + ' (' + WD[dt.getDay()] + ') 미국 장 마감 기준 <span class="gen">(생성 ' + esc(d.generated) + ' 한국 시간)</span>';
     var pct = d.high_52w_ratio ? Math.round((1 - d.high_52w_ratio) * 100) : 25;
+    var amtTxt = isNum(d.min_amount_m) ? (d.min_amount_m >= 100 ? (d.min_amount_m / 100) + '억 달러' : d.min_amount_m + '백만 달러') : '';
     var more = (d.passed_n > n) ? ' <span class="h2sub">· 조건 통과 ' + d.passed_n + '개 중 거래대금 상위 ' + n + '개</span>' : '';
     v.innerHTML =
       '<section class="cards">'
@@ -347,9 +348,10 @@ TEMPLATE = r"""<!doctype html>
       + '<div class="card"><div class="k">평균 RS 점수</div><div class="v">' + (isNum(avg) ? avg.toFixed(1) : '-') + '</div></div>'
       + '<div class="card"><div class="k">섹터 수</div><div class="v">' + (p ? p.n : 0) + '<span>개</span></div></div>'
       + '</section>'
-      + '<details class="rules"><summary>선정 조건 보기 (대상 ' + fInt(d.universe_n) + '종목 → RS 50 이상 ' + fInt(d.rs_pass_n) + ' → 조건 통과 ' + fInt(d.passed_n) + ')</summary><ul>'
+      + '<details class="rules"><summary>선정 조건 보기 (대상 ' + fInt(d.universe_n) + '종목' + (amtTxt ? ' → 거래대금 ' + amtTxt + ' 이상 ' + fInt(d.filter_n) : '') + ' → RS 50 이상 ' + fInt(d.rs_pass_n) + ' → 조건 통과 ' + fInt(d.passed_n) + ')</summary><ul>'
       + '<li><b>대상</b>: S&amp;P 500 + 나스닥 100 편입 종목</li>'
-      + '<li><b>RS 50 이상</b>: 대상 종목 안에서 1년(252거래일) 수익률이 상위 절반</li>'
+      + (amtTxt ? '<li><b>1차 필터</b>: 당일 거래대금(종가 × 거래량) ' + amtTxt + ' 이상</li>' : '')
+      + '<li><b>RS 50 이상</b>: ' + (amtTxt ? '1차 필터를 통과한 종목' : '대상 종목') + ' 안에서 1년(252거래일) 수익률이 상위 절반</li>'
       + '<li><b>정배열</b>: 종가 &gt; 50일선 &gt; 150일선 &gt; 200일선</li>'
       + '<li><b>200일선 상승</b>: 1개월 전보다 높고, 그 기간 중 70% 이상의 날에 올랐을 것</li>'
       + '<li><b>52주 저가 대비 +30% 이상</b>, <b>52주 고가 대비 -' + pct + '% 이내</b></li>'

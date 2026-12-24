@@ -3,14 +3,16 @@
 알파노트 US — 미국 주도주 스크리너 (S&P 500 + 나스닥 100)
 
 한국판 '주도섹터 필터링.py' 의 조건식을 그대로 옮겼다. 다른 점은 세 가지뿐이다.
-  ① 1차 필터(시총 3천억↑·거래대금 300억↑) 대신 '지수 편입 종목'을 대상으로 한다
-     (편입 종목은 전부 그 기준을 넘는 대형주라 따로 거를 것이 없다).
+  ① 1차 필터는 '지수 편입 종목 + 당일 거래대금 3억 달러 이상' (2026-12-24 사용자 결정).
+     한국판의 시총 3천억↑·거래대금 300억↑(약 2,250만 달러)은 편입 종목이 전부 넘어서 거르는 힘이 없다.
+     한국판처럼 RS 순위도 1차 필터를 통과한 종목 안에서 매긴다.
   ② 52주 고가 근접 조건은 원래 기준 0.75(고점 대비 -25% 이내) — 2026-12-24 사용자 결정.
      한국판의 0.65 는 한국 시장 조정 때문에 임시로 푼 값이라 미국에는 쓰지 않는다.
   ③ 한국 전용 자료가 필요한 '테마 지속성 점수'(외국인·기관 연속 매수, 신용잔고 등)는 없다.
 
 [선정 조건]
-  RS  : 대상 종목 안에서 252거래일 수익률의 백분위(0~100). RS ≥ 50 만 통과.
+  1차 : S&P 500 + 나스닥 100 편입 종목 중 당일 거래대금(종가×거래량) 3억 달러 이상
+  RS  : 1차 필터 통과 종목 안에서 252거래일 수익률의 백분위(0~100). RS ≥ 50 만 통과.
   추세: 종가 > 50일선 > 150일선 > 200일선
         200일선이 1개월(22거래일) 전보다 높고, 그 기간 상승일 비율 70% 이상
         종가 ≥ 52주 저가 × 1.3,  종가 ≥ 52주 고가 × 0.75
@@ -42,6 +44,7 @@ SENT_PATH = BASE / "data" / "sent.json"
 CONFIG_PATH = BASE / "config.json"          # {"site_url": "..."} — 사이트 주소(텔레그램 링크용), 없어도 된다
 
 HIGH_52W_RATIO = 0.75       # 52주 고가 대비 -25% 이내
+MIN_AMOUNT_M = 300          # 1차 필터: 당일 거래대금 하한(백만 달러) = 3억 달러
 RS_MIN = 50
 TOP_N = 50
 MAX_CATCHUP = 15            # 한 번에 채우는 빠진 거래일 수 상한
@@ -102,6 +105,10 @@ def screen_day(day, prices, meta):
         d = d[d.index <= day]
         if len(d) and d.index[-1] == day:          # 그날 거래가 없던 종목은 뺀다
             cut[tk] = d.tail(300)
+    universe_n = len(cut)
+    # 1차 필터: 당일 거래대금 3억 달러 이상 (한국판의 '거래대금 300억↑' 자리)
+    cut = {tk: d for tk, d in cut.items()
+           if float(d["close"].iloc[-1]) * float(d["volume"].iloc[-1]) / 1e6 >= MIN_AMOUNT_M}
 
     # RS: 252거래일 수익률의 백분위 (한국판 get_252d_return 과 같은 식)
     rets = {}
@@ -133,7 +140,9 @@ def screen_day(day, prices, meta):
         "date": day.strftime("%Y-%m-%d"),
         "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
         "high_52w_ratio": HIGH_52W_RATIO,
-        "universe_n": len(cut),
+        "universe_n": universe_n,
+        "min_amount_m": MIN_AMOUNT_M,
+        "filter_n": len(cut),                      # 1차 필터(거래대금) 통과 수
         "rs_n": int(len(rs)),
         "rs_pass_n": int((rs >= RS_MIN).sum()),
         "passed_n": len(items),                    # 상위 50개로 자르기 전 통과 수
@@ -314,7 +323,7 @@ def main():
             continue
         save_day(res)
         print(f"[선별] {res['date']}: 선정 {len(res['items'])}개(통과 {res['passed_n']}) · 거래량 대기 {len(res['watch'])}개 "
-              f"· 대상 {res['universe_n']} · RS≥{RS_MIN} {res['rs_pass_n']}")
+              f"· 대상 {res['universe_n']} → 거래대금 {res['filter_n']} → RS≥{RS_MIN} {res['rs_pass_n']}")
         if day == latest:
             latest_res = res
 
